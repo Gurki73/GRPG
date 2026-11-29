@@ -1,0 +1,1 @@
+A systemic exploration RPG about traveling the world as a backpacking chef. Discover strange cities, experiment with cooking, build relationships, and create your own stories through interconnected systems. No quests, no grinding, no traditional combat — just curiosity, freedom, and the consequences of your choices.
