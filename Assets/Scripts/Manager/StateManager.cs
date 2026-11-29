@@ -131,11 +131,20 @@ public class StateManager : MonoBehaviour
         public string cameraAnchorId = "";
     }
 
+    public enum StateKind
+    {
+        Gameplay,   // world / city / dungeon / combat — a "root" you can be in
+        Overlay,    // inventory, shop, dialog, crafting, phone, pause-as-overlay?
+        MainMenu,   // title / party-call screen
+        Blocked     // prison cell, hospital, plane cabin — nothing to cancel into
+    }
+
     [System.Serializable]
     public class StateDefinition
     {
         public string stateId;
 
+        public StateKind kind;
         // TIME
         public int timeScale;
         public bool pausesWorldTime;
@@ -474,6 +483,29 @@ public class StateManager : MonoBehaviour
         if (pushCurrent)
         {
             stateStack.Push(newState);
+        }
+    }
+
+    // What Esc / B / Backspace should call — one method, StateManager decides.
+    public void RequestCancel()   // or RequestBack()
+    {
+        switch (CurrentKind)
+        {
+            case StateKind.Gameplay:
+                if (CanPause()) SetPaused(true);
+                break;
+
+            case StateKind.Paused:
+                SetPaused(false);
+                break;
+
+            case StateKind.Overlay:      // inventory, shop, dialog, crafting, phone…
+                PopState();              // closes the overlay, returns to what was under it
+                break;
+
+            case StateKind.MainMenu:
+                // no-op, or open quit confirm — your call
+                break;
         }
     }
 

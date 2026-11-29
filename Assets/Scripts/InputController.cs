@@ -480,61 +480,64 @@ public class InputController : MonoBehaviour
 
     public void InitKeyboardMapping()
     {
-        // Debug.Log(" +++ init Keyboard mapping ++++");
-
         InputMap_Keyboard = new Dictionary<Action, KeyCode>();
 
+        // ── MOVEMENT (WASD) ──────────────────────────────
         InputMap_Keyboard[Action.MoveLeft] = KeyCode.A;
         InputMap_Keyboard[Action.MoveRight] = KeyCode.D;
         InputMap_Keyboard[Action.MoveUp] = KeyCode.W;
         InputMap_Keyboard[Action.MoveDown] = KeyCode.S;
 
-        InputMap_Keyboard.Add(Action.MenuLeft, KeyCode.LeftArrow);
-        InputMap_Keyboard.Add(Action.MenuRight, KeyCode.RightArrow);
-        InputMap_Keyboard.Add(Action.MenuUp, KeyCode.UpArrow);
-        InputMap_Keyboard.Add(Action.MenuDown, KeyCode.DownArrow);
+        // ── CAMERA PAN (arrows) ──────────────────────────
+        InputMap_Keyboard[Action.PanLeft] = KeyCode.LeftArrow;
+        InputMap_Keyboard[Action.PanRight] = KeyCode.RightArrow;
+        InputMap_Keyboard[Action.PanUp] = KeyCode.UpArrow;
+        InputMap_Keyboard[Action.PanDown] = KeyCode.DownArrow;
 
-        InputMap_Keyboard.Add(Action.CamLeft, KeyCode.Keypad4);
-        InputMap_Keyboard.Add(Action.CamRight, KeyCode.Keypad6);
-        InputMap_Keyboard.Add(Action.CamUp, KeyCode.Keypad8);
-        InputMap_Keyboard.Add(Action.CamDown, KeyCode.Keypad2);
+        // Numpad camera aliases (kept; harmless, and some players prefer them)
+        InputMap_Keyboard[Action.CamLeft] = KeyCode.Keypad4;
+        InputMap_Keyboard[Action.CamRight] = KeyCode.Keypad6;
+        InputMap_Keyboard[Action.CamUp] = KeyCode.Keypad8;
+        InputMap_Keyboard[Action.CamDown] = KeyCode.Keypad2;
 
-        InputMap_Keyboard.Add(Action.MainCategoryNext, KeyCode.PageUp);
-        InputMap_Keyboard.Add(Action.MainCategoryPrev, KeyCode.PageDown);
+        // ── CAMERA ZOOM / MODE / CENTER ──────────────────
+        InputMap_Keyboard[Action.ZoomIn] = KeyCode.KeypadPlus;
+        InputMap_Keyboard[Action.ZoomOut] = KeyCode.KeypadMinus;
+        InputMap_Keyboard[Action.ModeToggle] = KeyCode.Tab;
+        InputMap_Keyboard[Action.CenterOnPlayer] = KeyCode.C;   // was Keypad5
 
-        InputMap_Keyboard.Add(Action.SubCategoryPrev, KeyCode.LeftArrow);
-        InputMap_Keyboard.Add(Action.SubCategroyNext, KeyCode.LeftArrow);
+        // ── MENU NAVIGATION (lists / categories) ─────────
+        InputMap_Keyboard[Action.MenuLeft] = KeyCode.LeftArrow;
+        InputMap_Keyboard[Action.MenuRight] = KeyCode.RightArrow;
+        InputMap_Keyboard[Action.MenuUp] = KeyCode.UpArrow;
+        InputMap_Keyboard[Action.MenuDown] = KeyCode.DownArrow;
 
-        InputMap_Keyboard.Add(Action.MainActionPrev, KeyCode.UpArrow);
-        InputMap_Keyboard.Add(Action.MainActionNext, KeyCode.DownArrow);
+        InputMap_Keyboard[Action.MainCategoryNext] = KeyCode.PageUp;
+        InputMap_Keyboard[Action.MainCategoryPrev] = KeyCode.PageDown;
 
-        InputMap_Keyboard.Add(Action.SubActionPrev, KeyCode.Home);
-        InputMap_Keyboard.Add(Action.SubActionNext, KeyCode.End);
+        InputMap_Keyboard[Action.SubCategoryPrev] = KeyCode.LeftBracket;  // [  — was LeftArrow (dup)
+        InputMap_Keyboard[Action.SubCategroyNext] = KeyCode.RightBracket; // ]  — was LeftArrow (dup)
 
-        InputMap_Keyboard.Add(Action.EnemyPrev, KeyCode.PageUp);
-        InputMap_Keyboard.Add(Action.EnemyNext, KeyCode.PageDown);
+        InputMap_Keyboard[Action.MainActionPrev] = KeyCode.Home;   // was UpArrow (dup w/ MenuUp)
+        InputMap_Keyboard[Action.MainActionNext] = KeyCode.End;    // was DownArrow (dup w/ MenuDown)
 
-        InputMap_Keyboard.Add(Action.Inventory, KeyCode.RightShift);
-        InputMap_Keyboard.Add(Action.MainMenu, KeyCode.RightControl);
-        InputMap_Keyboard.Add(Action.Execute, KeyCode.Space);
-        InputMap_Keyboard.Add(Action.Exit, KeyCode.Escape);
-        InputMap_Keyboard.Add(Action.Show, KeyCode.I);
-        InputMap_Keyboard.Add(Action.Skip, KeyCode.Backspace);
+        InputMap_Keyboard[Action.SubActionPrev] = KeyCode.Comma;   // ,
+        InputMap_Keyboard[Action.SubActionNext] = KeyCode.Period;  // .
 
-        InputMap_Keyboard.Add(Action.Purchase, KeyCode.Return);
-        InputMap_Keyboard.Add(Action.Delete, KeyCode.Backspace);
-        InputMap_Keyboard.Add(Action.Pause, KeyCode.Escape);
-        InputMap_Keyboard.Add(Action.ZoomIn, KeyCode.KeypadPlus);
-        InputMap_Keyboard.Add(Action.ZoomOut, KeyCode.KeypadMinus);
-        InputMap_Keyboard.Add(Action.ModeToggle, KeyCode.Tab);
-        InputMap_Keyboard.Add(Action.CenterOnPlayer, KeyCode.Keypad5);
-        InputMap_Keyboard.Add(Action.Jump, KeyCode.Space);
+        InputMap_Keyboard[Action.EnemyPrev] = KeyCode.PageUp;
+        InputMap_Keyboard[Action.EnemyNext] = KeyCode.PageDown;
 
-        InputMap_Keyboard.Add(Action.PanLeft, KeyCode.LeftArrow);
-        InputMap_Keyboard.Add(Action.PanRight, KeyCode.RightArrow);
-        InputMap_Keyboard.Add(Action.PanUp, KeyCode.UpArrow);
-        InputMap_Keyboard.Add(Action.PanDown, KeyCode.DownArrow);
-
+        // ── CONFIRM / CANCEL / ACTIONS ───────────────────
+        InputMap_Keyboard[Action.Execute] = KeyCode.Return;   // Confirm = Enter
+        InputMap_Keyboard[Action.Purchase] = KeyCode.Return;   // Purchase = Enter (same context family)
+        InputMap_Keyboard[Action.Cancel] = KeyCode.Escape;   // NEW — replaces Action.Exit
+        InputMap_Keyboard[Action.Pause] = KeyCode.Escape;   // Start equivalent (gamepad-only in new design)
+        InputMap_Keyboard[Action.Jump] = KeyCode.Space;
+        InputMap_Keyboard[Action.Skip] = KeyCode.Backspace; // context: dialog only
+        InputMap_Keyboard[Action.Delete] = KeyCode.Delete;    // was Backspace (dup w/ Skip)
+        InputMap_Keyboard[Action.Inventory] = KeyCode.I;        // was RightShift
+        InputMap_Keyboard[Action.Show] = KeyCode.F;        // was I (now taken by Inventory)
+        InputMap_Keyboard[Action.MainMenu] = KeyCode.Tab;      // was RightControl — see notes
     }
 
     public void InitGamepadMapping()

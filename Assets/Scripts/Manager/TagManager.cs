@@ -1,5 +1,6 @@
 using UnityEngine;
 
+
 public static class TagManager
 {
     private const string GameStateTagPrefix = "GameState_";
@@ -22,30 +23,39 @@ public static class TagManager
 
     public static void ActivateForState(string sceneTag, string playerTag)
     {
+        var log = new System.Text.StringBuilder();
+        log.AppendLine($"[TagManager] ActivateForState scene='{sceneTag}' player='{playerTag}'");
+
         foreach (GameObject obj in GameObject.FindObjectsOfType<GameObject>(true))
         {
             if (obj.CompareTag(NeverTag))
             {
+                log.AppendLine($"Never -> off: {obj.name} (was {obj.activeSelf})");
                 obj.SetActive(false);
                 continue;
             }
 
             if (obj.CompareTag(AlwaysTag))
             {
+                log.AppendLine($"Always -> on: {obj.name} (was {obj.activeSelf})");
                 obj.SetActive(true);
                 continue;
             }
 
             if (obj.CompareTag(sceneTag) || obj.CompareTag(playerTag))
             {
+                log.AppendLine($"match -> on: {obj.name} (tag {obj.tag}, was {obj.activeSelf})");
                 obj.SetActive(true);
                 continue;
             }
 
             if (obj.tag.StartsWith(GameStateTagPrefix))
             {
+                log.AppendLine($"GameState_ -> off: {obj.name} (tag {obj.tag})");
                 obj.SetActive(false);
             }
         }
+
+        Debug.Log(log.ToString());
     }
 }
