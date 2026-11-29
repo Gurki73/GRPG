@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3a71449f6b762e148a51a31719a1fab1, type: 3}
+  m_Name: DefaultHintSetup
+  m_EditorClassIdentifier: 
+  L_stick: {fileID: -312705339, guid: d1b1aa8f1f9315242a521d8abe8b57a3, type: 3}
+  R_stick: {fileID: 1422755725, guid: d1b1aa8f1f9315242a521d8abe8b57a3, type: 3}
+  StartSprite: {fileID: -453137442, guid: d1b1aa8f1f9315242a521d8abe8b57a3, type: 3}
+  Select: {fileID: 1474385954, guid: d1b1aa8f1f9315242a521d8abe8b57a3, type: 3}
+  Cross: {fileID: 236950422, guid: d1b1aa8f1f9315242a521d8abe8b57a3, type: 3}
+  L1: {fileID: -2100320460, guid: d1b1aa8f1f9315242a521d8abe8b57a3, type: 3}
+  R1: {fileID: -1641671514, guid: d1b1aa8f1f9315242a521d8abe8b57a3, type: 3}
+  L2: {fileID: -1857436115, guid: d1b1aa8f1f9315242a521d8abe8b57a3, type: 3}
+  R2: {fileID: 968404326, guid: d1b1aa8f1f9315242a521d8abe8b57a3, type: 3}
+  Triangle: {fileID: -863990773, guid: d1b1aa8f1f9315242a521d8abe8b57a3, type: 3}
+  Circle: {fileID: 1100025716, guid: d1b1aa8f1f9315242a521d8abe8b57a3, type: 3}
+  X: {fileID: 891648996, guid: d1b1aa8f1f9315242a521d8abe8b57a3, type: 3}
+  Square: {fileID: -1893618860, guid: d1b1aa8f1f9315242a521d8abe8b57a3, type: 3}
+  wasd: {fileID: -852354508, guid: d1b1aa8f1f9315242a521d8abe8b57a3, type: 3}
+  arrows: {fileID: 731270575, guid: d1b1aa8f1f9315242a521d8abe8b57a3, type: 3}
+  alt: {fileID: -385646094, guid: d1b1aa8f1f9315242a521d8abe8b57a3, type: 3}
+  space: {fileID: -385540148, guid: d1b1aa8f1f9315242a521d8abe8b57a3, type: 3}
+  ctrl: {fileID: -1976781780, guid: d1b1aa8f1f9315242a521d8abe8b57a3, type: 3}
+  enter: {fileID: -1787942850, guid: d1b1aa8f1f9315242a521d8abe8b57a3, type: 3}
+  shift: {fileID: 1625339439, guid: d1b1aa8f1f9315242a521d8abe8b57a3, type: 3}
+  empty: {fileID: -1183222166, guid: d1b1aa8f1f9315242a521d8abe8b57a3, type: 3}

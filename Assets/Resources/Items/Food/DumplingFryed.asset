@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: DumplingFryed
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: -1740299183, guid: d51592e6f3ec2674fb2448b1fec918e4, type: 3}
+  isCompound: 1
+  isMystery: 0
+  Neccesary: {fileID: 11400000, guid: e2464258e7b6e9a44b07809bc97e3e3c, type: 2}
+  Ingredients:
+  - {fileID: 11400000, guid: 1f629be752adefa4c8c0cb10e8ee7d1f, type: 2}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  Options: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000007000000
+  Type: 65
+  foodColors: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  isPickUp: 0
+  isItem: 1
+  isEdible: 0
+  isCompund: 1
+  region1: {fileID: 11400000, guid: cb5e5a5e246c16744947a021cf0b4999, type: 2}
+  region2: {fileID: 11400000, guid: c908e1ce445dfa84493f3acdcc07cb1c, type: 2}
+  region3: {fileID: 0}
+  storability: 365
+  weight: 9
+  volume: 9
+  price: 9
+  unitsPerPack: 20
+  usesLeft: 0
+  water: 83
+  carbs: 5
+  protein: 4
+  fat: 4
+  vitamin: 0
+  isNationalFood: 0
+  hasBeenEaten: 0

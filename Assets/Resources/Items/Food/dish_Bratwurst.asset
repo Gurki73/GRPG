@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: dish_Bratwurst
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: 309939864, guid: edd4bcb3863e45c44a2277357aeab756, type: 3}
+  isCompound: 1
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 11400000, guid: 28692eb8c8832054da93c4d765c41f57, type: 2}
+  - {fileID: 11400000, guid: 0fe57685fb8743345b0f22fc6ec0971c, type: 2}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  Options: 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000c000000
+  Type: 27
+  foodColors: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000050000000700000008000000
+  isPickUp: 0
+  isItem: 0
+  isEdible: 1
+  isCompund: 0
+  region1: {fileID: 0}
+  region2: {fileID: 0}
+  region3: {fileID: 0}
+  storability: 0
+  weight: 0
+  volume: 0
+  price: 0
+  unitsPerPack: 0
+  water: 0
+  carbs: 0
+  protein: 0
+  fat: 0
+  vitamin: 0
+  isNationalFood: 0
+  hasBeenEaten: 0

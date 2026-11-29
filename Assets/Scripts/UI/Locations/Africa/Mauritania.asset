@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Mauritania
+  m_EditorClassIdentifier: 
+  Flag: {fileID: 1352856370, guid: 73be620cf80d83145b7b5d85428ac597, type: 3}
+  theme: 18
+  countrySize: 0
+  localCurrency: 5
+  terrainCity: 1
+  terrainCountry: 4
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: bb3f0df509ec94247b2de4c5c9e45b1a, type: 2}
+  NationalFood: {fileID: 11400000, guid: 6b705744c8229b34bbfbe4715a0c2423, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 1
+  Neigbohrs:
+  - {fileID: 11400000, guid: 58bd37497686be5459e3b01a7acd74ef, type: 2}
+  - {fileID: 11400000, guid: 25aebbb4ef9276c40b797a7415da048e, type: 2}
+  - {fileID: 11400000, guid: 631f65929b415834b8cedc77dab7e4b3, type: 2}
+  BorderingSeas:
+  - {fileID: 11400000, guid: a426119a934bc0147801708444cab397, type: 2}
+  clip: {fileID: 0}
+  hasAirport: 0

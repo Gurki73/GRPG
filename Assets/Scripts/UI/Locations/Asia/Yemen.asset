@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Yemen
+  m_EditorClassIdentifier: 
+  Flag: {fileID: 1721478008, guid: f6e1c93eef1983e4aad25d0547d48cd8, type: 3}
+  theme: 20
+  countrySize: 0
+  localCurrency: 0
+  terrainCity: 1
+  terrainCountry: 4
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: 2f4840faf05308946a73ba9e9e385a47, type: 2}
+  NationalFood: {fileID: 11400000, guid: 2864101251f469442b3081b90bba074a, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 0
+  Neigbohrs:
+  - {fileID: 11400000, guid: 55586334540e9ae44a23874cabfc38da, type: 2}
+  - {fileID: 11400000, guid: 89a5cc82bcabb604185d8d077a8b048c, type: 2}
+  BorderingSeas:
+  - {fileID: 11400000, guid: f1cc22082b7ff2141baa725f19fe3ee6, type: 2}
+  - {fileID: 11400000, guid: 1aad4daeac200cd409fdeb084426be0c, type: 2}
+  clip: {fileID: 0}
+  hasAirport: 0

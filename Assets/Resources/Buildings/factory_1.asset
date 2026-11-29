@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c5717e03989207429bcaa7626cac5b3, type: 3}
+  m_Name: factory_1
+  m_EditorClassIdentifier: 
+  buildingName: factory_1
+  description: 
+  sprite: {fileID: 2096515676, guid: e5d7966fa1e95d8459ce957f0489015e, type: 3}
+  tileSize: {x: 3, y: 2}
+  requiresRoadAccess: 0
+  cornerOnly: 0
+  edgeOnly: 0
+  nearWater: 0
+  wealth: 1
+  density: 2
+  floors: 1
+  buildingType: 1
+  accommodationTier: 0
+  restaurantTier: 0
+  shopType: 20
+  serviceType: 0
+  npcInteractionType: 0
+  visaSystemType: 0
+  gamblingType: 0
+  statsType: 0
+  appearanceType: 0
+  environmentType: 0
+  recyclingType: 0
+  cultures: []
+  themes: 
+  environmentTags: 
+  uniqueness: 0
+  hasInterior: 0
+  hasNPC: 0
+  maxOccupancy: 0
+  rank: 0
+  priceTier: 2
+  duration: 0
+  isPhotographable: 0
+  photoValue: 0
+  canHostEventSpace: 0
+  isEventSpaceOnly: 0
+  collectionArrayName: 
+  arrayIndex: -1
+  previewActions: []
+  previewRequirements: []
+  previewSchedule: 0
+  previewVisuals:
+    previewColor: {r: 1, g: 1, b: 1, a: 1}
+    previewTitleColor: '#FFFFFF'
+    showRankStars: 1
+    showTierBadge: 1
+    showEnvironmentTags: 1
+    showThemes: 1

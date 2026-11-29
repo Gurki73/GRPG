@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: PizzaHawai
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: -1874357380, guid: 625d4670793b78e4fb39e4b73abc8d42, type: 3}
+  isCompound: 1
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 11400000, guid: 1de2d7d2e6b8db24aba5ba12673784a2, type: 2}
+  - {fileID: 11400000, guid: d31c0f6da9a6d7443a0e0a7cb751fa88, type: 2}
+  - {fileID: 11400000, guid: 5241b2adee0f0cd4db87fd8356a20209, type: 2}
+  - {fileID: 11400000, guid: 27b6edb6136367740ba6f1423d6a7818, type: 2}
+  - {fileID: 11400000, guid: ac411ff47dd806d48ac46dc2092e2fd9, type: 2}
+  - {fileID: 0}
+  Options: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000003000000
+  Type: 54
+  foodColors: 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008000000040000000900000002000000
+  isPickUp: 0
+  isItem: 0
+  isEdible: 1
+  isCompund: 0
+  region1: {fileID: 0}
+  region2: {fileID: 0}
+  region3: {fileID: 0}
+  storability: 0
+  weight: 0
+  volume: 0
+  price: 0
+  unitsPerPack: 0
+  water: 0
+  carbs: 0
+  protein: 0
+  fat: 0
+  vitamin: 0
+  isNationalFood: 0
+  hasBeenEaten: 0

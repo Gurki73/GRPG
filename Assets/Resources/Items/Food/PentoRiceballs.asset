@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: PentoRiceballs
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: 33174725, guid: f69826ba5bc7af44caa68a6798a7024b, type: 3}
+  isCompound: 1
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 11400000, guid: 6370cec49f572004ea1bb7a4f52ff11c, type: 2}
+  - {fileID: 11400000, guid: 392bb6df01405c54ab46c348ad5e935b, type: 2}
+  - {fileID: 11400000, guid: ac14df02dfd8e7848aa3294d7d9b2697, type: 2}
+  - {fileID: 11400000, guid: 352f63f04e5370a4da70bb00c5ec2639, type: 2}
+  - {fileID: 11400000, guid: 83294289503a26248811d6cc93e9184f, type: 2}
+  - {fileID: 0}
+  Options: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000005000000
+  Type: 5
+  foodColors: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000500000007000000
+  isPickUp: 0
+  isItem: 1
+  isEdible: 1
+  isCompund: 0
+  region1: {fileID: 0}
+  region2: {fileID: 0}
+  region3: {fileID: 0}
+  storability: 0
+  weight: 0
+  volume: 0
+  price: 0
+  unitsPerPack: 0
+  water: 0
+  carbs: 0
+  protein: 0
+  fat: 0
+  vitamin: 0
+  isNationalFood: 0
+  hasBeenEaten: 0

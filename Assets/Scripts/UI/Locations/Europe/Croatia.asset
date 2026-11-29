@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Croatia
+  m_EditorClassIdentifier: 
+  Flag: {fileID: -1422492645, guid: 040ed4c21a9af3c48b9dd0aa0da54639, type: 3}
+  theme: 8
+  countrySize: 0
+  localCurrency: 0
+  terrainCity: 1
+  terrainCountry: 3
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: 0ce6a87c685e8d347a86616a3f692edb, type: 2}
+  NationalFood: {fileID: 11400000, guid: 440be26f82307b44bab22f3ce48a1ed3, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 4
+  Neigbohrs:
+  - {fileID: 11400000, guid: 0051c0707ec489f488e1338e09898df5, type: 2}
+  - {fileID: 11400000, guid: 5f449cb81f63ac748b54de2ededab935, type: 2}
+  - {fileID: 11400000, guid: 52ebb60a0d8019f4391ef895b46e4a9b, type: 2}
+  - {fileID: 11400000, guid: 2c268513fea31544e89940193b8c9a4b, type: 2}
+  BorderingSeas:
+  - {fileID: 11400000, guid: 1a4f4d85bb7cf714eb3f4bb386dde62c, type: 2}
+  clip: {fileID: 0}
+  hasAirport: 0

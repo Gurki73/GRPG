@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: Spices
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: 802209179, guid: c88d2d5bddf18cf499272034a333533a, type: 3}
+  isCompound: 1
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 11400000, guid: c7e3fdfa7213f6444ae3aabc6aa5749a, type: 2}
+  - {fileID: 11400000, guid: 61ae575bcee1079469e9510c93f558d6, type: 2}
+  - {fileID: 11400000, guid: e83c9483b6b62c44a8a4f0c00ee2d711, type: 2}
+  - {fileID: 11400000, guid: 4afc505897897cf478694e3a69d647ce, type: 2}
+  - {fileID: 11400000, guid: 6e81bf3704a0f7243a3a6b8ad79ed190, type: 2}
+  - {fileID: 11400000, guid: 6a3329c2b378a914bb936fcc1c4614ae, type: 2}
+  Options: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000006000000
+  Type: 73
+  foodColors: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000020000000500000008000000
+  isPickUp: 0
+  isItem: 1
+  isEdible: 0
+  isCompund: 1
+  region1: {fileID: 11400000, guid: 9d54ab21f3110374cbb418046ec6438d, type: 2}
+  region2: {fileID: 11400000, guid: 6026d790ec6c4fa498a40d35d5c03e9b, type: 2}
+  region3: {fileID: 11400000, guid: 74e6912b4826efb419bdad65efe0e771, type: 2}
+  storability: 999
+  weight: 200
+  volume: 200
+  price: 500
+  unitsPerPack: 100
+  usesLeft: 0
+  water: 5
+  carbs: 25
+  protein: 12
+  fat: 8
+  vitamin: 0
+  isNationalFood: 0
+  hasBeenEaten: 0

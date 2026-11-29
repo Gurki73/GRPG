@@ -1,0 +1,838 @@
+fileFormatVersion: 2
+guid: 162d3dcf06d28264f903d404b8017eb6
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 11
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Building_192x192 1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 908.3333
+        width: 181.66667
+        height: 181.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01e8e157af48c6f42bdd6c624cc1b218
+      internalID: 1376565652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_192x192 1_1
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 908.3333
+        width: 181.66667
+        height: 181.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59a38df4e548ecc438eee227757bcc52
+      internalID: -1535734185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_192x192 1_2
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 908.3333
+        width: 181.66667
+        height: 181.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60f99bb8f02e50e43ae3753af1848ee0
+      internalID: -341227895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_192x192 1_3
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 908.3333
+        width: 181.66667
+        height: 181.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 346d1eb85c77d0441b2149b0670e00e5
+      internalID: 1839934841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_192x192 1_4
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 908.3333
+        width: 181.66667
+        height: 181.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2edb5680af3e7f4b95e97d07e200547
+      internalID: 1169238815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_192x192 1_5
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 908.3333
+        width: 181.66667
+        height: 181.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8893025b8727ae342b998626cbccb0ea
+      internalID: -256585786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_192x192 1_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 727.3333
+        width: 181.66667
+        height: 181.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b411cb6a21ac9d4da3071fae0ee74a1
+      internalID: -1438043183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_192x192 1_7
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 727.3333
+        width: 181.66667
+        height: 181.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d111248bdf517904094711e4b4c98e82
+      internalID: -87207905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_192x192 1_8
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 727.3333
+        width: 181.66667
+        height: 181.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6e126dbff133be4693a0160927ebc1b
+      internalID: -2128060191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_192x192 1_9
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 727.3333
+        width: 181.66667
+        height: 181.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 871b6ae0ae0e6b5488e3bd7fd1ca2dc2
+      internalID: -211618617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_192x192 1_10
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 727.3333
+        width: 181.66667
+        height: 181.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4f8c1c392762cf439bc431d55a51e47
+      internalID: 1325040405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_192x192 1_11
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 727.3333
+        width: 181.66667
+        height: 181.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 583a87f7532637144a6bcabdc9256a93
+      internalID: 2134874588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_192x192 1_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 546.3333
+        width: 181.66667
+        height: 181.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebe18b1db63b45049b10afabbaffb1db
+      internalID: -185342277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_192x192 1_13
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 546.3333
+        width: 181.66667
+        height: 181.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e973f60e461c30c44b87525cbcc6d2a9
+      internalID: -1459238851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_192x192 1_14
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 546.3333
+        width: 181.66667
+        height: 181.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66a925a56dbfb0445ba1a0177abf147f
+      internalID: -1315689106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_192x192 1_15
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 546.3333
+        width: 181.66667
+        height: 181.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 048f20cf363cb1b4da1d4ef55c35cc7d
+      internalID: 135753255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_192x192 1_16
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 546.3333
+        width: 181.66667
+        height: 181.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b51d5bad5c25aa42a0125fbaa003efb
+      internalID: 1276393324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_192x192 1_17
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 546.3333
+        width: 181.66667
+        height: 181.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e171b89e5842384ea1d9a2b0b8fef03
+      internalID: 1476462424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_192x192 1_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 365.3333
+        width: 181.66667
+        height: 181.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a942cbcac164f545be1366bb48e2e0f
+      internalID: -1226618148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_192x192 1_19
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 365.3333
+        width: 181.66667
+        height: 181.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b726e77400d2596439e29a239fec35e7
+      internalID: 1104768473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_192x192 1_20
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 365.3333
+        width: 181.66667
+        height: 181.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04dfddc3828344e4ebd28e88f864e2de
+      internalID: 902288369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_192x192 1_21
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 365.3333
+        width: 181.66667
+        height: 181.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: caaa3419744a4024fb63dbb4621c1dcc
+      internalID: 74491046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_192x192 1_22
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 365.3333
+        width: 181.66667
+        height: 181.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9bd052473a5de34f9530c89c5d34af1
+      internalID: -328036727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_192x192 1_23
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 365.3333
+        width: 181.66667
+        height: 181.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e377706ad3e6ab34aa157b298dc0df64
+      internalID: 803027113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_192x192 1_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 184.33333
+        width: 181.66667
+        height: 181.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88cc272a4a36c514daa0ae915cd122c7
+      internalID: -1195938056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_192x192 1_25
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 184.33333
+        width: 181.66667
+        height: 181.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca570e92b6d96e240ba5481f7b896ea2
+      internalID: 1589549096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_192x192 1_26
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 184.33333
+        width: 181.66667
+        height: 181.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebfed57c5280ed14b9acfd88e47e7eb3
+      internalID: -247715134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_192x192 1_27
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 184.33333
+        width: 181.66667
+        height: 181.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be669f9e102c56d448450c250da50e8c
+      internalID: 1289044794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_192x192 1_28
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 184.33333
+        width: 181.66667
+        height: 181.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b4080ead67837a4b88782aa8072c8b7
+      internalID: 508358522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_192x192 1_29
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 184.33333
+        width: 181.66667
+        height: 181.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a725d8470b034c94f856a4b990e4bad3
+      internalID: -1009323112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_192x192 1_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3.3333282
+        width: 181.66667
+        height: 181.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e448f0480ffcebc4fbe768d4b8d2d100
+      internalID: -343857610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_192x192 1_31
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 3.3333282
+        width: 181.66667
+        height: 181.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6dc009c3d0fc5c74a84ee579a9509d7c
+      internalID: 1547194755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Building_192x192 1_1: -1535734185
+      Building_192x192 1_10: 1325040405
+      Building_192x192 1_5: -256585786
+      Building_192x192 1_25: 1589549096
+      Building_192x192 1_12: -185342277
+      Building_192x192 1_24: -1195938056
+      Building_192x192 1_13: -1459238851
+      Building_192x192 1_14: -1315689106
+      Building_192x192 1_15: 135753255
+      Building_192x192 1_31: 1547194755
+      Building_192x192 1_0: 1376565652
+      Building_192x192 1_8: -2128060191
+      Building_192x192 1_17: 1476462424
+      Building_192x192 1_2: -341227895
+      Building_192x192 1_27: 1289044794
+      Building_192x192 1_3: 1839934841
+      Building_192x192 1_19: 1104768473
+      Building_192x192 1_4: 1169238815
+      Building_192x192 1_30: -343857610
+      Building_192x192 1_9: -211618617
+      Building_192x192 1_16: 1276393324
+      Building_192x192 1_18: -1226618148
+      Building_192x192 1_22: -328036727
+      Building_192x192 1_20: 902288369
+      Building_192x192 1_21: 74491046
+      Building_192x192 1_6: -1438043183
+      Building_192x192 1_23: 803027113
+      Building_192x192 1_28: 508358522
+      Building_192x192 1_29: -1009323112
+      Building_192x192 1_7: -87207905
+      Building_192x192 1_11: 2134874588
+      Building_192x192 1_26: -247715134
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

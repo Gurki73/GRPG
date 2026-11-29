@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Slovenia
+  m_EditorClassIdentifier: 
+  Flag: {fileID: 2067976626, guid: be8a3b2c1052a3148ad817bdb0f5c31d, type: 3}
+  countrySize: 0
+  localCurrency: 34
+  terrainCity: 1
+  terrainCountry: 6
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: 0ce6a87c685e8d347a86616a3f692edb, type: 2}
+  NationalFood: {fileID: 11400000, guid: d4a4a78f6f71603428bfb702eb0446a7, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 4
+  Neigbohrs:
+  - {fileID: 11400000, guid: df940e0cc54f7f440b122c05319fd9d3, type: 2}
+  - {fileID: 11400000, guid: 0f07f993cf968d2408283a0b4d03ee5e, type: 2}
+  - {fileID: 11400000, guid: 5f449cb81f63ac748b54de2ededab935, type: 2}
+  - {fileID: 11400000, guid: a24cdd24b0e23404eb00d5d5fd7c6ffe, type: 2}
+  BorderingSeas:
+  - {fileID: 11400000, guid: 1a4f4d85bb7cf714eb3f4bb386dde62c, type: 2}
+  clip: {fileID: 0}
+  hasAirport: 0

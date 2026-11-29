@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: Pretzel_Butter
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: 807042853, guid: 12af194d79e175d458ae379bd65dfc12, type: 3}
+  isCompound: 1
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 11400000, guid: 1cebba4b4df2dbb459226cb2c0c2115f, type: 2}
+  - {fileID: 11400000, guid: bbde19b92df7a2142a474506bea6c150, type: 2}
+  - {fileID: 11400000, guid: f0879759f8e528542926095b38d396b8, type: 2}
+  - {fileID: 11400000, guid: fc2327dc4d5ff4444a7f11e499f2549b, type: 2}
+  - {fileID: 11400000, guid: 4f0d12322b2d34e45ac289022bae441c, type: 2}
+  - {fileID: 11400000, guid: fa442a847b046f243bd8cdb07952dae1, type: 2}
+  Options: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000007000000
+  Type: 4
+  foodColors: 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000009000000
+  isPickUp: 0
+  isItem: 1
+  isEdible: 1
+  isCompund: 1
+  region1: {fileID: 11400000, guid: cb5e5a5e246c16744947a021cf0b4999, type: 2}
+  region2: {fileID: 11400000, guid: 5e635c93f2db3454fa8d5d9a461f31e2, type: 2}
+  region3: {fileID: 11400000, guid: 0ce6a87c685e8d347a86616a3f692edb, type: 2}
+  storability: 21
+  weight: 150
+  volume: 85
+  price: 270
+  unitsPerPack: 4
+  usesLeft: 0
+  water: 55
+  carbs: 5
+  protein: 18
+  fat: 22
+  vitamin: 0
+  isNationalFood: 0
+  hasBeenEaten: 0

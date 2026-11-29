@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: Nat_Suya
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: 1059741682, guid: 1fe920faa10b8a04eb8e4d146b8c8243, type: 3}
+  isCompound: 1
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 11400000, guid: 5a518e40597c2fa42bf946bad5017882, type: 2}
+  - {fileID: 11400000, guid: c84a74abcd212744086f57b4494c64b3, type: 2}
+  - {fileID: 11400000, guid: 71455053020af694b859318fb5781941, type: 2}
+  - {fileID: 11400000, guid: c7e3fdfa7213f6444ae3aabc6aa5749a, type: 2}
+  - {fileID: 11400000, guid: db016c622ba588e41975790dbf1c4060, type: 2}
+  - {fileID: 11400000, guid: a0174553a4ac32d4c84e91defc818a66, type: 2}
+  Options: 00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  Type: 72
+  foodColors: 00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000700000002000000
+  isPickUp: 0
+  isItem: 0
+  isEdible: 1
+  isCompund: 0
+  region1: {fileID: 11400000, guid: 3fa11fb15e3e07f4ab60763b68c7ad45, type: 2}
+  region2: {fileID: 0}
+  region3: {fileID: 0}
+  storability: 0
+  weight: 0
+  volume: 0
+  price: 0
+  unitsPerPack: 0
+  usesLeft: 0
+  water: 0
+  carbs: 0
+  protein: 0
+  fat: 0
+  vitamin: 0
+  isNationalFood: 1
+  hasBeenEaten: 0

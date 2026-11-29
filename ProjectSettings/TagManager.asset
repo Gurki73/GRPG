@@ -1,0 +1,158 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Item
+  - Food
+  - Fruit
+  - Collector
+  - Ground
+  - Wall
+  - TrapDoor
+  - Ladder
+  - CameraBoundary
+  - Edgecover
+  - GameState_Sidscroller
+  - GameState_Player
+  - Always
+  - Never
+  - Taskbar
+  - SeaMap
+  - Supermarket_item
+  - Pond
+  - Pit
+  - Hole
+  - GameState_City
+  - GameState_CityPlayer
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - UI-Effects
+  - Water
+  - UI
+  - 
+  - Invisble
+  - 
+  - Interactive
+  - Player
+  - Walls
+  - Ladder
+  - Ground
+  - Grabable
+  - Platform
+  - CaveEntrance
+  - Water
+  - Pit
+  - Street
+  - Building
+  - Enemy
+  - EdgeCover
+  - Smoke
+  - Weather
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Sky_static_Background
+    uniqueID: 2943754379
+    locked: 0
+  - name: 'Sky_static_Movement  '
+    uniqueID: 2511467161
+    locked: 0
+  - name: Sky_static_Weather
+    uniqueID: 1174173967
+    locked: 0
+  - name: Landscape_Midground
+    uniqueID: 414910715
+    locked: 0
+  - name: Landscape_Midground_Details
+    uniqueID: 2601221259
+    locked: 0
+  - name: Landscape_Midground_Weather
+    uniqueID: 3756069409
+    locked: 0
+  - name: Task_Menu
+    uniqueID: 1268861697
+    locked: 0
+  - name: Cave_Midground
+    uniqueID: 2913014285
+    locked: 0
+  - name: Cave_Midground_Details
+    uniqueID: 423247719
+    locked: 0
+  - name: Room_Walls
+    uniqueID: 1090158719
+    locked: 0
+  - name: Room_Walls_Details
+    uniqueID: 2001623961
+    locked: 0
+  - name: Room_Furniture_Back
+    uniqueID: 3025030393
+    locked: 0
+  - name: Room_Furniture_Back_Details
+    uniqueID: 325027255
+    locked: 0
+  - name: Room_Furniture
+    uniqueID: 9932177
+    locked: 0
+  - name: Room_Furniture_Details
+    uniqueID: 3230410961
+    locked: 0
+  - name: Path_Main_Vegetation_Back
+    uniqueID: 3960848669
+    locked: 0
+  - name: Path_Main_Details_Back
+    uniqueID: 1659192107
+    locked: 0
+  - name: Path_Main
+    uniqueID: 3015556651
+    locked: 0
+  - name: Enemys_Back
+    uniqueID: 2232674001
+    locked: 0
+  - name: Cave
+    uniqueID: 2423256905
+    locked: 0
+  - name: CavePath
+    uniqueID: 4172478897
+    locked: 0
+  - name: Player
+    uniqueID: 829589997
+    locked: 0
+  - name: Enemys_Front
+    uniqueID: 1007201641
+    locked: 0
+  - name: Path_Main_Details_Front
+    uniqueID: 651876991
+    locked: 0
+  - name: Path_Main_Vegetation_Front
+    uniqueID: 2708457
+    locked: 0
+  - name: EdgeCoverCave
+    uniqueID: 2796593643
+    locked: 0
+  - name: EdgeCovers
+    uniqueID: 2359181049
+    locked: 0
+  - name: Menu_Hints
+    uniqueID: 2205512337
+    locked: 0
+  - name: Menu_Action
+    uniqueID: 1973317625
+    locked: 0
+  - name: Menu_Messages
+    uniqueID: 3537195807
+    locked: 0
+  - name: Menu_Pause
+    uniqueID: 912594825
+    locked: 0

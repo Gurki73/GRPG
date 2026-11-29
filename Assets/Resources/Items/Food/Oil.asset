@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: Oil
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: 2123689027, guid: 93d106fce516b944da54527eb5e3d8c0, type: 3}
+  isCompound: 1
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 11400000, guid: 1f629be752adefa4c8c0cb10e8ee7d1f, type: 2}
+  - {fileID: 11400000, guid: 99ce5b8d7dec3e448b14ae880c6af032, type: 2}
+  - {fileID: 11400000, guid: 1412e04718bca1d4da3478e62fec2caa, type: 2}
+  - {fileID: 11400000, guid: a58fa8c0fd48f9448a8d433f012746f5, type: 2}
+  - {fileID: 11400000, guid: ab88eb5c83f65e849a2a089b1cae79a8, type: 2}
+  - {fileID: 11400000, guid: 8e293c0160402634eba5dd1b131d686a, type: 2}
+  Options: 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000b000000
+  Type: 65
+  foodColors: 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000005000000
+  isPickUp: 0
+  isItem: 1
+  isEdible: 0
+  isCompund: 1
+  region1: {fileID: 11400000, guid: c2ca95a343e203147857d6e53be5bbc0, type: 2}
+  region2: {fileID: 0}
+  region3: {fileID: 0}
+  storability: 30
+  weight: 25
+  volume: 25
+  price: 50
+  unitsPerPack: 4
+  usesLeft: 0
+  water: 95
+  carbs: 0
+  protein: 0
+  fat: 0
+  vitamin: 0
+  isNationalFood: 0
+  hasBeenEaten: 0

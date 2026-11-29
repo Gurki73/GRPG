@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Malawi
+  m_EditorClassIdentifier: 
+  Flag: {fileID: 159348996, guid: 5cb38b4547e73e948959b345f9b58af5, type: 3}
+  theme: 11
+  countrySize: 0
+  localCurrency: 18
+  terrainCity: 1
+  terrainCountry: 3
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: 5b1ee09babaa4ef4796b6b96aa36d4be, type: 2}
+  NationalFood: {fileID: 11400000, guid: c27bc4733341523468569e2bc1ca7b98, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 0
+  Neigbohrs:
+  - {fileID: 11400000, guid: 103b860de74f10b45aab8c2e9d640de7, type: 2}
+  - {fileID: 11400000, guid: c0faffa1872e3bd4ebfe617280243904, type: 2}
+  - {fileID: 11400000, guid: 745e9ad153c554b41b1704928e266332, type: 2}
+  BorderingSeas: []
+  clip: {fileID: 0}
+  hasAirport: 0

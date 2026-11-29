@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Oman
+  m_EditorClassIdentifier: 
+  Flag: {fileID: -1331493093, guid: f6e1c93eef1983e4aad25d0547d48cd8, type: 3}
+  theme: 9
+  countrySize: 0
+  localCurrency: 10
+  terrainCity: 0
+  terrainCountry: 10
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: 2f4840faf05308946a73ba9e9e385a47, type: 2}
+  NationalFood: {fileID: 11400000, guid: 682d4cf6868e77546a1160b4bfc3c416, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 0
+  Neigbohrs:
+  - {fileID: 11400000, guid: ab3933e1340423c458c8709a69014a97, type: 2}
+  - {fileID: 11400000, guid: b2c8d30027d34e94fbf9ab790f277df1, type: 2}
+  - {fileID: 11400000, guid: 55586334540e9ae44a23874cabfc38da, type: 2}
+  BorderingSeas:
+  - {fileID: 11400000, guid: 1aad4daeac200cd409fdeb084426be0c, type: 2}
+  clip: {fileID: 0}
+  hasAirport: 0

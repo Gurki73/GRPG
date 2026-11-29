@@ -1,0 +1,2092 @@
+fileFormatVersion: 2
+guid: b59db5104b4d1594a9469481b0d6cb95
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 11
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Monster_and_Animals_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1040
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f36310cf045021749b96f13549e5e024
+      internalID: 2065575682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_1
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 1040
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13ca8acbfdb2f5744a7f38c851677e70
+      internalID: -754974829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_2
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 1040
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 288746f1b8dddeb42878f29e07e84327
+      internalID: 213813411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_3
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 1040
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06e6b3cad43496748b9b054349891404
+      internalID: 1440380201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_4
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 1040
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4108daa1bda175409181c5fe7b97205
+      internalID: -1681589775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_5
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 1040
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15c15ac0bbc463545b34dd8e9cf330fa
+      internalID: 997145302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_6
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 1040
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 073460e967df3ac4ba3d235549080f1e
+      internalID: -1528881547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_7
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 1040
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a85300f733032a14c87e10b9985a631d
+      internalID: 739264948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_8
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 1040
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b55668a9b975102479181b508ac2a538
+      internalID: -1819456785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_9
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 1040
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 968a8c2b7a2436e47bb457b12da79d7e
+      internalID: -1119280629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_10
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 910
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29270bba366cd9b42bbf5ecf0098eeb3
+      internalID: -279413989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_11
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 910
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e046b689a710c6d41b322565284d308f
+      internalID: 702021131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_12
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 910
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc7006f106898c04398b3af2a7141b62
+      internalID: -503779351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_13
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 910
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4d0d858ac4d51841afe5096a48ba83e
+      internalID: -1074024449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_14
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 910
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b79ed9d43a0011041a2d1fc34c10ea21
+      internalID: -672994259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_15
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 910
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75b7077e3f42f2144a1f31d5312d1517
+      internalID: 21670655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_16
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 910
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 397a104ebb39f0d4d9f7874a98a0090c
+      internalID: -78374076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_17
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 910
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a399f81dff38d064da29d8acb6d030eb
+      internalID: 566579935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_18
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 910
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8acf1927cbf359d479a50e7a4f563d0a
+      internalID: 165282275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_19
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 910
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35b6f7007c80bff4484def8d7f7f7d6e
+      internalID: 283126611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_20
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 780
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3badafd8f4b424749925f5db53344513
+      internalID: -376697512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_21
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 780
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f007fc16439c725469c48309a3a47d71
+      internalID: 1729014979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_22
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 780
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e92d2bacc2ffc843b197dbe66658a03
+      internalID: -2082312300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_23
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 780
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8857de0abb2efc04daf11a5cda93ba4f
+      internalID: 1668779007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_24
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 780
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8241fef288f550b4098a32a46856fe9b
+      internalID: 628991574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_25
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 780
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7338e56ef60b83249b38a0ae9900a0b5
+      internalID: 120748432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_26
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 780
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c7c16af8b01f354fa1fa63f4db97932
+      internalID: -2064554980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_27
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 780
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bb1fc67f04b117489d6766b9d74d5ff
+      internalID: 1885356267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_28
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 780
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfc625cfe87f3d344a878d127cd8efd2
+      internalID: -1908973372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_29
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 780
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 622f748f64cd11945a9fde01e1017f4d
+      internalID: 2062587607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_30
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 650
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d503bd3a41a5597418c3f7f404fa53c8
+      internalID: -204705304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_31
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 650
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7727c05ce72aaee48bf4594b483db67f
+      internalID: 954885809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_32
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 650
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c41b004a82b18594387d01817b0ce4ad
+      internalID: 796679820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_33
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 650
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f159cb3a24f996440958e4a72c248844
+      internalID: -1534533397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_34
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 650
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65acf9f6d3568334782897efda20a75f
+      internalID: 1410441133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_35
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 650
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 427db68ee2320bc448e3c32f03a488fb
+      internalID: 1142645646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_36
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 650
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b789edfdae63050408d97408bc8e55d6
+      internalID: -1045320874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_37
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 650
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae943fd0e82ed7e4d9a66e60a99385d4
+      internalID: 1538525047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_38
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 650
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d4fe08c773e96f4584c7a6c5c90c673
+      internalID: 1606340143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_39
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 650
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce87f4e92f3414a47b7c2ee2096d059d
+      internalID: -385531107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_40
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 520
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14047e6caef84414a8c4ab3867493e33
+      internalID: 1106896075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_41
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 520
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b740068cd1845ae4790bf489450deb3d
+      internalID: -842263267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_42
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 520
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6970ddf9984af5d40b830046a33cb205
+      internalID: 2069959909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_43
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 520
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4d97ee4bf97b3143b5de6972eb32674
+      internalID: 911266151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_44
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 520
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c7762be2ee3306449db84216e3f47ca
+      internalID: -1776380907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_45
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 520
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 686f525576be5ff4dbdab8b05856d583
+      internalID: 300542989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_46
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 520
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d993e276940d29c40aa14ae548093913
+      internalID: 1962203668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_47
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 520
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a240865a5447ae34a82650364c3bff6f
+      internalID: 2144334393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_48
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 520
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb0159485a63dae4a9d1fd25f518e178
+      internalID: 817891895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_49
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 520
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b7a3bba2d0446040b2253ec7e13e8ad
+      internalID: 148087277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_50
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 390
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2183d15b4148a654184d4e9dc8af559d
+      internalID: 365471031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_51
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 390
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2dc154f0f0267dd4f9b2a568e3ec136a
+      internalID: -2021887400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_52
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 390
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 020c4a6374486d34aa3f6afd9784da1b
+      internalID: 1773337764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_53
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 390
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5396ec8382f0f5141826d64463a73bb5
+      internalID: 1888501570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_54
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 390
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d460bac00f1f1449bb29a64150b4d9d
+      internalID: 885039160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_55
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 390
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea07014733d6be24d94ae25d8a2bed44
+      internalID: 2003090468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_56
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 390
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1702d8a078a5ee4b9dc344c39a5185c
+      internalID: -1802582862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_57
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 390
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db685ee570d7d4947be94a99eef10ecd
+      internalID: 1782571539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_58
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 390
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f51c2758f7909f94ca2a1e38caf442e2
+      internalID: -1613491716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_59
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 390
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2262ad79739c0e6469f487758c165cff
+      internalID: 565890683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_60
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 260
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d73d701c1e0f9341bfc6710e6c1fd81
+      internalID: 998159970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_61
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 260
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10cb8282a8e03ea4fb397a0788acce79
+      internalID: -237822052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_62
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 260
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46e8e76ffe43afc4c80bbf4aa2016379
+      internalID: -1995955267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_63
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 260
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1143ff2d25d57ca4cb2af73f08b01823
+      internalID: 1343560947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_64
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 260
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3739b823707b90849b2953654dac602a
+      internalID: 1512217793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_65
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 260
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0df95fe1c83436a4f85d4db4feddbfb3
+      internalID: -267906584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_66
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 260
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 042d80bd6991d2f40bab5a946fcb75c3
+      internalID: -2103367840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_67
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 260
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4548c3673405e546b4e3714bfcb5463
+      internalID: -739752322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_68
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 260
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a476496286334f14c8e8f1d5d225205b
+      internalID: 455523451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_69
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 260
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1035371f6e58a0a4ab7c2782e1952918
+      internalID: 1953952207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_70
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 130
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41711518f5b7499408a0564e9b4cff31
+      internalID: 276116010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_71
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 130
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c89f95bf7df6c8c4f989facd45a0d8b3
+      internalID: 36255044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_72
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 130
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9771642a33e567a4b86716aecd7d2317
+      internalID: 554600781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_73
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 130
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4946cc8414a1a50458d00a028d7f063b
+      internalID: 1874116844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_74
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 130
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acfc307e373673641a03ddb7848a8b90
+      internalID: -906310428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_75
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 130
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03b57f681dbdbf04fa681174eac0487c
+      internalID: 1223903412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_76
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 130
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d5f8b3ba55d4a747a412834269c77df
+      internalID: -721693974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_77
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 130
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9dc4cf1285be5d44b84129f375c6a482
+      internalID: 2088370909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_78
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 130
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef392482b926fdd4ba9ad53a252b3ce2
+      internalID: 1050585240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_79
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 130
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16aea56270b1a1747b13112080d8c642
+      internalID: -1385098919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_80
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 0
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 218386c9c9af5224a963920396b2d2d4
+      internalID: -2065350787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_81
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 0
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8764cbab6a20af448d3392e67243a31
+      internalID: -127915029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_82
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 0
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 316ad74162458ab4cbbbbfc3f52280ec
+      internalID: -667451278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_83
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 0
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47b0f6b31864f2444afface89c43576b
+      internalID: -1337434616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_84
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 0
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 571ab1640f7e336479954c05f679ce05
+      internalID: 302082493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_85
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 0
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d2ae0d4d14871c44b3a890cbad55c90
+      internalID: -1422588567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_86
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 0
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78788c283eb3ebe4f9fd564a1f1c842c
+      internalID: -1791680918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_87
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 0
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f5b35bc9aaca6f4aafad3d168a78602
+      internalID: 1690751585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_and_Animals_88
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 0
+        width: 128
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 143ba5760ebebd147b492456e42ca088
+      internalID: -1538715096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Monster_and_Animals_9: -1119280629
+      Monster_and_Animals_39: -385531107
+      Monster_and_Animals_19: 283126611
+      Monster_and_Animals_76: -721693974
+      Monster_and_Animals_6: -1528881547
+      Monster_and_Animals_40: 1106896075
+      Monster_and_Animals_84: 302082493
+      Monster_and_Animals_68: 455523451
+      Monster_and_Animals_12: -503779351
+      Monster_and_Animals_30: -204705304
+      Monster_and_Animals_1: -754974829
+      Monster_and_Animals_59: 565890683
+      Monster_and_Animals_7: 739264948
+      Monster_and_Animals_47: 2144334393
+      Monster_and_Animals_0: 2065575682
+      Monster_and_Animals_31: 954885809
+      Monster_and_Animals_21: 1729014979
+      Monster_and_Animals_64: 1512217793
+      Monster_and_Animals_79: -1385098919
+      Monster_and_Animals_66: -2103367840
+      Monster_and_Animals_8: -1819456785
+      Monster_and_Animals_60: 998159970
+      Monster_and_Animals_38: 1606340143
+      Monster_and_Animals_32: 796679820
+      Monster_and_Animals_85: -1422588567
+      Monster_and_Animals_82: -667451278
+      Monster_and_Animals_62: -1995955267
+      Monster_and_Animals_24: 628991574
+      Monster_and_Animals_18: 165282275
+      Monster_and_Animals_5: 997145302
+      Monster_and_Animals_35: 1142645646
+      Monster_and_Animals_50: 365471031
+      Monster_and_Animals_75: 1223903412
+      Monster_and_Animals_15: 21670655
+      Monster_and_Animals_45: 300542989
+      Monster_and_Animals_29: 2062587607
+      Monster_and_Animals_44: -1776380907
+      Monster_and_Animals_22: -2082312300
+      Monster_and_Animals_77: 2088370909
+      Monster_and_Animals_28: -1908973372
+      Monster_and_Animals_71: 36255044
+      Monster_and_Animals_36: -1045320874
+      Monster_and_Animals_54: 885039160
+      Monster_and_Animals_52: 1773337764
+      Monster_and_Animals_78: 1050585240
+      Monster_and_Animals_74: -906310428
+      Monster_and_Animals_69: 1953952207
+      Monster_and_Animals_27: 1885356267
+      Monster_and_Animals_73: 1874116844
+      Monster_and_Animals_87: 1690751585
+      Monster_and_Animals_17: 566579935
+      Monster_and_Animals_81: -127915029
+      Monster_and_Animals_58: -1613491716
+      Monster_and_Animals_42: 2069959909
+      Monster_and_Animals_46: 1962203668
+      Monster_and_Animals_61: -237822052
+      Monster_and_Animals_83: -1337434616
+      Monster_and_Animals_33: -1534533397
+      Monster_and_Animals_55: 2003090468
+      Monster_and_Animals_48: 817891895
+      Monster_and_Animals_43: 911266151
+      Monster_and_Animals_25: 120748432
+      Monster_and_Animals_10: -279413989
+      Monster_and_Animals_88: -1538715096
+      Monster_and_Animals_67: -739752322
+      Monster_and_Animals_26: -2064554980
+      Monster_and_Animals_53: 1888501570
+      Monster_and_Animals_56: -1802582862
+      Monster_and_Animals_34: 1410441133
+      Monster_and_Animals_65: -267906584
+      Monster_and_Animals_11: 702021131
+      Monster_and_Animals_23: 1668779007
+      Monster_and_Animals_41: -842263267
+      Monster_and_Animals_57: 1782571539
+      Monster_and_Animals_63: 1343560947
+      Monster_and_Animals_86: -1791680918
+      Monster_and_Animals_37: 1538525047
+      Monster_and_Animals_80: -2065350787
+      Monster_and_Animals_13: -1074024449
+      Monster_and_Animals_70: 276116010
+      Monster_and_Animals_2: 213813411
+      Monster_and_Animals_3: 1440380201
+      Monster_and_Animals_4: -1681589775
+      Monster_and_Animals_16: -78374076
+      Monster_and_Animals_49: 148087277
+      Monster_and_Animals_72: 554600781
+      Monster_and_Animals_51: -2021887400
+      Monster_and_Animals_14: -672994259
+      Monster_and_Animals_20: -376697512
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

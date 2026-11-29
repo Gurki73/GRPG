@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 536ad3a1c28d90d4ba6ddb1d4b337731, type: 3}
+  m_Name: Map_YellowSea
+  m_EditorClassIdentifier: 
+  OceanSprite: {fileID: -1606179597, guid: 0abbe5e8762c39d4ab51e2da0be75579, type: 3}
+  OceanLocation: {fileID: 11400000, guid: 17aac4182f707144d925743a54345150, type: 2}
+  isLandscape: 0
+  shipableArea: {fileID: 0}
+  possibleWaypoints:
+  - {x: -12.1, y: 3.4}

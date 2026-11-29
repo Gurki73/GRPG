@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Somalia
+  m_EditorClassIdentifier: 
+  Flag: {fileID: -471889241, guid: 5cb38b4547e73e948959b345f9b58af5, type: 3}
+  theme: 4
+  countrySize: 0
+  localCurrency: 0
+  terrainCity: 0
+  terrainCountry: 3
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: 9c314101d3ce58b41b6bff1d87dc36f5, type: 2}
+  NationalFood: {fileID: 11400000, guid: 13ac590d47cbb89428370938848e884e, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 1
+  Neigbohrs:
+  - {fileID: 11400000, guid: cc55600f3e3101846a2a42ec31eb144f, type: 2}
+  - {fileID: 11400000, guid: 29dc701e5e2aee740bb68aea12969c9f, type: 2}
+  - {fileID: 11400000, guid: caf7d399ac6fb084ea6bfa4696e9c937, type: 2}
+  BorderingSeas:
+  - {fileID: 11400000, guid: 1aad4daeac200cd409fdeb084426be0c, type: 2}
+  clip: {fileID: 0}
+  hasAirport: 0

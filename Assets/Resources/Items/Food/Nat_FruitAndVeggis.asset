@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: Nat_FruitAndVeggis
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: 1937762093, guid: 62ef0852be5d6d2449111ddb7c35d64f, type: 3}
+  isCompound: 1
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 11400000, guid: 1c7dcde80762caa4895a53d7327d12c4, type: 2}
+  - {fileID: 11400000, guid: c7e3fdfa7213f6444ae3aabc6aa5749a, type: 2}
+  - {fileID: 11400000, guid: e52d3e354bfe96f47b1ae58f5fdd226d, type: 2}
+  - {fileID: 11400000, guid: 3e462c99ae0a26b499ae6c5f30437f93, type: 2}
+  - {fileID: 11400000, guid: 5e2493cdf44a63643bf24024d507bd68, type: 2}
+  - {fileID: 0}
+  Options: 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000a00000009000000
+  Type: 61
+  foodColors: 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000005000000040000000800000009000000
+  isPickUp: 0
+  isItem: 0
+  isEdible: 1
+  isCompund: 0
+  region1: {fileID: 0}
+  region2: {fileID: 0}
+  region3: {fileID: 0}
+  storability: 0
+  weight: 0
+  volume: 0
+  price: 0
+  unitsPerPack: 0
+  water: 0
+  carbs: 0
+  protein: 0
+  fat: 0
+  vitamin: 0
+  isNationalFood: 1
+  hasBeenEaten: 0

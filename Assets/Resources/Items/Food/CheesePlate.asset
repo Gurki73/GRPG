@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: CheesePlate
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: -1488456892, guid: 242c94382428b864ea2c00279e973a04, type: 3}
+  isCompound: 1
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 11400000, guid: 58dc1ecd16034cf4fbd0bc93e61e9476, type: 2}
+  - {fileID: 11400000, guid: 3834cc4e1dd3c6547a76085ca5cfe602, type: 2}
+  - {fileID: 11400000, guid: db4d609941fb86f45b4d156b038df84e, type: 2}
+  - {fileID: 11400000, guid: 8462db6eb7876af47994aae6b508cfac, type: 2}
+  - {fileID: 11400000, guid: ab88eb5c83f65e849a2a089b1cae79a8, type: 2}
+  - {fileID: 11400000, guid: 49a85ffcaebe92c40a758dccecdddb2f, type: 2}
+  Options: 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000a000000
+  Type: 2
+  foodColors: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000090000000500000001000000
+  isPickUp: 0
+  isItem: 0
+  isEdible: 1
+  isCompund: 0
+  region1: {fileID: 0}
+  region2: {fileID: 0}
+  region3: {fileID: 0}
+  storability: 0
+  weight: 0
+  volume: 0
+  price: 0
+  unitsPerPack: 0
+  water: 0
+  carbs: 0
+  protein: 0
+  fat: 0
+  vitamin: 0
+  isNationalFood: 0
+  hasBeenEaten: 0

@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Benin
+  m_EditorClassIdentifier: 
+  Flag: {fileID: -342541092, guid: 5cb38b4547e73e948959b345f9b58af5, type: 3}
+  theme: 10
+  countrySize: 0
+  localCurrency: 37
+  terrainCity: 1
+  terrainCountry: 3
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: a27797ddbc274424aa5f9f5340ece552, type: 2}
+  NationalFood: {fileID: 11400000, guid: 046ad58454148ca4b91ec2728a21f323, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 1
+  Neigbohrs:
+  - {fileID: 11400000, guid: 22a63a5b0a9713e49b767a0db239e07c, type: 2}
+  - {fileID: 11400000, guid: 3fa11fb15e3e07f4ab60763b68c7ad45, type: 2}
+  - {fileID: 11400000, guid: c730098e4334c8340abacc968021e409, type: 2}
+  - {fileID: 11400000, guid: a8f1a7620746a5343bee0b6d1c7dbbb2, type: 2}
+  BorderingSeas: []
+  clip: {fileID: 0}
+  hasAirport: 0

@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Australia
+  m_EditorClassIdentifier: 
+  Flag: {fileID: -828006678, guid: 35ddcddff41f2e74a8adf2aaccdec4c4, type: 3}
+  theme: 2
+  countrySize: 0
+  localCurrency: 23
+  terrainCity: 0
+  terrainCountry: 4
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: 3d838be179d6d0b4fb8e02f67ffeebe4, type: 2}
+  NationalFood: {fileID: 11400000, guid: ce33604290d1c69489aff31e9bc3bf57, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 5
+  Neigbohrs: []
+  BorderingSeas:
+  - {fileID: 11400000, guid: 1aad4daeac200cd409fdeb084426be0c, type: 2}
+  - {fileID: 11400000, guid: 38167ee54f5377a4db9b3431b7154243, type: 2}
+  clip: {fileID: 8300000, guid: 26fc390f13cb5874db7edf3cd7d91023, type: 3}
+  hasAirport: 1

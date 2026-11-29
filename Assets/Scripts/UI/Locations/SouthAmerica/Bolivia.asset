@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Bolivia
+  m_EditorClassIdentifier: 
+  Flag: {fileID: 494962484, guid: 040ed4c21a9af3c48b9dd0aa0da54639, type: 3}
+  theme: 5
+  countrySize: 0
+  localCurrency: 24
+  terrainCity: 1
+  terrainCountry: 6
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: c79dfcf5dc7b2d144ad3b0919735e805, type: 2}
+  NationalFood: {fileID: 11400000, guid: 22d668a10450b634ea1201fdc92151c6, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 3
+  Neigbohrs:
+  - {fileID: 11400000, guid: e5bf32967325e4049b00a5cd1e5ced11, type: 2}
+  - {fileID: 11400000, guid: 3090e7d208d395d48b7c5442d59c5bdd, type: 2}
+  - {fileID: 11400000, guid: 46cab03f82ff00b4e9c83e55994d9428, type: 2}
+  - {fileID: 11400000, guid: 339fd589535c721489e5a0cc145245e2, type: 2}
+  - {fileID: 11400000, guid: 4b5040d5e5feaab4e9841582231908b5, type: 2}
+  BorderingSeas: []
+  clip: {fileID: 8300000, guid: 4fc2e990b9c65d44586327218b573762, type: 3}
+  hasAirport: 0

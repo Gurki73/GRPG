@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 430affa2414976949af2455777d6d2b4, type: 3}
+  m_Name: Cloth_T-Shirt
+  m_EditorClassIdentifier: 
+  inWork: 0
+  sprite: {fileID: 1329028673, guid: 522e7226ac08457409aa04dd9e175564, type: 3}
+  img: {fileID: 0}
+  shouldBeTinted: 1
+  clothingType: 1
+  clothingGender: 2
+  weather: 0
+  occasion: 0
+  defaultDurability_days: 4
+  charmEffect: 0
+  price: 10
+  volume_ccm: 400
+  weight_gram: 500
+  region1: {fileID: 0}
+  pivotPoint: {x: 0, y: 0}

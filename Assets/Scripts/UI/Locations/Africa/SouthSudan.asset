@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: SouthSudan
+  m_EditorClassIdentifier: 
+  Flag: {fileID: -102462962, guid: 73be620cf80d83145b7b5d85428ac597, type: 3}
+  theme: 18
+  countrySize: 0
+  localCurrency: 39
+  terrainCity: 1
+  terrainCountry: 5
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: bb3f0df509ec94247b2de4c5c9e45b1a, type: 2}
+  NationalFood: {fileID: 11400000, guid: a57dadbf55b13ec4d8fa5bf9832ae79c, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 1
+  Neigbohrs:
+  - {fileID: 11400000, guid: 7d7940c64e8855e4c84d608482f9ea29, type: 2}
+  - {fileID: 11400000, guid: cc55600f3e3101846a2a42ec31eb144f, type: 2}
+  - {fileID: 11400000, guid: caf7d399ac6fb084ea6bfa4696e9c937, type: 2}
+  - {fileID: 11400000, guid: c320665cd8ea2ff42afa9d0370810e72, type: 2}
+  - {fileID: 11400000, guid: 67b7349657e9ebf47af911ed083ed224, type: 2}
+  - {fileID: 11400000, guid: 0e9c812651eb95446976aaddf6702a3c, type: 2}
+  BorderingSeas: []
+  clip: {fileID: 0}
+  hasAirport: 0

@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 522481b9fc6ccc84491613f9b3058fa5, type: 3}
+  m_Name: Item_Hygine_magnifying_mirror
+  m_EditorClassIdentifier: 
+  gender: 0
+  inWork: 0
+  img: {fileID: -164202271, guid: 58fd2ac41607c174fa97cc1803cb997f, type: 3}
+  weight: 1000
+  volume: 300
+  price: 2500
+  unitsPerPack: 0
+  usesLeft: 0
+  timeConsumed: 2
+  boostCharm: 1
+  boostHealth: 1
+  boostKarma: 0
+  boostClothes: 0
+  boostTools: 0

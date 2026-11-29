@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Cambodia
+  m_EditorClassIdentifier: 
+  Flag: {fileID: 1423714920, guid: f6e1c93eef1983e4aad25d0547d48cd8, type: 3}
+  theme: 4
+  countrySize: 0
+  localCurrency: 3
+  terrainCity: 1
+  terrainCountry: 9
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: e900e3a6e96faf74698938320e8d93d8, type: 2}
+  NationalFood: {fileID: 11400000, guid: 60da7a9239c68c94595db0fa9660b517, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 0
+  Neigbohrs:
+  - {fileID: 11400000, guid: 4d777de33ae69674d989be844e952e76, type: 2}
+  - {fileID: 11400000, guid: e822dc1546e83d143b53d3f4ddfbc3a3, type: 2}
+  - {fileID: 11400000, guid: b2cf71c6ade9efb4a9608efdfd679424, type: 2}
+  BorderingSeas:
+  - {fileID: 11400000, guid: 2527cf720b3a3b84a9f944dab821fa8d, type: 2}
+  clip: {fileID: 8300000, guid: 969b4dd9e27f7804abdd5863e0b7611c, type: 3}
+  hasAirport: 0

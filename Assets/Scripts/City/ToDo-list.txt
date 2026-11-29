@@ -1,0 +1,175 @@
+City events / environmental content — concept clarified
+- Event slots are reserved spaces in the city grid for environmental content.
+- Examples: farmer's markets, concerts, street artists, seasonal trees.
+- Events help make cities feel alive without NPCs or traffic.
+- Different events may occupy different footprints and have different lifetimes.
+- Implementation deferred. No event system required yet.
+
+# 1. Coordinate Systems, Placement & Spatial Logic
+
+**Priority: P0 — Fix first**
+
+1- [-] Investigate possible X/Y coordinate swap in harbor placement.
+    -> habour spawns near ocean, with new habour basin maybe solved
+2- [-] Fix harbor placement so harbors always spawn adjacent to the ocean.
+    -> brute forced every tile beneath habour to be ocean
+    still need an x y offset for start of basin
+    maybe make basin on both sides one col wider
+3- [-] Fix border crossings: currently mirrored and spawning at incorrect positions.
+    -> fixed positioning by adding new list borderCrossing cells in cityMap
+4- [-] Fix building order in rendering layers (investigate possible X/Y coordinate swap).
+    -> luna sayed solved , but still needed to be tested 
+5- [ ] Make harbor-adjacent fishmonger accessible.
+6- [-] Investigate spawning ships directly on valid water tiles.
+    -> need to solve habour and basin first
+
+# 2. Building & Prefab Generation
+
+**Priority: P0–P1**
+
+7- [ ] Ensure old test buildings never spawn outside the actual building roster.
+8- [ ] Review and correct the building roster for theme and cultural expectations.
+9- [ ] Fine-tune all building prefabs.
+10- [ ] Build a runtime test routine that loops through all buildings and fillers to test their sizes.
+11- [ ] Implement a control for total building and filler counts, based on density and map size.
+12- [-] Ensure building interaction data is complete and passed to the player controller.
+    -> we have logs for near building but no preview yet
+13- [-] Fix filler and rock rendering order.
+    -> just copied building code 
+14- [ ] Enable resizing for fillers and rocks, similar to buildings.
+15- [ ] Use the inverse density map for spawning fillers and trees.
+16- [ ] Ensure all prefabs respect their intended placement constraints.
+
+# 3. Terrain, Tiles & Environmental Generation
+
+**Priority: P1**
+
+17- [ ] Adjust tile-grid distortion shader depending on continent.
+18- [ ] Fix street tiles at border crossings.
+19- [ ] Replace cobblestone tiles with street tiles at all exits after border-crossing fixes.
+20- [ ] spawn vegetation in sharp corners of rivers and ponds.
+21- [ ] Review vegetation distribution around water, roads and buildings.
+
+# 4. Events & Special Locations
+
+**Priority: P1 — Important system expansion**
+
+Implement all three event-space categories:
+
+**A. Temporary / recurring events**
+22- [ ] Weekly events, e.g. trash cans and market stalls at street-market locations for farmer's markets.
+23- [ ] Support event spawning and removal based on time and event schedules.
+
+**B. Permanent environmental events**
+24- [ ] Flowers and seasonal trees.
+25- [ ] Billboards and posters.
+26- [ ] Permanent decorative or informational elements.
+
+**C. Building-attached events**
+27- [ ] Zoo cages and animal enclosures.
+28- [ ] Concert stages.
+29- [ ] Open-air theaters.
+30- [ ] Support event objects that inherit positioning and interaction from their parent building.
+
+**Additional special events**
+31- [ ] Implement special event spawning pipelines.
+32- [ ] Add flood events:
+  - Waterfalls on river tiles.
+  - Barriers on street tiles.
+  - Arcs on street tiles.
+33- [ ] Ensure events can be activated, deactivated and cleaned up without breaking procedural generation.
+
+# 5. Water, Ships & Transportation
+
+**Priority: P1–P2**
+
+34- [ ] Complete prefab array for ships and planes.
+35- [ ] Implement proper ship spawning on water.
+36- [ ] Stop ships from spawning on land.
+37- [ ] Consider tweaking UV reveal shader for boats and swimming objects.
+38- [ ] Verify that boats and swimming objects render correctly with the water system.
+39- [ ] Check harbor access and water connectivity.
+40- [ ] check tree height on savty islands
+
+# 6. Player Character & Movement
+
+**Priority: P1**
+
+41- [ ] Fix player character hand animation.
+42- [ ] Enable walk-up and walk-down animations.
+43- [ ] Remove feet and trouser geometry when wading through water near beaches.
+44- [ ] Allow player character to wade through shallow beach water.
+45- [ ] Verify character positioning and interaction alignment with buildings and bridges.
+
+# 8. Time, Audio & Atmosphere
+
+**Priority: P2**
+
+46- [ ] Add ambient sounds.
+47- [ ] Add environmental sound effects.
+48- [ ] Add background music.
+49- [ ] Implement slow day-time progression (possibly 50% of current progression speed).
+50- [ ] Fix time-manager-based sound effects for the day/night cycle.
+51- [ ] Ensure the sound roster is fully functional.
+52- [ ] Add missing evening sounds.
+53- [ ] Verify that all time-based audio events trigger at the correct times.
+
+# 9. Visual Polish & Rendering
+
+**Priority: P2**
+
+54- [ ] Fine-tune all prefabs.
+55- [-] Review building, filler and rock layer ordering.
+    -> the order in layer is reversed hig numbers for background and low numbers for foreground
+56- [ ] Review harbor resizing.
+57- [ ] Review bridge offsets.
+58- [ ] Fine-tune boat and swimming-object UV reveal shader.
+59- [ ] Verify visual consistency across different continents and cultures.
+
+# 10. Additional Tasks I Recommend
+
+These are not direct observations from testing, but potential missing pieces worth considering.
+   
+**A. Procedural Generation Validation**
+60- [✓] Build an automated full-map generation test.
+    -> close browsers and vsc before running, for test only south america enabled, all other commented out
+62- [ ] Check for overlapping buildings and inaccessible locations.
+63- [ ] Check for buildings spawning outside valid terrain.
+64- [ ] Validate that all generated buildings have valid interaction data.
+65- [ ] Add a debug visualization for spawn density, placement rules and exclusion zones.
+
+**B. Spawn System Reliability**
+66- [ ] Establish a consistent spawn-priority system: infrastructure → buildings → fillers → vegetation → decoration → events.
+67- [ ] Ensure one spawn system cannot overwrite or invalidate another.
+68- [ ] Add fallback prefabs when a preferred building cannot be spawned.
+69- [ ] Define minimum distances between certain objects.
+70- [ ] Make procedural generation deterministic using a seed, so bugs can be reproduced.
+
+**C. Performance**
+71- [ ] Test generation performance on large maps.
+72- [ ] Check object counts and memory usage.
+73- [ ] Investigate pooling for frequently spawned event objects and environmental decorations.
+74- [ ] Check runtime performance when many buildings and fillers are present.
+
+**D. Interaction & Accessibility**
+75- [ ] Validate that every interactive building has a valid interaction target.
+76- [ ] Check accessibility of roads, bridges, harbors and important buildings.
+77- [ ] Ensure event objects attached to buildings do not block player movement.
+78- [ ] Test navigation around traffic islands and narrow passages.
+
+**E. Content & Cultural Consistency**
+79- [ ] Create a validation checklist for each continent's building roster.
+80- [ ] Check that architecture, vegetation, street furniture and environmental props belong together.
+81- [ ] Verify that building distribution reflects the intended culture and city theme.
+
+---
+
+
+**F. new entries
+82- [ ] create/import  an african and a south/north american style bridge asset
+83- [-] check ice vs pond tiles
+    -> assignments in inspector seams all ok 
+    need a reliable swamp to spawn ponds, tried paraguay
+84- [ ] check street network for isolated islands (like iceland ) no street at all
+85- [-] add mountains to filler
+    -> mountain sprites(7) are needing shadows and texture

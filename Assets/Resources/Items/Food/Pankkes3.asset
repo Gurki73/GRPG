@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: Pankkes3
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: 1890024588, guid: ad25821f51d722344aba8d7d56ae5165, type: 3}
+  isCompound: 1
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 11400000, guid: c61e43be4aab00e4b86b4d31fba9d9b8, type: 2}
+  - {fileID: 11400000, guid: 3f2ae4b317c2bba4d8dfff684ffa729e, type: 2}
+  - {fileID: 11400000, guid: f93c04628a5d5e541ae5d0705b415efb, type: 2}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  Options: 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000c000000
+  Type: 67
+  foodColors: 00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000800000002000000
+  isPickUp: 0
+  isItem: 0
+  isEdible: 1
+  isCompund: 0
+  region1: {fileID: 0}
+  region2: {fileID: 0}
+  region3: {fileID: 0}
+  storability: 0
+  weight: 0
+  volume: 0
+  price: 0
+  unitsPerPack: 0
+  water: 0
+  carbs: 0
+  protein: 0
+  fat: 0
+  vitamin: 0
+  isNationalFood: 0
+  hasBeenEaten: 0

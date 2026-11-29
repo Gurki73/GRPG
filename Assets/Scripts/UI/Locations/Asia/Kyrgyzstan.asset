@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Kyrgyzstan
+  m_EditorClassIdentifier: 
+  Flag: {fileID: -931024462, guid: f6e1c93eef1983e4aad25d0547d48cd8, type: 3}
+  theme: 15
+  countrySize: 0
+  localCurrency: 20
+  terrainCity: 1
+  terrainCountry: 6
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: 8522fea689d44604a983f2c7b80a5a51, type: 2}
+  NationalFood: {fileID: 11400000, guid: 50bbf0901f66f5845beeb500d029117c, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 0
+  Neigbohrs:
+  - {fileID: 11400000, guid: 3fc7d135abf0cfa478ad73995f535ee2, type: 2}
+  - {fileID: 11400000, guid: 646258f73227b604cbd49c7717ecc9db, type: 2}
+  - {fileID: 11400000, guid: 0e1e7257ba5569741b55d5db542e1437, type: 2}
+  - {fileID: 11400000, guid: e816123ae0140f24e93250cdfdc2671e, type: 2}
+  BorderingSeas: []
+  clip: {fileID: 0}
+  hasAirport: 0

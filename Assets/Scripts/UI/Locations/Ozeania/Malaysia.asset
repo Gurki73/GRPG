@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Malaysia
+  m_EditorClassIdentifier: 
+  Flag: {fileID: -1723541197, guid: 35ddcddff41f2e74a8adf2aaccdec4c4, type: 3}
+  theme: 11
+  countrySize: 0
+  localCurrency: 4
+  terrainCity: 0
+  terrainCountry: 9
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: 61bbfd4f5131b4d4696c97b28fa39f0e, type: 2}
+  NationalFood: {fileID: 11400000, guid: 2b01e9e26cb929c4ab206ba19e962427, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 0
+  Neigbohrs:
+  - {fileID: 11400000, guid: 46442676ad85a1c429aceed16b7cb2a7, type: 2}
+  - {fileID: 11400000, guid: 0c0f8c926162f1c43827f3527ddfe279, type: 2}
+  - {fileID: 11400000, guid: 4d777de33ae69674d989be844e952e76, type: 2}
+  BorderingSeas:
+  - {fileID: 11400000, guid: 2527cf720b3a3b84a9f944dab821fa8d, type: 2}
+  - {fileID: 11400000, guid: 1aad4daeac200cd409fdeb084426be0c, type: 2}
+  - {fileID: 11400000, guid: 38167ee54f5377a4db9b3431b7154243, type: 2}
+  clip: {fileID: 0}
+  hasAirport: 0

@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Canada
+  m_EditorClassIdentifier: 
+  Flag: {fileID: -1517831619, guid: 77d4bbd067e759a46b101a2a23ec3400, type: 3}
+  theme: 18
+  countrySize: 0
+  localCurrency: 26
+  terrainCity: 0
+  terrainCountry: 3
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: a44f822fa92aa354f994cc97f70cdb80, type: 2}
+  NationalFood: {fileID: 11400000, guid: 56ef5b4238d901548bf2d10fae891cd5, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 2
+  Neigbohrs:
+  - {fileID: 11400000, guid: 2af24ac5d66518a48961652b2bbfe7d6, type: 2}
+  - {fileID: 11400000, guid: 90ed24e67dc34b040a27d54c469882f8, type: 2}
+  BorderingSeas:
+  - {fileID: 11400000, guid: a426119a934bc0147801708444cab397, type: 2}
+  - {fileID: 11400000, guid: 9e388814f6f026f488cf2b2c0f5bc52b, type: 2}
+  clip: {fileID: 8300000, guid: 1dd9e8965e6d3464c95c4b32b86365db, type: 3}
+  hasAirport: 1

@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: GulfOfGuiena
+  m_EditorClassIdentifier: 
+  Flag: {fileID: 21300000, guid: f3903e7c033eaac44bf7595800f137ec, type: 3}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  BordersSea: 0000000001000000
+  Conti: 7
+  Neigbohrs:
+  - {fileID: 11400000, guid: 851e4b35334d71246b7bceaa57ac5920, type: 2}
+  - {fileID: 11400000, guid: 5ef1954115497d54da8059313506923e, type: 2}
+  - {fileID: 11400000, guid: 25cbeec3a0459f940b368d6c10e79e55, type: 2}
+  - {fileID: 11400000, guid: ca2025ab946365e46af43840d03ce48d, type: 2}
+  - {fileID: 11400000, guid: 3fa11fb15e3e07f4ab60763b68c7ad45, type: 2}
+  - {fileID: 11400000, guid: 3dcc6a9bfe9ef7346aa96ec1051fd01d, type: 2}
+  - {fileID: 11400000, guid: 22a63a5b0a9713e49b767a0db239e07c, type: 2}
+  BorderingSeas:
+  - {fileID: 11400000, guid: 8ced6c2d149e52e47b7c1fb7618d1ee0, type: 2}
+  - {fileID: 11400000, guid: a426119a934bc0147801708444cab397, type: 2}
+  clip: {fileID: 0}
+  hasAirport: 0

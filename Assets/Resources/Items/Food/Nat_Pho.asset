@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: Nat_Pho
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: 774114550, guid: 0f0f57450d38e794f9a468b20d0a9a37, type: 3}
+  isCompound: 1
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 11400000, guid: cb0210915dc3fab48a51c94eaf5870f9, type: 2}
+  - {fileID: 11400000, guid: 8ac52bbfe442dc14982e834aad4b3c6f, type: 2}
+  - {fileID: 11400000, guid: 36714e3e4ef2c8046a36c8ff099df0a8, type: 2}
+  - {fileID: 11400000, guid: ba07e09c169baea42b06ff30dd49ec83, type: 2}
+  - {fileID: 11400000, guid: 6f5c3e3751c2b024cbe12033f73ff7d8, type: 2}
+  - {fileID: 11400000, guid: c7d5f51368c3f9a49a35c528f37c1460, type: 2}
+  Options: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000007000000
+  Type: 71
+  foodColors: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000050000000200000008000000
+  isPickUp: 0
+  isItem: 0
+  isEdible: 1
+  isCompund: 0
+  region1: {fileID: 0}
+  region2: {fileID: 0}
+  region3: {fileID: 0}
+  storability: 0
+  weight: 0
+  volume: 0
+  price: 0
+  unitsPerPack: 0
+  water: 0
+  carbs: 0
+  protein: 0
+  fat: 0
+  vitamin: 0
+  isNationalFood: 1
+  hasBeenEaten: 0

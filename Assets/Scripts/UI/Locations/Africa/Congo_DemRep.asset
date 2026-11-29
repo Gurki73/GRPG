@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Congo_DemRep
+  m_EditorClassIdentifier: 
+  Flag: {fileID: -1750471344, guid: 5cb38b4547e73e948959b345f9b58af5, type: 3}
+  theme: 11
+  countrySize: 0
+  localCurrency: 37
+  terrainCity: 0
+  terrainCountry: 9
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: 7c98dcb65d1eead4f93c288642bc147b, type: 2}
+  NationalFood: {fileID: 11400000, guid: 1322482ba95cceb48b05de1f0fe174da, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 1
+  Neigbohrs:
+  - {fileID: 11400000, guid: 40ba8ca0f8fda2048875c2359c0c43f2, type: 2}
+  - {fileID: 11400000, guid: 0e9c812651eb95446976aaddf6702a3c, type: 2}
+  - {fileID: 11400000, guid: 5b0bb3f78f2349446ab61a781318a5f5, type: 2}
+  - {fileID: 11400000, guid: c320665cd8ea2ff42afa9d0370810e72, type: 2}
+  - {fileID: 11400000, guid: 4605180eb1b9d6b4aa86329c2e3f2b71, type: 2}
+  - {fileID: 11400000, guid: 9e1a03a5ee1f70f42bcf0be2f12be757, type: 2}
+  - {fileID: 11400000, guid: 745e9ad153c554b41b1704928e266332, type: 2}
+  - {fileID: 11400000, guid: 103b860de74f10b45aab8c2e9d640de7, type: 2}
+  - {fileID: 11400000, guid: 1b0bdf5e36207ab4eae5092adca4a078, type: 2}
+  BorderingSeas:
+  - {fileID: 11400000, guid: 8ced6c2d149e52e47b7c1fb7618d1ee0, type: 2}
+  clip: {fileID: 8300000, guid: c05a86f96679f8d40ba318b27430080b, type: 3}
+  hasAirport: 0

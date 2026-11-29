@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: Plaice
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: -1596437973, guid: f13d54ee4723e4d47a5ad9a26c6e029a, type: 3}
+  isCompound: 0
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  Options: 
+  Type: 29
+  foodColors: 00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000700000009000000
+  isPickUp: 0
+  isItem: 1
+  isEdible: 0
+  isCompund: 0
+  region1: {fileID: 11400000, guid: 7553533677842a94eb392cfb254d2e52, type: 2}
+  region2: {fileID: 11400000, guid: 0e143d18a4a527747b3afa766570c01e, type: 2}
+  region3: {fileID: 11400000, guid: c862bbad768360f41b36347c0b15c954, type: 2}
+  storability: 2
+  weight: 250
+  volume: 300
+  price: 400
+  unitsPerPack: 2
+  usesLeft: 0
+  water: 0
+  carbs: 0
+  protein: 0
+  fat: 0
+  vitamin: 0
+  isNationalFood: 0
+  hasBeenEaten: 0

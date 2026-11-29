@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Tanzania
+  m_EditorClassIdentifier: 
+  Flag: {fileID: 841973337, guid: 77d4bbd067e759a46b101a2a23ec3400, type: 3}
+  theme: 8
+  countrySize: 0
+  localCurrency: 4
+  terrainCity: 1
+  terrainCountry: 9
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: 9c314101d3ce58b41b6bff1d87dc36f5, type: 2}
+  NationalFood: {fileID: 11400000, guid: 88ceb46f323f46440aba9d8dcbf76932, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 1
+  Neigbohrs:
+  - {fileID: 11400000, guid: caf7d399ac6fb084ea6bfa4696e9c937, type: 2}
+  - {fileID: 11400000, guid: c320665cd8ea2ff42afa9d0370810e72, type: 2}
+  - {fileID: 11400000, guid: 4605180eb1b9d6b4aa86329c2e3f2b71, type: 2}
+  - {fileID: 11400000, guid: 9e1a03a5ee1f70f42bcf0be2f12be757, type: 2}
+  - {fileID: 11400000, guid: 67b7349657e9ebf47af911ed083ed224, type: 2}
+  - {fileID: 11400000, guid: 103b860de74f10b45aab8c2e9d640de7, type: 2}
+  - {fileID: 11400000, guid: 61f720513db91604fbff2b3ca554f414, type: 2}
+  BorderingSeas:
+  - {fileID: 11400000, guid: 1aad4daeac200cd409fdeb084426be0c, type: 2}
+  clip: {fileID: 0}
+  hasAirport: 0

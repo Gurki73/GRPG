@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Djibouti
+  m_EditorClassIdentifier: 
+  Flag: {fileID: -191277194, guid: 5cb38b4547e73e948959b345f9b58af5, type: 3}
+  theme: 9
+  countrySize: 0
+  localCurrency: 37
+  terrainCity: 0
+  terrainCountry: 0
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: 9c314101d3ce58b41b6bff1d87dc36f5, type: 2}
+  NationalFood: {fileID: 11400000, guid: 5a0a8dd910a73b8479184413918909e1, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 1
+  Neigbohrs:
+  - {fileID: 11400000, guid: 3e958dbc87183ab4ebc041266dadfdba, type: 2}
+  - {fileID: 11400000, guid: cc55600f3e3101846a2a42ec31eb144f, type: 2}
+  - {fileID: 11400000, guid: 628236887d84cc84bb7e8d849f4c8a94, type: 2}
+  BorderingSeas:
+  - {fileID: 11400000, guid: 1aad4daeac200cd409fdeb084426be0c, type: 2}
+  - {fileID: 11400000, guid: f1cc22082b7ff2141baa725f19fe3ee6, type: 2}
+  clip: {fileID: 0}
+  hasAirport: 0

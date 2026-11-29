@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: RedSea
+  m_EditorClassIdentifier: 
+  Flag: {fileID: 21300000, guid: f3903e7c033eaac44bf7595800f137ec, type: 3}
+  localCurrency: 0
+  isRegion: 0
+  partOf: {fileID: 0}
+  NationalFood: {fileID: 0}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 7
+  Neigbohrs:
+  - {fileID: 11400000, guid: 29dc701e5e2aee740bb68aea12969c9f, type: 2}
+  - {fileID: 11400000, guid: cb2ab7501518fb64d8b96ed89d073211, type: 2}
+  - {fileID: 11400000, guid: 3e958dbc87183ab4ebc041266dadfdba, type: 2}
+  - {fileID: 11400000, guid: 55586334540e9ae44a23874cabfc38da, type: 2}
+  - {fileID: 11400000, guid: b2c8d30027d34e94fbf9ab790f277df1, type: 2}
+  BorderingSeas:
+  - {fileID: 11400000, guid: 1aad4daeac200cd409fdeb084426be0c, type: 2}
+  clip: {fileID: 0}
+  hasAirport: 0

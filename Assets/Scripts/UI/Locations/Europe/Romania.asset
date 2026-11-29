@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Romania
+  m_EditorClassIdentifier: 
+  Flag: {fileID: -336146029, guid: 5cb38b4547e73e948959b345f9b58af5, type: 3}
+  theme: 20
+  countrySize: 0
+  localCurrency: 11
+  terrainCity: 1
+  terrainCountry: 6
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: 0ce6a87c685e8d347a86616a3f692edb, type: 2}
+  NationalFood: {fileID: 0}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 4
+  Neigbohrs:
+  - {fileID: 11400000, guid: 5f449cb81f63ac748b54de2ededab935, type: 2}
+  - {fileID: 11400000, guid: 1fd53c5df4275a6489733a6502e9f6c5, type: 2}
+  - {fileID: 11400000, guid: a07ef53bcdf2aaf47bf45cf1b1127eb8, type: 2}
+  - {fileID: 11400000, guid: fdc64385d5f5f8546a50d114a666252f, type: 2}
+  - {fileID: 11400000, guid: 52ebb60a0d8019f4391ef895b46e4a9b, type: 2}
+  BorderingSeas:
+  - {fileID: 11400000, guid: 1498020091aceb943ad64e4d1f5079ee, type: 2}
+  clip: {fileID: 8300000, guid: 0ec9fa596d13010408de625cac732170, type: 3}
+  hasAirport: 0

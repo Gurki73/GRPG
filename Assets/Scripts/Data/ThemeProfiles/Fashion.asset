@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 08b286880e749674c9732a1b445da40e, type: 3}
+  m_Name: Fashion
+  m_EditorClassIdentifier: 
+  theme: 10
+  buildingTypeWeights:
+  - buildingType: 0
+    weight: 0.2
+  - buildingType: 1
+    weight: 0.3
+  - buildingType: 2
+    weight: 0.15
+  - buildingType: 3
+    weight: 0.1
+  - buildingType: 4
+    weight: 0.1
+  - buildingType: 6
+    weight: 0.3
+  - buildingType: 7
+    weight: 0.2
+  forbiddenBuildingTypes: 
+  residentialTierWeights:
+  - tier: 0
+    weight: 0.1
+  - tier: 0
+    weight: 0.1
+  - tier: 0
+    weight: 0.6
+  - tier: 0
+    weight: 0.2
+  accommodationTierWeights: []
+  restaurantTierWeights: []
+  shopTypeWeights: []
+  serviceTypeWeights: []
+  targetDensity: 0.5

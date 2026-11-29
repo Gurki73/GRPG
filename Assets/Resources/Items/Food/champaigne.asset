@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: champaigne
+  m_EditorClassIdentifier: 
+  inWork: 1
+  img: {fileID: 1979171046, guid: 30d58534b1130a844a498906a4396fa5, type: 3}
+  isCompound: 1
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 11400000, guid: ab88eb5c83f65e849a2a089b1cae79a8, type: 2}
+  - {fileID: 11400000, guid: c9e5e8d29424045409bf76544f1d196e, type: 2}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  Options: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000006000000
+  Type: 87
+  foodColors: 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008000000
+  isPickUp: 0
+  isItem: 1
+  isEdible: 1
+  isCompund: 1
+  region1: {fileID: 0}
+  region2: {fileID: 0}
+  region3: {fileID: 0}
+  storability: 0
+  weight: 0
+  volume: 0
+  price: 0
+  unitsPerPack: 0
+  water: 0
+  carbs: 0
+  protein: 0
+  fat: 0
+  vitamin: 0
+  isNationalFood: 0
+  hasBeenEaten: 0

@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Panama
+  m_EditorClassIdentifier: 
+  Flag: {fileID: 1998966004, guid: a7d70f854ae54e14fb534e9566a54568, type: 3}
+  theme: 3
+  countrySize: 0
+  localCurrency: 26
+  terrainCity: 0
+  terrainCountry: 5
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: a13befb30745b624bbfe927e2fb48064, type: 2}
+  NationalFood: {fileID: 11400000, guid: 7e0104b73f871484b91bbf70d68ea025, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 2
+  Neigbohrs:
+  - {fileID: 11400000, guid: 0e28eaf4ff42ff44790c1839ce3a15d6, type: 2}
+  - {fileID: 11400000, guid: fb575076742af88469ec63f6d14b138f, type: 2}
+  BorderingSeas:
+  - {fileID: 11400000, guid: 611f6d1768a084a4b9bdc3b2e2e7f7e0, type: 2}
+  - {fileID: 11400000, guid: 9e388814f6f026f488cf2b2c0f5bc52b, type: 2}
+  clip: {fileID: 8300000, guid: 3429df4c0673342408dbfb7c7f038765, type: 3}
+  hasAirport: 0

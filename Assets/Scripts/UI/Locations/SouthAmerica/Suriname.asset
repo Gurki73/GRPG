@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Suriname
+  m_EditorClassIdentifier: 
+  Flag: {fileID: 510825279, guid: 040ed4c21a9af3c48b9dd0aa0da54639, type: 3}
+  theme: 6
+  countrySize: 0
+  localCurrency: 26
+  terrainCity: 1
+  terrainCountry: 9
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: 2b911a4477d6d834c90f0d6fecd11969, type: 2}
+  NationalFood: {fileID: 11400000, guid: ab060f586cf316f4186647133dfe7e7e, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 3
+  Neigbohrs:
+  - {fileID: 11400000, guid: 3090e7d208d395d48b7c5442d59c5bdd, type: 2}
+  - {fileID: 11400000, guid: 6e343fa611168d0499b1ee6406ac0a2f, type: 2}
+  BorderingSeas:
+  - {fileID: 11400000, guid: 611f6d1768a084a4b9bdc3b2e2e7f7e0, type: 2}
+  clip: {fileID: 0}
+  hasAirport: 0

@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: India
+  m_EditorClassIdentifier: 
+  Flag: {fileID: -1670846401, guid: f6e1c93eef1983e4aad25d0547d48cd8, type: 3}
+  theme: 12
+  countrySize: 0
+  localCurrency: 25
+  terrainCity: 0
+  terrainCountry: 9
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: f2cdb41b926e619419f14a4d3f8e3d30, type: 2}
+  NationalFood: {fileID: 11400000, guid: 5d65a77c6760f4149af993de7b9b7500, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 0
+  Neigbohrs:
+  - {fileID: 11400000, guid: e6bcda818ceb13a41bd2c2340c0de378, type: 2}
+  - {fileID: 11400000, guid: 646258f73227b604cbd49c7717ecc9db, type: 2}
+  - {fileID: 11400000, guid: 0d36f242651529f469cdb9564798dad4, type: 2}
+  - {fileID: 11400000, guid: 1d3daa4c144c9ba47bbea63048f192e7, type: 2}
+  - {fileID: 11400000, guid: b6580860a226f5244a7d3ac3d2600175, type: 2}
+  - {fileID: 11400000, guid: bf58c4808d2937a408648f463f5104ad, type: 2}
+  BorderingSeas:
+  - {fileID: 11400000, guid: 1aad4daeac200cd409fdeb084426be0c, type: 2}
+  clip: {fileID: 8300000, guid: e35cb9bb7b4e594408d14843d431ed3c, type: 3}
+  hasAirport: 1

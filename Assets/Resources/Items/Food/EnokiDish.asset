@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: EnokiDish
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: -954637482, guid: 3db497665e7f1d7459ebf80b90f55205, type: 3}
+  isCompound: 1
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 11400000, guid: 713c9d0dc924f8b43a59df3cb5b126d9, type: 2}
+  - {fileID: 11400000, guid: ba07e09c169baea42b06ff30dd49ec83, type: 2}
+  - {fileID: 11400000, guid: 363c93e3538d81944ad64f3e7cec44c6, type: 2}
+  - {fileID: 11400000, guid: 56ed554c191821b4d98c8916ce6d8b64, type: 2}
+  - {fileID: 0}
+  - {fileID: 0}
+  Options: 00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  Type: 61
+  foodColors: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  isPickUp: 0
+  isItem: 0
+  isEdible: 1
+  isCompund: 0
+  region1: {fileID: 0}
+  region2: {fileID: 0}
+  region3: {fileID: 0}
+  storability: 0
+  weight: 0
+  volume: 0
+  price: 0
+  unitsPerPack: 0
+  water: 0
+  carbs: 0
+  protein: 0
+  fat: 0
+  vitamin: 0
+  isNationalFood: 0
+  hasBeenEaten: 0

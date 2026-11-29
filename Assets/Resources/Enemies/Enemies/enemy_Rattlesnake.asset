@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17253a8e84236641ac974dfcde6e44f, type: 3}
+  m_Name: enemy_Rattlesnake
+  m_EditorClassIdentifier: 
+  level: 0
+  states: 00000000
+  spawner: 0
+  collector: 0
+  location: {fileID: 0}
+  weather: 0
+  darkOnly: 0

@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: Nat_Yassa2
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: 11602283, guid: e6e9e97ebf4892942aaed64e66e533b1, type: 3}
+  isCompound: 1
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 11400000, guid: fd09a8741f34b6e488cdfa5f5ad95ec6, type: 2}
+  - {fileID: 11400000, guid: abb6164df59e5864b932645efe9ed886, type: 2}
+  - {fileID: 11400000, guid: 845d44022ddc4ba43b057289f4639073, type: 2}
+  - {fileID: 11400000, guid: e914dfd110a433a4ba7c98b43b557abf, type: 2}
+  - {fileID: 11400000, guid: 7075951db82705a4fa546f08ecb84640, type: 2}
+  - {fileID: 11400000, guid: b11abc8879304f9438a811009bd1dce0, type: 2}
+  Options: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000002000000
+  Type: 88
+  foodColors: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  isPickUp: 0
+  isItem: 0
+  isEdible: 1
+  isCompund: 0
+  region1: {fileID: 11400000, guid: 631f65929b415834b8cedc77dab7e4b3, type: 2}
+  region2: {fileID: 0}
+  region3: {fileID: 0}
+  storability: 0
+  weight: 0
+  volume: 0
+  price: 0
+  unitsPerPack: 0
+  usesLeft: 0
+  water: 0
+  carbs: 0
+  protein: 0
+  fat: 0
+  vitamin: 0
+  isNationalFood: 1
+  hasBeenEaten: 0

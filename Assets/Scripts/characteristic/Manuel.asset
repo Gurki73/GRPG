@@ -1,0 +1,182 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 51a9bf29da4442e459cd6cd83d0f25c0, type: 3}
+  m_Name: Manuel
+  m_EditorClassIdentifier: 
+  wearsHat: 0
+  wearsGlasses: 0
+  item_shirt:
+    showSkin: 0
+    isTinted: 0
+    fabricColor: {r: 0.20069422, g: 0.5531639, b: 0.7735849, a: 0}
+    Gender: 
+    Weather: 
+    Charm: 0
+    applied: {fileID: -244650781, guid: 522e7226ac08457409aa04dd9e175564, type: 3}
+    representation: {fileID: 0}
+    name: 
+    spritesheet: 
+    index: 0
+    category: 
+    sub: 
+    type: 2
+    count: 0
+    volume_cm3: 0
+    prize_cent: 0
+    weight_g: 0
+    duration_d: 0
+  item_trousers:
+    showSkin: 0
+    isTinted: 0
+    fabricColor: {r: 0, g: 0, b: 0, a: 0}
+    Gender: 
+    Weather: 
+    Charm: 0
+    applied: {fileID: 0}
+    representation: {fileID: 0}
+    name: 
+    spritesheet: 
+    index: 0
+    category: 
+    sub: 
+    type: 
+    count: 0
+    volume_cm3: 0
+    prize_cent: 0
+    weight_g: 0
+    duration_d: 0
+  item_socks:
+    showSkin: 0
+    isTinted: 0
+    fabricColor: {r: 0, g: 0, b: 0, a: 0}
+    Gender: 
+    Weather: 
+    Charm: 0
+    applied: {fileID: 0}
+    representation: {fileID: 0}
+    name: 
+    spritesheet: 
+    index: 0
+    category: 
+    sub: 
+    type: 
+    count: 0
+    volume_cm3: 0
+    prize_cent: 0
+    weight_g: 0
+    duration_d: 0
+  item_schoes:
+    showSkin: 0
+    isTinted: 0
+    fabricColor: {r: 0, g: 0, b: 0, a: 0}
+    Gender: 
+    Weather: 
+    Charm: 0
+    applied: {fileID: 0}
+    representation: {fileID: 0}
+    name: 
+    spritesheet: 
+    index: 0
+    category: 
+    sub: 
+    type: 
+    count: 0
+    volume_cm3: 0
+    prize_cent: 0
+    weight_g: 0
+    duration_d: 0
+  item_gloves:
+    showSkin: 0
+    isTinted: 0
+    fabricColor: {r: 0, g: 0, b: 0, a: 0}
+    Gender: 
+    Weather: 
+    Charm: 0
+    applied: {fileID: 0}
+    representation: {fileID: 0}
+    name: 
+    spritesheet: 
+    index: 0
+    category: 
+    sub: 
+    type: 
+    count: 0
+    volume_cm3: 0
+    prize_cent: 0
+    weight_g: 0
+    duration_d: 0
+  item_hat:
+    showSkin: 0
+    isTinted: 0
+    fabricColor: {r: 0, g: 0, b: 0, a: 0}
+    Gender: 
+    Weather: 
+    Charm: 0
+    applied: {fileID: 0}
+    representation: {fileID: 0}
+    name: 
+    spritesheet: 
+    index: 0
+    category: 
+    sub: 
+    type: 
+    count: 0
+    volume_cm3: 0
+    prize_cent: 0
+    weight_g: 0
+    duration_d: 0
+  item_glasses:
+    showSkin: 0
+    isTinted: 0
+    fabricColor: {r: 0, g: 0, b: 0, a: 0}
+    Gender: 
+    Weather: 
+    Charm: 0
+    applied: {fileID: 0}
+    representation: {fileID: 0}
+    name: 
+    spritesheet: 
+    index: 0
+    category: 
+    sub: 
+    type: 
+    count: 0
+    volume_cm3: 0
+    prize_cent: 0
+    weight_g: 0
+    duration_d: 0
+  isNude: 0
+  isBareFoot: 0
+  wearPanties: 0
+  isGenderMale: 0
+  skinColor: {r: 0.3773585, g: 0.250979, b: 0.250979, a: 1}
+  Chinese: {fileID: 11400000, guid: 1595d8627a97bf446b784040b5a2f22d, type: 2}
+  Western: {fileID: 11400000, guid: a1de6d51ccce9aa469dbb232026633ed, type: 2}
+  Birthday: {x: 0, y: 0}
+  CurrentLoaction: {fileID: 11400000, guid: 3090e7d208d395d48b7c5442d59c5bdd, type: 2}
+  NextLocation: {fileID: 0}
+  phoneColor: {r: 0.254717, g: 0.03244037, b: 0.03244037, a: 1}
+  physique: {x: 0, y: 0, z: 0}
+  speed: 0
+  strength: 0
+  brains: 0
+  shape: {x: 0, y: 0, z: 0}
+  wig: {fileID: 21300000, guid: ed8408f0b5e1aec4994ee14fdea860e2, type: 3}
+  hairColor: {r: 0.1254902, g: 0.1254902, b: 0.1254902, a: 1}
+  trousers: {fileID: 982343961, guid: 6286006bcd6b0b24d8aa10364a67ea88, type: 3}
+  eyes: {fileID: 21300000, guid: 05f94544232025f4bbd219653ce414f6, type: 3}
+  eyesDistance: 0
+  nose: {fileID: 21300000, guid: 269ec937725853b4ab905ba359305629, type: 3}
+  mouth: {fileID: 21300000, guid: eb13a9559d776494091130c9697a80ae, type: 3}
+  ears: {fileID: 21300000, guid: 0d5d8c20ec13427479c76ca3f2f47aae, type: 3}
+  hasBeard: 0
+  beard: {fileID: 0}

@@ -1,0 +1,1366 @@
+fileFormatVersion: 2
+guid: a34de5a6acdf47444970208a058487ef
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 11
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Africa_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3086
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19faf6d5abb5e2c4fa8ce8707ebd01d0
+      internalID: 177269219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_1
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 3086
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d96b4f16e71d3494e9e9304c2a7e7f91
+      internalID: -2038880093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_2
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 3086
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83ea14bb534dc4c4d8bfe6d9e86981b3
+      internalID: -17480518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_3
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 3086
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fa0dc6f23da96c49960b0f988d04e19
+      internalID: 754094767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_4
+      rect:
+        serializedVersion: 2
+        x: 1544
+        y: 3086
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14b4dfc2f03b4ae43a095163925cfebc
+      internalID: 1382318732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_5
+      rect:
+        serializedVersion: 2
+        x: 1930
+        y: 3086
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb6b9df7e98670b45ac8854244ee1eed
+      internalID: -1253143112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_6
+      rect:
+        serializedVersion: 2
+        x: 2316
+        y: 3086
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af4303152be0a7d47a174ec340984f56
+      internalID: -1085464577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_7
+      rect:
+        serializedVersion: 2
+        x: 2702
+        y: 3086
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd7874b7d87ec6e43b9990910526f236
+      internalID: 765136123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_8
+      rect:
+        serializedVersion: 2
+        x: 3088
+        y: 3086
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10485dc7528f5f644af4e03470c8c6b3
+      internalID: -1136233925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2573
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad6f32f2c7e776e4d8e0af86114e2de2
+      internalID: 842316750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_10
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 2573
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71498d37e4a189348a70ce7d5976233a
+      internalID: 1857877216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_11
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 2573
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: becc88b6c377346419b0a0b990b8432c
+      internalID: -1929569817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_12
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 2573
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b680ee2e28e9924a9a0774caf81be9b
+      internalID: 1249615598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_13
+      rect:
+        serializedVersion: 2
+        x: 1544
+        y: 2573
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5e3b495ae05b6740ac0674965ac39a3
+      internalID: -1642691058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_14
+      rect:
+        serializedVersion: 2
+        x: 1930
+        y: 2573
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6c6a618cf88f684983d62aa5eb5a00b
+      internalID: 1485105190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_15
+      rect:
+        serializedVersion: 2
+        x: 2316
+        y: 2573
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56a46ce63fd1ab346afa6c7c33faa554
+      internalID: 1128210735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_16
+      rect:
+        serializedVersion: 2
+        x: 2702
+        y: 2573
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab85734b1192e4c4c94ba50db7dff899
+      internalID: -1063149916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_17
+      rect:
+        serializedVersion: 2
+        x: 3088
+        y: 2573
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e81b0800601888a4c8fbc24aaef1990e
+      internalID: 1413136422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2060
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 515c3583c96cbbe47a3f780f0eac765e
+      internalID: -1793252650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_19
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 2060
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68b8b908a5d2358459c8852e1c1eb73f
+      internalID: -2099254372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_20
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 2060
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eaf1d66c38d3c144cbada3ef167f986b
+      internalID: -2035883928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_21
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 2060
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85188b7db743e93418afa2b9af2f1e7a
+      internalID: -993756396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_22
+      rect:
+        serializedVersion: 2
+        x: 1544
+        y: 2060
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3a475a4e9bf0114999e3e47db9b4809
+      internalID: 1461125977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_23
+      rect:
+        serializedVersion: 2
+        x: 1930
+        y: 2060
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bc077575bfa88a458b13d9818906021
+      internalID: 471403664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_24
+      rect:
+        serializedVersion: 2
+        x: 2316
+        y: 2060
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 876d83ad84570634bbfd68c13bcf04f8
+      internalID: 789440412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_25
+      rect:
+        serializedVersion: 2
+        x: 2702
+        y: 2060
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 226b3d9d534f9064da1878d7cc6a4a13
+      internalID: -740267430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_26
+      rect:
+        serializedVersion: 2
+        x: 3088
+        y: 2060
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e5f50527da30ce4ba57ca26e3dd0d07
+      internalID: 705735363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_27
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1547
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61261606049a327468783c6300dc2338
+      internalID: -2145965760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_28
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 1547
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af961baeaecdb6e4192dca57653d4bc8
+      internalID: -1643271165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_29
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 1547
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f90fd11c31be70a44ad2f8d8fce49469
+      internalID: -1191403749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_30
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 1547
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2caf0429d366bba4598075d2e56b30f7
+      internalID: 665517448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_31
+      rect:
+        serializedVersion: 2
+        x: 1544
+        y: 1547
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05622b70dda6b4e45b2b058330db9595
+      internalID: 1077996719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_32
+      rect:
+        serializedVersion: 2
+        x: 1930
+        y: 1547
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 811673b9d97eb7749b5a1d4b2625649b
+      internalID: -334918886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_33
+      rect:
+        serializedVersion: 2
+        x: 2316
+        y: 1547
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ed742cc447c8b6459193bd6a0c27308
+      internalID: 648122013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_34
+      rect:
+        serializedVersion: 2
+        x: 2702
+        y: 1547
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 108a23ba379ad214a9a33d62c16f3656
+      internalID: -254754480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_35
+      rect:
+        serializedVersion: 2
+        x: 3088
+        y: 1547
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6813d4d525d93e4ab6c1b6b6bbe9ea8
+      internalID: -1738420616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1034
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e251afa093e97ce4a87cf9a55451ab22
+      internalID: -364098992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_37
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 1034
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b8b1af89e0429941b1eeb3ade309137
+      internalID: -1092402908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_38
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 1034
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05bfcbc005e8d30438576e83f190c81d
+      internalID: -1507192200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_39
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 1034
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b81c3d71c3d7d04d99a154f9973de2c
+      internalID: -826417154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_40
+      rect:
+        serializedVersion: 2
+        x: 1544
+        y: 1034
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa7a6c4e63ce55a45ab0bfcdf28be7b1
+      internalID: 191307211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_41
+      rect:
+        serializedVersion: 2
+        x: 1930
+        y: 1034
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36a9a632bebbc0942b511f87ee6a08b2
+      internalID: 2002673560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_42
+      rect:
+        serializedVersion: 2
+        x: 2316
+        y: 1034
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ffce5e430fb4164f8a5ccc6f1cd7dc2
+      internalID: 1309961359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_43
+      rect:
+        serializedVersion: 2
+        x: 2702
+        y: 1034
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adafd4aee31f7c94aa21e2b0e9cb697e
+      internalID: 526835456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_44
+      rect:
+        serializedVersion: 2
+        x: 3088
+        y: 1034
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb8a652bd925e0d4496148abbcd41958
+      internalID: 1984695953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_45
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 521
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f80b50f38ebd49418c0a9d50d136b12
+      internalID: -1100835213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_46
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 521
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1668192b491cd94b95d6495f954f6a3
+      internalID: 2006522776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_47
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 521
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 684b87ffc866b8d4d9d3a68717b64bfb
+      internalID: -609968662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_48
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 521
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4cddf4c18cea8ad45844662e2df9d823
+      internalID: -928143193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_49
+      rect:
+        serializedVersion: 2
+        x: 1544
+        y: 521
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d14ee2be7fb7564eba31a03f0f02f40
+      internalID: 497515830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_50
+      rect:
+        serializedVersion: 2
+        x: 1930
+        y: 521
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c53435c0e308c4e4a93e2444e8602da5
+      internalID: -765795650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_51
+      rect:
+        serializedVersion: 2
+        x: 2316
+        y: 521
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 781d6fe32725a52448b1a2d2f23de9d0
+      internalID: 1281456498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_52
+      rect:
+        serializedVersion: 2
+        x: 2702
+        y: 521
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3224123a67d32904a9c277918962677d
+      internalID: -1404710621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_53
+      rect:
+        serializedVersion: 2
+        x: 3088
+        y: 521
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a51f7dca372b8144b11754ee2ba29dd
+      internalID: 297807489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_54
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 8
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e30d83c86a98c3540b92b878ff80b1b4
+      internalID: 763931791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Africa_55
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 8
+        width: 386
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9777e172cf557b42b84d0e678fa7889
+      internalID: -2003599095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Africa_5: -1253143112
+      Africa_40: 191307211
+      Africa_43: 526835456
+      Africa_28: -1643271165
+      Africa_38: -1507192200
+      Africa_35: -1738420616
+      Africa_55: -2003599095
+      Africa_14: 1485105190
+      Africa_26: 705735363
+      Africa_13: -1642691058
+      Africa_36: -364098992
+      Africa_42: 1309961359
+      Africa_39: -826417154
+      Africa_53: 297807489
+      Africa_0: 177269219
+      Africa_10: 1857877216
+      Africa_3: 754094767
+      Africa_15: 1128210735
+      Africa_27: -2145965760
+      Africa_46: 2006522776
+      Africa_8: -1136233925
+      Africa_54: 763931791
+      Africa_12: 1249615598
+      Africa_2: -17480518
+      Africa_22: 1461125977
+      Africa_1: -2038880093
+      Africa_11: -1929569817
+      Africa_18: -1793252650
+      Africa_30: 665517448
+      Africa_52: -1404710621
+      Africa_25: -740267430
+      Africa_33: 648122013
+      Africa_48: -928143193
+      Africa_29: -1191403749
+      Africa_34: -254754480
+      Africa_37: -1092402908
+      Africa_41: 2002673560
+      Africa_51: 1281456498
+      Africa_19: -2099254372
+      Africa_44: 1984695953
+      Africa_6: -1085464577
+      Africa_32: -334918886
+      Africa_24: 789440412
+      Africa_49: 497515830
+      Africa_9: 842316750
+      Africa_50: -765795650
+      Africa_23: 471403664
+      Africa_16: -1063149916
+      Africa_45: -1100835213
+      Africa_31: 1077996719
+      Africa_17: 1413136422
+      Africa_21: -993756396
+      Africa_4: 1382318732
+      Africa_7: 765136123
+      Africa_20: -2035883928
+      Africa_47: -609968662
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

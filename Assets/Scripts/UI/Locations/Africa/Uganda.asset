@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Uganda
+  m_EditorClassIdentifier: 
+  Flag: {fileID: 1634186029, guid: 5cb38b4547e73e948959b345f9b58af5, type: 3}
+  theme: 6
+  countrySize: 0
+  localCurrency: 24
+  terrainCity: 1
+  terrainCountry: 9
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: 9c314101d3ce58b41b6bff1d87dc36f5, type: 2}
+  NationalFood: {fileID: 11400000, guid: c09caea5f9fe04a4f8945fa1a78cc9bd, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 1
+  Neigbohrs:
+  - {fileID: 11400000, guid: 5b0bb3f78f2349446ab61a781318a5f5, type: 2}
+  - {fileID: 11400000, guid: caf7d399ac6fb084ea6bfa4696e9c937, type: 2}
+  - {fileID: 11400000, guid: 745e9ad153c554b41b1704928e266332, type: 2}
+  - {fileID: 11400000, guid: 4605180eb1b9d6b4aa86329c2e3f2b71, type: 2}
+  - {fileID: 11400000, guid: 67b7349657e9ebf47af911ed083ed224, type: 2}
+  BorderingSeas: []
+  clip: {fileID: 0}
+  hasAirport: 0

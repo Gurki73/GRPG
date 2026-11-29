@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 0}
+  m_Name: Test_BuildingCollection
+  m_EditorClassIdentifier: Assembly-CSharp::BuildingCollectionSO
+  data:
+    Landmark: {fileID: 11400000, guid: 38e570c0086089242819463bb897a84f, type: 2}
+    Rare:
+    - {fileID: 11400000, guid: f66a241ebc0937645ae0faa99fba7db0, type: 2}
+    - {fileID: 11400000, guid: d3f548950f232c14aa75cbda616afc3e, type: 2}
+    - {fileID: 11400000, guid: 9839f3daecb98fb4caca173fbd637c51, type: 2}
+    AccommodationFree:
+    - {fileID: 11400000, guid: 8b516334ad540854c8f3e1e091e0e7fd, type: 2}
+    AccommodationCheap:
+    - {fileID: 11400000, guid: c5a9137da56b641459cbb5fdddf0d814, type: 2}
+    AccommodationExpensive:
+    - {fileID: 11400000, guid: bf845db9b24a796468c4e6bbe0128b34, type: 2}
+    AccommodationLuxury:
+    - {fileID: 11400000, guid: fb3cb698587775f44b953c25058e37aa, type: 2}
+    Restaurant1Star:
+    - {fileID: 11400000, guid: 6ca3842c14696dc47a70696a55f75df5, type: 2}
+    Restaurant2Star:
+    - {fileID: 11400000, guid: 7331a1371e5dfe244a34f5fdefa98178, type: 2}
+    Restaurant3Star:
+    - {fileID: 11400000, guid: 5a2e641e3bc9f484dade091e47929072, type: 2}
+    Shops:
+    - {fileID: 11400000, guid: 4d3a015e64771a3458b831ee2aa478bc, type: 2}
+    - {fileID: 11400000, guid: 33a95f563d8f5e345a86ec17766b9ef8, type: 2}
+    - {fileID: 11400000, guid: 326c4a77adc4c02408cfb5af9fc7b318, type: 2}
+    Homes:
+    - {fileID: 11400000, guid: 053a24f68ca02ba46bd1e7f5547fb9db, type: 2}
+    - {fileID: 11400000, guid: d0e9e41b9cf1e1247848acd960a04326, type: 2}
+    - {fileID: 11400000, guid: 0af10a58a0a383e479b890f60785ed60, type: 2}
+    Fillers:
+    - {fileID: 11400000, guid: 41daeba6bd486404992703861df6c47c, type: 2}

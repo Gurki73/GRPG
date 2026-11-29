@@ -1,0 +1,1168 @@
+fileFormatVersion: 2
+guid: e01667e5693c9814c9664e44f43be381
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 11
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sodiacs_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 782.2857
+        width: 125.71429
+        height: 125.71429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14f7e70e3aa1ad944a97e5fd9091c986
+      internalID: -1374701949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sodiacs_1
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 782.2857
+        width: 125.71429
+        height: 125.71429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73f2c9a352fb4ec4f8f9298fa1b84761
+      internalID: 1890808799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sodiacs_2
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 782.2857
+        width: 125.71429
+        height: 125.71429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf9e0b61ca82eca4889f62c797e817ef
+      internalID: -1762425551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sodiacs_3
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 782.2857
+        width: 125.71429
+        height: 125.71429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 549036970fffe51478de9bde5bc3e8a6
+      internalID: 1095190087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sodiacs_4
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 782.2857
+        width: 125.71429
+        height: 125.71429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1f40be77d369024ebae90cd15a70db2
+      internalID: -377451230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sodiacs_5
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 782.2857
+        width: 125.71429
+        height: 125.71429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 117aac37b72bec541bd17225937e931e
+      internalID: 1876327530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sodiacs_6
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 782.2857
+        width: 125.71429
+        height: 125.71429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 697394f52a115214bb7e6b5840b2795a
+      internalID: -853974833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sodiacs_7
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 653.2857
+        width: 125.71429
+        height: 125.71429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f41e7c79251ef146ab572b925dc6c5f
+      internalID: -40322355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sodiacs_8
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 653.2857
+        width: 125.71429
+        height: 125.71429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7113870eebf24b84cb362b53fda13190
+      internalID: 746741526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sodiacs_9
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 653.2857
+        width: 125.71429
+        height: 125.71429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0200a2ad4aa2c7345bc3109f79729be9
+      internalID: -1260492134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sodiacs_10
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 653.2857
+        width: 125.71429
+        height: 125.71429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d383ee6670c5a204ca3c876b2982247d
+      internalID: -25386192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sodiacs_11
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 653.2857
+        width: 125.71429
+        height: 125.71429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 473b8332888cdbc45a98f8deebf2e9ca
+      internalID: -2005706949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sodiacs_12
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 653.2857
+        width: 125.71429
+        height: 125.71429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48df3f2d42280cd45a71a6d967ef4737
+      internalID: 1509988999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sodiacs_13
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 653.2857
+        width: 125.71429
+        height: 125.71429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf10ecbb6cf83f845938da560790ee9f
+      internalID: -214687360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sodiacs_14
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 524.2857
+        width: 125.71429
+        height: 125.71429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07e519a02eff2ac43bf900cf00834512
+      internalID: -994764475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sodiacs_15
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 524.2857
+        width: 125.71429
+        height: 125.71429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1029a3599e2f70442a84b492cca6761c
+      internalID: 105892082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sodiacs_16
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 524.2857
+        width: 125.71429
+        height: 125.71429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7dc63262833daa47bc4329abaff0879
+      internalID: 1818784236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sodiacs_17
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 524.2857
+        width: 125.71429
+        height: 125.71429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 397000eae0e55bd419deb508dedc0be4
+      internalID: 732796873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sodiacs_18
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 524.2857
+        width: 125.71429
+        height: 125.71429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48bcbe89ea18885499622e9d4cd56909
+      internalID: 2031729419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sodiacs_19
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 524.2857
+        width: 125.71429
+        height: 125.71429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a26d371cd51f924e892c154da5f3551
+      internalID: -2020192499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sodiacs_20
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 524.2857
+        width: 125.71429
+        height: 125.71429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9ab63a5784cc8342985b046ca17d34a
+      internalID: 741572146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sodiacs_21
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 395.2857
+        width: 125.71429
+        height: 125.71429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be978363c7a24fa46b0114621e5c809e
+      internalID: 826770092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sodiacs_22
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 395.2857
+        width: 125.71429
+        height: 125.71429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9da11788f8efb07418efb21a354112da
+      internalID: 1993740788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sodiacs_23
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 395.2857
+        width: 125.71429
+        height: 125.71429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb1ef7aef33919b4699105930b8d4161
+      internalID: -717099982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sodiacs_24
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 395.2857
+        width: 125.71429
+        height: 125.71429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 823d801d03bd4ac43b6e675ca89c0c2f
+      internalID: 451423845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sodiacs_25
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 395.2857
+        width: 125.71429
+        height: 125.71429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65e5f569bd199c5448a638cab77c87a7
+      internalID: 746124538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sodiacs_26
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 395.2857
+        width: 125.71429
+        height: 125.71429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8d2a24851491a74da86323df8da368f
+      internalID: -366271379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sodiacs_27
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 395.2857
+        width: 125.71429
+        height: 125.71429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab7ef3e080d56b54aa34090a0e3f825c
+      internalID: 1726373976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sodiacs_28
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 266.2857
+        width: 125.71429
+        height: 125.71429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c1a1942a8c8e834a9325780f0e2de16
+      internalID: 336474398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sodiacs_29
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 266.2857
+        width: 125.71429
+        height: 125.71429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: baa45287046d1cb45988249bbf5dcc8f
+      internalID: -1361168699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sodiacs_30
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 266.2857
+        width: 125.71429
+        height: 125.71429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13a0e5a8a0eead541a941bb3cbe51e0b
+      internalID: 21795870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sodiacs_31
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 266.2857
+        width: 125.71429
+        height: 125.71429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7aaec14726df7141a974c0b5eef8a21
+      internalID: 962172435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sodiacs_32
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 266.2857
+        width: 125.71429
+        height: 125.71429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 166dc94b5d5651c43b9675a04a9a7baa
+      internalID: 16927435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sodiacs_33
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 266.2857
+        width: 125.71429
+        height: 125.71429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e69a3f8c904b644aa2b346dd6d469c9
+      internalID: 1402891843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sodiacs_34
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 266.2857
+        width: 125.71429
+        height: 125.71429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d575db3365114a488dea14ed25dd49a
+      internalID: 2103222000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sodiacs_35
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 137.2857
+        width: 125.71429
+        height: 125.71429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19140bc14aff5954cab032b10ab4df01
+      internalID: -517969835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sodiacs_36
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 137.2857
+        width: 125.71429
+        height: 125.71429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6103db82f7cd5d4aa3e7efc520cf6d2
+      internalID: 1706082761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sodiacs_37
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 137.2857
+        width: 125.71429
+        height: 125.71429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2bde8b5aeb524647a011bd7e1a07503
+      internalID: -853800322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sodiacs_38
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 137.2857
+        width: 125.71429
+        height: 125.71429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efc97a0381432544f92bdea54d23ab30
+      internalID: -691045007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sodiacs_39
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 137.2857
+        width: 125.71429
+        height: 125.71429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a47e79d9a85c93f46a516a7a2b3eb5b5
+      internalID: 249932804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sodiacs_40
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 137.2857
+        width: 125.71429
+        height: 125.71429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a5adfb5a9814774fae47a7e9626a70b
+      internalID: -258885908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sodiacs_41
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 137.2857
+        width: 125.71429
+        height: 125.71429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c33710329bee284181613d566a33c35
+      internalID: 893380595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sodiacs_42
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 8.285713
+        width: 125.71429
+        height: 125.71429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ad3fdd1d88c77349a7247d0280d8f65
+      internalID: 1812366932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sodiacs_43
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 8.285713
+        width: 125.71429
+        height: 125.71429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c0c66fba63cdf240894522256d61f54
+      internalID: -1970238805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sodiacs_44
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 8.285713
+        width: 125.71429
+        height: 125.71429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b322297aa6da06449158b37e7b9369c
+      internalID: -1748181926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sodiacs_45
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 8.285713
+        width: 125.71429
+        height: 125.71429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a24343b3e2506749a15eac7cd005618
+      internalID: -4082939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sodiacs_46
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 8.285713
+        width: 125.71429
+        height: 125.71429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bfddd8802cb6774fbf7d5caf46bcb1e
+      internalID: -644816460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Sodiacs_2: -1762425551
+      Sodiacs_13: -214687360
+      Sodiacs_1: 1890808799
+      Sodiacs_20: 741572146
+      Sodiacs_9: -1260492134
+      Sodiacs_11: -2005706949
+      Sodiacs_21: 826770092
+      Sodiacs_37: -853800322
+      Sodiacs_14: -994764475
+      Sodiacs_39: 249932804
+      Sodiacs_38: -691045007
+      Sodiacs_16: 1818784236
+      Sodiacs_32: 16927435
+      Sodiacs_17: 732796873
+      Sodiacs_35: -517969835
+      Sodiacs_44: -1748181926
+      Sodiacs_7: -40322355
+      Sodiacs_27: 1726373976
+      Sodiacs_18: 2031729419
+      Sodiacs_6: -853974833
+      Sodiacs_43: -1970238805
+      Sodiacs_12: 1509988999
+      Sodiacs_19: -2020192499
+      Sodiacs_30: 21795870
+      Sodiacs_15: 105892082
+      Sodiacs_33: 1402891843
+      Sodiacs_46: -644816460
+      Sodiacs_36: 1706082761
+      Sodiacs_0: -1374701949
+      Sodiacs_8: 746741526
+      Sodiacs_22: 1993740788
+      Sodiacs_23: -717099982
+      Sodiacs_26: -366271379
+      Sodiacs_3: 1095190087
+      Sodiacs_45: -4082939
+      Sodiacs_34: 2103222000
+      Sodiacs_10: -25386192
+      Sodiacs_31: 962172435
+      Sodiacs_29: -1361168699
+      Sodiacs_40: -258885908
+      Sodiacs_4: -377451230
+      Sodiacs_5: 1876327530
+      Sodiacs_25: 746124538
+      Sodiacs_42: 1812366932
+      Sodiacs_28: 336474398
+      Sodiacs_24: 451423845
+      Sodiacs_41: 893380595
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

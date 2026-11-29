@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Poland
+  m_EditorClassIdentifier: 
+  Flag: {fileID: -1570460417, guid: be8a3b2c1052a3148ad817bdb0f5c31d, type: 3}
+  theme: 17
+  countrySize: 0
+  localCurrency: 34
+  terrainCity: 1
+  terrainCountry: 11
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: cb5e5a5e246c16744947a021cf0b4999, type: 2}
+  NationalFood: {fileID: 11400000, guid: f9ae19aa56b97e64980e6d35b20300cb, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 4
+  Neigbohrs:
+  - {fileID: 11400000, guid: 21dc54ba9f9926148adda3aa076eca6b, type: 2}
+  - {fileID: 11400000, guid: 10c5e951b1b28104bb2f0829e372b0ca, type: 2}
+  - {fileID: 11400000, guid: f64a1315240425c41aaf07e0f5385a41, type: 2}
+  - {fileID: 11400000, guid: 1fd53c5df4275a6489733a6502e9f6c5, type: 2}
+  - {fileID: 11400000, guid: 18c423a3112d486408e6cef1ceb274ee, type: 2}
+  - {fileID: 11400000, guid: 7086565b3c2588b43b92cd01cb6f9ec4, type: 2}
+  BorderingSeas:
+  - {fileID: 11400000, guid: fc1524143cde05347bd306c5b9d06a8d, type: 2}
+  clip: {fileID: 0}
+  hasAirport: 0

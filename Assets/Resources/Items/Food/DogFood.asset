@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: DogFood
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: 1924234343, guid: 4d30c53eef6ae3d43893f9840f9541a6, type: 3}
+  isCompound: 1
+  isMystery: 1
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 11400000, guid: 92ff6b7f627ff2441b58b1512efd4ff5, type: 2}
+  - {fileID: 11400000, guid: 52e13d66d2ebe944c92209b87ab443a4, type: 2}
+  - {fileID: 11400000, guid: d5d8f4f2dfe467e47b0c3d55951a71ae, type: 2}
+  - {fileID: 11400000, guid: f1a47b9844a7ea0478763250b46c0b08, type: 2}
+  - {fileID: 11400000, guid: 1f99f8959e1c35d489afedd623478517, type: 2}
+  - {fileID: 11400000, guid: 5e9958583776ea34ba923c2b7f7819dd, type: 2}
+  Options: 00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  Type: 46
+  foodColors: 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000002000000070000000400000009000000
+  isPickUp: 0
+  isItem: 0
+  isEdible: 1
+  isCompund: 0
+  region1: {fileID: 0}
+  region2: {fileID: 0}
+  region3: {fileID: 0}
+  storability: 0
+  weight: 0
+  volume: 0
+  price: 0
+  unitsPerPack: 0
+  water: 0
+  carbs: 0
+  protein: 0
+  fat: 0
+  vitamin: 0
+  isNationalFood: 0
+  hasBeenEaten: 0

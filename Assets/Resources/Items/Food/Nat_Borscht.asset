@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: Nat_Borscht
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: -1525969634, guid: 973086355254a2f4a84dfe302f662361, type: 3}
+  isCompound: 1
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 11400000, guid: df484a71bd15e9a4dba53cbf8c2c9fa7, type: 2}
+  - {fileID: 11400000, guid: 3723b77d01fd8804fabd559fc5a8182b, type: 2}
+  - {fileID: 11400000, guid: cb0210915dc3fab48a51c94eaf5870f9, type: 2}
+  - {fileID: 11400000, guid: c626c52cd6af3a048beea6f697ac1d91, type: 2}
+  - {fileID: 11400000, guid: b11abc8879304f9438a811009bd1dce0, type: 2}
+  - {fileID: 11400000, guid: 5d029fc755c5ec14fadc1a63c6e6c267, type: 2}
+  Options: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000007000000
+  Type: 71
+  foodColors: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000a0000000500000002000000
+  isPickUp: 0
+  isItem: 0
+  isEdible: 1
+  isCompund: 0
+  region1: {fileID: 0}
+  region2: {fileID: 0}
+  region3: {fileID: 0}
+  storability: 0
+  weight: 0
+  volume: 0
+  price: 0
+  unitsPerPack: 0
+  water: 0
+  carbs: 0
+  protein: 0
+  fat: 0
+  vitamin: 0
+  isNationalFood: 1
+  hasBeenEaten: 0

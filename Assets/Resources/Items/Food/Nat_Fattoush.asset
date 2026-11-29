@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: Nat_Fattoush
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: -456117408, guid: 973086355254a2f4a84dfe302f662361, type: 3}
+  isCompound: 1
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 11400000, guid: 5541e193f700b7d4caafd5a686e26878, type: 2}
+  - {fileID: 11400000, guid: 22ddcadb7a220e94396f6c343870ebb7, type: 2}
+  - {fileID: 11400000, guid: 1d2b409609f1fa845bc3108feecc9c75, type: 2}
+  - {fileID: 11400000, guid: a387cd5f3dc28b846ac29c445623e8dc, type: 2}
+  - {fileID: 11400000, guid: 6f5c3e3751c2b024cbe12033f73ff7d8, type: 2}
+  - {fileID: 11400000, guid: eb562aac56b009f4b9130392e1ac0d8a, type: 2}
+  Options: 00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000090000000a000000
+  Type: 61
+  foodColors: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000040000000a00000009000000
+  isPickUp: 0
+  isItem: 0
+  isEdible: 1
+  isCompund: 0
+  region1: {fileID: 0}
+  region2: {fileID: 0}
+  region3: {fileID: 0}
+  storability: 0
+  weight: 0
+  volume: 0
+  price: 0
+  unitsPerPack: 0
+  water: 0
+  carbs: 0
+  protein: 0
+  fat: 0
+  vitamin: 0
+  isNationalFood: 1
+  hasBeenEaten: 0

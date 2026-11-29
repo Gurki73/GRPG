@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: UK
+  m_EditorClassIdentifier: 
+  Flag: {fileID: 954697785, guid: be8a3b2c1052a3148ad817bdb0f5c31d, type: 3}
+  theme: 13
+  countrySize: 0
+  localCurrency: 38
+  terrainCity: 0
+  terrainCountry: 11
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: 30ef5cbcba4f3da44aad3cdfa74b58a7, type: 2}
+  NationalFood: {fileID: 11400000, guid: 8ab7c55410a6d054dadd52769a8ad42f, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 4
+  Neigbohrs:
+  - {fileID: 11400000, guid: f1cdd136c26be4b439a8ff3d0ff2f866, type: 2}
+  BorderingSeas:
+  - {fileID: 11400000, guid: 75e7b625ad90dd74d951394ad5b9717d, type: 2}
+  - {fileID: 11400000, guid: a426119a934bc0147801708444cab397, type: 2}
+  clip: {fileID: 8300000, guid: 52ddde002d6e12b4cbf7894884ee7e12, type: 3}
+  hasAirport: 1

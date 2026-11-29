@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Guyana
+  m_EditorClassIdentifier: 
+  Flag: {fileID: -422760501, guid: 040ed4c21a9af3c48b9dd0aa0da54639, type: 3}
+  theme: 7
+  countrySize: 0
+  localCurrency: 2
+  terrainCity: 1
+  terrainCountry: 9
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: 2b911a4477d6d834c90f0d6fecd11969, type: 2}
+  NationalFood: {fileID: 11400000, guid: 481bfba8878737b4ba3bc66e6ba610e7, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 0
+  Neigbohrs:
+  - {fileID: 11400000, guid: 3090e7d208d395d48b7c5442d59c5bdd, type: 2}
+  - {fileID: 11400000, guid: 0270fff5951a263408014ec80ca6c264, type: 2}
+  - {fileID: 11400000, guid: d5a7bf3c0f55cf647af22ce8673ff52d, type: 2}
+  BorderingSeas:
+  - {fileID: 11400000, guid: a426119a934bc0147801708444cab397, type: 2}
+  clip: {fileID: 0}
+  hasAirport: 0

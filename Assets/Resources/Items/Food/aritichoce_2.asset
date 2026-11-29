@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: aritichoce_2
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: 2058816236, guid: 3db497665e7f1d7459ebf80b90f55205, type: 3}
+  isCompound: 1
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 11400000, guid: b20996747849ae74f9e43aac20f49ebe, type: 2}
+  - {fileID: 11400000, guid: e059798f85ec7b24187710855b820918, type: 2}
+  - {fileID: 11400000, guid: 363c93e3538d81944ad64f3e7cec44c6, type: 2}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  Options: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008000000
+  Type: 44
+  foodColors: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000500000008000000
+  isPickUp: 0
+  isItem: 0
+  isEdible: 1
+  isCompund: 0
+  region1: {fileID: 0}
+  region2: {fileID: 0}
+  region3: {fileID: 0}
+  storability: 0
+  weight: 0
+  volume: 0
+  price: 0
+  unitsPerPack: 0
+  water: 0
+  carbs: 0
+  protein: 0
+  fat: 0
+  vitamin: 0
+  isNationalFood: 0
+  hasBeenEaten: 0

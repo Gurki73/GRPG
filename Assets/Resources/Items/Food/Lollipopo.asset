@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: Lollipopo
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: -624643510, guid: 097ff86832462184ea7d8d31e3e875b9, type: 3}
+  isCompound: 1
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 11400000, guid: 5a518e40597c2fa42bf946bad5017882, type: 2}
+  - {fileID: 11400000, guid: bd9808f7b47bea44f84509279f8ca18c, type: 2}
+  - {fileID: 11400000, guid: 9f8b7d83b147cb142a360fd2e0a22a0c, type: 2}
+  - {fileID: 11400000, guid: 3134cae104d541e469e49fba7da384d2, type: 2}
+  - {fileID: 0}
+  - {fileID: 0}
+  Options: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000007000000
+  Type: 13
+  foodColors: 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000005000000010000000200000003000000
+  isPickUp: 0
+  isItem: 1
+  isEdible: 1
+  isCompund: 0
+  region1: {fileID: 11400000, guid: c2ca95a343e203147857d6e53be5bbc0, type: 2}
+  region2: {fileID: 0}
+  region3: {fileID: 0}
+  storability: 0
+  weight: 14
+  volume: 25
+  price: 100
+  unitsPerPack: 2
+  usesLeft: 0
+  water: 0
+  carbs: 99
+  protein: 0
+  fat: 1
+  vitamin: 0
+  isNationalFood: 0
+  hasBeenEaten: 0

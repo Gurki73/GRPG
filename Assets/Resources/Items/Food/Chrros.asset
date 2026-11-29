@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: Chrros
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: 15128636, guid: 7f8ace0b37686d04f9f5555bf579acbb, type: 3}
+  isCompound: 1
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 11400000, guid: 45c6e32c7037e7449ba5a9fe289c62d3, type: 2}
+  - {fileID: 11400000, guid: f93c04628a5d5e541ae5d0705b415efb, type: 2}
+  - {fileID: 11400000, guid: c626c52cd6af3a048beea6f697ac1d91, type: 2}
+  - {fileID: 11400000, guid: 16d3bf3dc0f26f54bbc8438d6a749ca8, type: 2}
+  - {fileID: 11400000, guid: 8a177331054bd3844909a81ecf58fcd2, type: 2}
+  - {fileID: 0}
+  Options: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008000000
+  Type: 27
+  foodColors: 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008000000060000000700000009000000
+  isPickUp: 0
+  isItem: 0
+  isEdible: 1
+  isCompund: 0
+  region1: {fileID: 0}
+  region2: {fileID: 0}
+  region3: {fileID: 0}
+  storability: 0
+  weight: 0
+  volume: 0
+  price: 0
+  unitsPerPack: 0
+  water: 0
+  carbs: 0
+  protein: 0
+  fat: 0
+  vitamin: 0
+  isNationalFood: 0
+  hasBeenEaten: 0

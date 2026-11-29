@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: WhiteGrape 1
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: -413868250, guid: 12af194d79e175d458ae379bd65dfc12, type: 3}
+  isCompound: 0
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  Options: 
+  Type: 73
+  foodColors: 00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000800000009000000
+  isPickUp: 0
+  isItem: 1
+  isEdible: 0
+  isCompund: 0
+  region1: {fileID: 11400000, guid: 2f4840faf05308946a73ba9e9e385a47, type: 2}
+  region2: {fileID: 11400000, guid: 5e635c93f2db3454fa8d5d9a461f31e2, type: 2}
+  region3: {fileID: 0}
+  storability: 999
+  weight: 1
+  volume: 1
+  price: 5000
+  unitsPerPack: 10
+  usesLeft: 0
+  water: 12
+  carbs: 65
+  protein: 12
+  fat: 5
+  vitamin: 0
+  isNationalFood: 0
+  hasBeenEaten: 0

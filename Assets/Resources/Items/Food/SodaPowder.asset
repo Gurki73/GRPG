@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: SodaPowder
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: -1765020002, guid: 097ff86832462184ea7d8d31e3e875b9, type: 3}
+  isCompound: 1
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 11400000, guid: 886a3b4243120d34eb94caf7107b6b07, type: 2}
+  - {fileID: 11400000, guid: e29afd20728de244caf93a44046a7acb, type: 2}
+  - {fileID: 11400000, guid: b11abc8879304f9438a811009bd1dce0, type: 2}
+  - {fileID: 11400000, guid: ab1c007c9ebb6f54382afb2f77c8be50, type: 2}
+  - {fileID: 11400000, guid: e2464258e7b6e9a44b07809bc97e3e3c, type: 2}
+  - {fileID: 11400000, guid: d62488a339b95af4ea0fcd87c028ef0f, type: 2}
+  Options: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000004000000
+  Type: 13
+  foodColors: 00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000a000000080000000500000009000000
+  isPickUp: 0
+  isItem: 1
+  isEdible: 1
+  isCompund: 1
+  region1: {fileID: 11400000, guid: 9d54ab21f3110374cbb418046ec6438d, type: 2}
+  region2: {fileID: 11400000, guid: 74e6912b4826efb419bdad65efe0e771, type: 2}
+  region3: {fileID: 0}
+  storability: 0
+  weight: 8
+  volume: 10
+  price: 27
+  unitsPerPack: 4
+  usesLeft: 0
+  water: 0
+  carbs: 99
+  protein: 0
+  fat: 1
+  vitamin: 0
+  isNationalFood: 0
+  hasBeenEaten: 0

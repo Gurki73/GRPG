@@ -1,0 +1,731 @@
+🔥 Legend (for team discussion)
+🔥 Fire = high impact, strong theme fit, worth prioritizing
+✅ Solid = good addition, low risk
+⚠️ Dangerous = risk of scope creep / system bloat
+❄️ Flavor = nice but won’t fix core issue
+💀 Trap = sounds good, low real payoff
+🏛️ Cultural Cities (Understanding / Knowledge / Context)
+Core Direction: “Understand food, places, and people”
+Systems
+🔥 Reveal hidden city elements (shops, NPCs, secrets)
+Strong exploration payoff
+Low tech complexity
+Immediate usefulness
+→ Best ROI feature
+🔥 City knowledge hints (where/when to find things)
+“Market opens at night”, “rare vendor appears in rain”
+Connects to weather + exploration
+Encourages player attention instead of UI
+✅ Cheaper crafting recipes (food crafting tie-in)
+Fits cooking theme nicely
+Already partially covered by other cities → avoid overlap creep
+⚠️ Obscure / black market ingredient shops
+Very flavorful
+Risk: becomes just another shop unless items are unique
+Needs careful curation
+⚠️ Lore → gameplay hints (enemy/ingredient behavior)
+Great if subtle
+Risk: becomes text-heavy / ignored
+❄️ Museums (pure lore, dev credits, story)
+Good for tone
+Doesn’t drive gameplay by itself
+💀 Generic “buff hub” (XP boosts, stat bonuses)
+Already covered by university cities
+Breaks uniqueness
+Role in Game
+
+👉 Strategic + knowledge hub
+
+Prepares player for other cities
+Not exciting, but important
+🐾 Animal Cities (Coexistence / Discovery / Nature)
+Core Direction: “Discover ingredients through living systems”
+Systems
+🔥 Ethical harvesting (milk, eggs, etc. via interaction)
+PERFECT thematic fit
+Differentiates from farming
+Supports cooking directly
+No grinding needed
+🔥 Weather ↔ animal interaction
+Rain → different animals
+Heat → reduced production
+Storm → rare spawns
+→ upgrades TWO weak systems at once
+🔥 Photography → journal system (core candidate)
+Fits backpacker fantasy perfectly
+Reusable across ALL cities
+Low mechanical complexity, high emotional value
+✅ Animal-based buffs (lightweight, not full pet system)
+Feed → temporary bonus
+Good horizontal integration
+Keep it simple
+⚠️ Ecosystem simulation (overhunting, population changes)
+Very cool on paper
+Risk: invisible, hard to balance, dev-heavy
+Needs strong feedback to player
+❄️ Animal-only shops (pet food etc.)
+Already exists
+Doesn’t carry the system
+💀 Full pet/companion system
+Massive scope
+Distracts from chef identity
+Role in Game
+
+👉 Ingredient discovery + emotional engagement
+
+Slower pacing but meaningful
+Feeds directly into cooking system
+🌾 Farming Cities (Production / Extraction / Growth)
+Core Direction: “Produce ingredients efficiently”
+Systems
+🔥 Ingredient gathering (plants, crops)
+Core to cooking
+Simple, intuitive
+Complements animal cities nicely
+🔥 Contrast system: kill → meat vs. animal coexistence
+Strong thematic contrast
+Adds subtle moral/world depth
+Reinforces identity of both city types
+✅ Gardening unlock (small-scale player interaction)
+Nice sense of ownership
+Risk: becomes a separate game loop if too deep
+⚠️ Full farming system (plant, wait, harvest loops)
+Very dangerous scope-wise
+Can slow pacing heavily
+Role in Game
+
+👉 Reliable ingredient source
+
+Functional, less about discovery
+🌦️ Weather Cities (Environment / Conditions / Systems)
+Core Direction: “Understand and influence conditions”
+Systems
+🔥 Weather affects animals / ingredients
+Core connector system
+Makes world feel alive
+Low content, high impact
+🔥 Player learns weather patterns (not controls them fully)
+Encourages planning
+Keeps exploration intact
+⚠️ Weather control mechanics
+Risk: removes discovery if too strong
+Can trivialize other systems
+❄️ Visual/weather-only effects
+Atmosphere only
+No gameplay impact
+Role in Game
+
+👉 System amplifier
+
+Doesn’t stand alone, but enhances others
+📸 Cross-System (All Cities)
+Core Direction: “Document your journey as a chef traveler”
+Systems
+🔥 Photography → journal entries
+Animals, dishes, NPCs, machines, monsters
+Unified system across game
+Strong identity builder
+🔥 Journal → gameplay hints
+Ingredient locations
+Cooking bonuses
+Discovery reinforcement
+⚠️ Camera as item progression (buy, upgrade, etc.)
+Can work
+Risk: unnecessary gating
+❄️ Pure collectible photos
+Nice, but weak without gameplay tie
+Role in Game
+
+👉 Meta progression + player memory
+
+Ties everything together
+🧩 Cross-City Integration (Your “No Quest System”)
+🔥 Soft knowledge keys (learn in A, apply in B)
+Best alternative to quests
+Pure exploration-driven design
+Very elegant
+✅ Hidden connections between city themes
+Cultural → reveals animal behavior
+Weather → affects farming
+etc.
+💀 Explicit fetch quests
+Breaks your design philosophy
+Adds UI/logic overhead
+🧠 Final Team Discussion Shortcut
+
+If your team gets stuck, ask:
+
+1. Does this change player behavior?
+
+If no → ❄️ or 💀
+
+2. Does this connect to cooking/ingredients?
+
+If no → ⚠️ or 💀
+
+3. Can we reuse this system elsewhere?
+
+If yes → 🔥
+
+Event Space System
+
+The Event Space System is a lightweight world-liveliness framework designed to make cities feel dynamic and 
+changing without requiring complex NPC simulation. Instead of spawning temporary attractions, vendors, activities,
+or environmental storytelling elements directly as permanent city buildings, the city generator places a number of
+abstract Event Spaces during city creation. An Event Space represents a location where temporary activity can
+occur, but does not prescribe what that activity is. The actual occupant is selected later by dedicated runtime
+systems based on factors such as city theme, biome, region, weather, season, holidays, current date, special
+events, player progression, or random variation.
+
+Examples of possible Event Space occupants include food trucks, market stalls, BBQ gatherings, circus tents,
+outdoor cinemas, beach volleyball courts, fishing competitions, traveling merchants, festival stages, temporary
+exhibitions, seasonal decorations, camping setups, construction sites, parked caravans, or simply remaining empty.
+The same Event Space may host completely different content on different visits, creating natural variety and a
+sense of change over time. This allows players to encounter unexpected opportunities, discover limited-time activities,
+and experience mild FOMO ("fear of missing out") without requiring persistent simulation of citizens or schedules.
+
+A key design principle is that Event Spaces represent opportunities, not events themselves. A beach volleyball
+court is not modeled as a permanent building category but as one possible temporary occupant of a beach Event Space.
+Likewise, a circus tent is not tied to a campground, and a food truck is not tied to a restaurant district. This
+abstraction prevents content categories from becoming overly specialized and allows a small set of placement rules
+to support a large variety of emergent scenarios.
+
+The system also serves as an extensibility layer for future content. New temporary activities can be added simply
+by creating additional Event Space occupants rather than modifying city generation logic. Existing cities automatically
+gain access to new content because they already contain Event Spaces capable of hosting it. This significantly reduces
+maintenance cost while increasing perceived world depth.
+
+From an architectural perspective, Event Spaces belong to the permanent city structure layer, while their occupants
+belong to the runtime activity layer. The Building Factory is responsible only for generating Event Spaces as part
+of the city layout. Selection, spawning, despawning, and scheduling of occupants are handled by separate systems. This
+separation of concerns keeps city generation simple, scalable, and data-driven while allowing the world to appear
+active and responsive despite having little or no NPC simulation.
+
+The overall goal of the Event Space System is to maximize perceived city life, environmental storytelling, 
+replayability, and discovery opportunities while minimizing implementation complexity and simulation overhead.
+It transforms static procedural cities into places that feel inhabited, evolving, and worth revisiting.
+
+theme list 
+
+public enum Theme
+{
+    Residential,     // housing, couchsurfing, social home base
+        system-support        : key-system (homeownership)
+        element/state buffs   :
+        missing/prohibited    : landmark, hotels
+        landmark              : none
+        special buildings     : laundry / playground
+        special shop          : real estate agent ( key shop )
+        densetiy              : spacious
+        preffered big events  : BBQ, garage sale
+        prefered small events : trash collecting day, lost pet poster, phone boothes (delivery)
+
+    Commercial,      // generic shops, everyday economy
+        system-support        : shopping-system 
+        element/state buffs   : passive
+        missing/prohibited    : 
+        landmark              : mall
+        special buildings     : parking lots
+        special shop          : thrift shop / Auction house
+        densetiy              : dense
+        preffered big events  : fleemarket, (and of season/week ) sale/ promation, item category sale 
+        prfeered small events : billboards, delivery trucks, pop up kiosk, streetsale , coupons
+
+
+    Industrial,      // factories, vending machines, fast food, cheap processed goods
+        system-support        : none 
+        element/state buffs   : rudeness
+        missing/prohibited    : restaurants, trees plants, monuments
+        lamdmark              : factory
+        special buildings     : workshops, worker cafeteria, warehouses logistic hubs
+        special shop          : tool shop
+        densetiy              : spacious
+        preffered big events  : smok, construction sides /crane 
+        prfeered small events : trashdays, mobile wc, large trucks, construction vehicle, phone boothes (delivery ), forklifter
+
+    Banking,         // currency exchange, transfers, financial services
+            system-support        : currency , donate for dev
+            element/state buffs   : 
+            missing/prohibited    : ruins, small buildings
+            lamdmark              : stock exchange
+            special buildings     : banking tower, insurence office (perma death -> money for other party members )
+            special shop          : atm, post office
+            densetiy              : super dence
+            preffered big events  : investment lounge, 
+            prfeered small events : money exchange
+
+    Shady,           // black markets, gambling, illegal trade
+            system-support        : charm (apearnce)
+            element/state buffs   : low charm
+            missing/prohibited    : entrance with high charm stats
+            lamdmark              : large abandoned building
+            special buildings     : pawn shop, hidden bar, bookmaker            
+            special shop          : black market, illegal casino
+            densetiy              : medium
+            preffered big events  : illegal race, fights clubs
+            prfeered small events : grafity, street art, suspissius vans
+
+    Bureaucratic,    // visas, police, documents, restrictions
+            system-support        : visa sytem && Karma sytem
+            element/state buffs   : passivness
+            missing/prohibited    : event spaces 
+            lamdmark              : Goverment building
+            special buildings     : court / prison / fire watch / police, embassy / visa office
+            special shop          : visa agency
+            densetiy              : dence
+            preffered big events  : none, 
+            prfeered small events : election rally, inspection week ( street check points barriers)
+            
+    Farming,         // bulk ingredients, raw food supply
+            system-support        : Plants
+            element/state buffs   : earth-element
+            missing/prohibited    : grocceries
+            lamdmark              : farm
+            special buildings     : garden / greenhouses / field / willows, windmills / 
+            special shop          : seed shop, plant shop
+            densetiy              : sparse
+            preffered big events  : cows / sheep / goats... auction, harvest festival, livestock competition
+            prfeered small events : chicken / scarecrow
+
+    Recycling,       // trash conversion, salvage economy
+            system-support        : recycling / pick ups (trash)
+            element/state buffs   : politness
+            missing/prohibited    : regular homes
+            lamdmark              : landfill
+            special buildings     : treehouses (special homes)
+            special shop          : repair shop / upcycling 
+            densetiy              : sparce
+            preffered big events  : none, 
+            prfeered small events : trash art 
+
+    Travel,          // logistics, inventory expansion, travel services
+            system-support        : fast travel / ticketing   
+            element/state buffs   :         
+            missing/prohibited    : regular homes ( no permanet residence)
+            lamdmark              : large Monument
+            special buildings     : luggage storage service ( earthbound like )
+            special shop          : travel agency / outdoor shop / phot-shop
+            densetiy              : medium
+            preffered big events  : travel fair (maybe region specific) 
+            prfeered small events : portals, travel adds (coupons)
+
+    Luxury,          // high-end services, time-saving efficiency
+            system-support        : none     
+            element/state buffs   :  
+            missing/prohibited    : free or cheap, akkomandation / restaurants / shops
+            lamdmark              : park / gardens / golf course
+            special buildings     : wellnes/spa, art auction
+            special shop          : travel agency / sovenier shop
+            densetiy              : medium
+            preffered big events  : yacht show, dinner gala , 
+            prfeered small events : vallet parking, champagne testing
+
+    Fashion,         // clothing, styling, appearance systems
+            system-support        : clothing /  caracter customasation 
+            element/state buffs   :
+            missing/prohibited    : entrance with low charm stats
+            lamdmark              : catwalk
+            special buildings     : baeuty clinic / modeling agenency
+            special shop          : hairdresser / taylor / fabric / tattoo shop / tanning studio / photo-shop
+            densetiy              : medium
+            preffered big events  : catwalk / influencer fair / photoshoots
+            prfeered small events : make-up stale 
+
+    Health,          // healing, condition reset, body modifications
+            system-support        : health sytem && buffs
+            element/state buffs   :
+            missing/prohibited    : 
+            lamdmark              : hospital
+            special buildings     : 
+            special shop          : pharmacy / drugstore
+            densetiy              : medium
+            preffered big events  : 
+            prfeered small events : 
+
+    Cooking,         // restaurants, cooking tools, culinary density
+            system-support        : crafting   
+            element/state buffs   :
+            missing/prohibited    : low rank restaurants / general grocery/malls
+            lamdmark              : grand food hall 
+            special buildings     : whine cellar, cooking school, 
+            special shop          : fish/seafood , backery / butcher / groccery / spice 
+            densetiy              : medium
+            preffered big events  : farmer market / food trucks 
+            prfeered small events : delivery scooter, food carts, food crates
+
+    Learning,        // schools, books, knowledge systems
+            system-support        : skill-system / skill-tree   
+            element/state buffs   : 
+            missing/prohibited    : 
+            lamdmark              : university
+            special buildings     : libaries, dormatories, fraterny , labatories
+            special shop          : bookshops 
+            densetiy              : medium
+            preffered big events  : since fair, gradiuation festival
+            prfeered small events : flyers, protests/demo
+
+    Cultural,        // museums, exhibitions, “credits”, history
+            system-support        : credits , lore  
+            element/state buffs   :   
+            missing/prohibited    : time restrictions border control/visa checks
+            lamdmark              : museums
+            special buildings     : monuments
+            special shop          : souvenier shops / hat/costume shops / souvenier shop
+            densetiy              : medium
+            preffered big events  : renesance festival, carneval, tour group / tour busses
+            prfeered small events : street artist
+
+    Animals,         // zoos, animal interactions, creature systems
+            system-support        : animal / combat
+            element/state buffs   :
+            missing/prohibited    : streets
+            lamdmark              : zoo 
+            special buildings     : (Aquarium if at ocean?), animal shelter
+            special shop          : pet shops
+            densetiy              : very sparce
+            preffered big events  : horse parade, dog competition
+            prfeered small events : wild animal, pet every dog/cat ... feed every bird
+
+
+    Music,           // concerts, instruments, environmental audio effects
+            system-support        : audio 
+            element/state buffs   : air-element
+            missing/prohibited    : 
+            lamdmark              : opera/concert hall giant stage
+            special buildings     : underground club / jazz club / vinyl café
+            special shop          : record shop / instrument shop
+            densetiy              : medium
+            preffered big events  : gig / outdoor concert / karaoke
+            prfeered small events : street musican
+
+    Sport,           // gyms, physical stat modifiers, stadium events
+            system-support        : stats ( speed , strength )
+            element/state buffs   : activeness
+            missing/prohibited    : 
+            lamdmark              : stadium
+            special buildings     : tenis courtm, basket ball court , track 
+            special shop          : gym            densetiy              : medium
+            preffered big events  : beach voleyball / climbing wall / marathon
+            prfeered small events : balls / skate parc / basketball hoob
+
+    WeatherControl,  // forecasting influence, climate services, gear shops
+            system-support        : weather / calendar     
+            element/state buffs   : water-elemet
+            missing/prohibited    : 
+            lamdmark              : 
+            special buildings     : radio tv broadcaster
+            special shop          : special clothing
+            densetiy              : medium
+            preffered big events  : 
+            prfeered small events : tardis (rare, time travelling)
+
+    Holiday,         // temporary festivals, tourism spikes
+            system-support        : debuffs 
+            element/state buffs   : fire-elemt
+            missing/prohibited    : 
+            lamdmark              : casino
+            special buildings     : cocktail bars / dance clubs / pools / beach (sun shields towels etc)
+            special shop          : special clothing ( bikinies / feltcoats / umbrellas)
+            densetiy              : medium
+            preffered big events  : beach vooley ball / circus 
+            prfeered small events : 
+
+    Spooky           // anomalies, perception distortion, strange events
+            system-support        : zodiac / monster combat
+            element/state buffs   :
+            missing/prohibited    : 
+            lamdmark              : summoning circle
+            special buildings     : astronomic tower
+            special shop          : esoteric shop / fortune teller
+            densetiy              : medium
+            preffered big events  : summonic / zombie invasion 
+            prefered small events : 
+}
+
+☓ = cannceld; ☑ = exists ; ☐ = maybe
+
+public enum BuildingType
+{
+    // ===== RESIDENTIAL =====
+    ☑ 001 Home,        // reginoal identy, could be owned, outskirts low density
+                       europe = half timber
+                       arabia = flat roof
+                       east asia = curved roofs
+                       africa (except north ) huds
+                       creabean / oceania = colorfull
+                       sout america = modern brutal
+        [ theme = reycling ] tree houses               
+                        //  option for couch surfing / small option for cook in 
+    ☑ 002 Apartment,   // reginoal identy, could be owned, outskirts more density
+    ☑ 003 Mansion,     // reginoal identy, eye candy, outskirts more density
+    
+    // ===== ACCOMMODATION =====
+    ☑ 004 Bridge              // free tier, no health recovery , clothing detoride faster (only on river tiles)
+    ☑ 005 abbondend house     // free tier, no health recovery , clothing detoride faster
+    ☑ 006 park bench          // free tier, no health recovery , clothing detoride faster 
+    ☑ 007 Hostel,             // Cheap tier, cooking option, small health recovery, automatic hygiene routine
+    ☑ 008 Hotel,              // Expeensive tier, cooking option, big health recovery, automatic hygiene + laundry service
+    ☑ 009 BedAndBreakfast,    // Cheap tier, no cooking option, small health recovery, automatic hygiene routine
+    
+    // ===== FOOD & RESTAURANTS =====
+    ☑ 010 FastFood, hig chance  // 1 star, cooking option ( deep fry) global chain (mcCrabbyHut) same menu everywhere, none reginoal
+    ☑ 011 FoodTruck,            // 1 star, [event sytem] cooking option
+    ☑ 012 Cafe,                 // 1-2 star cooking option [bake] coffe tea and cake focused
+    ☑ 013 Bakery,               // 1-2 star cooking option  [bake] bread centric
+    ☑ 014 ice cream shop        // 1-2 star cooking option  [freeze/chill] icecream , coffee, softdrink , milk
+    ☑ 015 Restaurant,           // 2 star , reginoal reskinning, national food, [cooking option depending on natinal food]
+    ☑ 016 FineDining,           // 3 star,  high risk high reward cooking, [all cooking option] ,high quality natinal dish
+    ☑ 017 Pub,                  // 1-2 star, cooking option [ continental 
+                          europe = smoke, north america deepFry, south america grill, asia = boil, africa =fry? oceania = cut/dress]
+    ☑ 018 Brewery,            // Beer ingredients
+    ☑ 019 Distillery,         // Spirits ingredients
+
+
+    // ===== FOOD PRODUCTION & INGREDIENTS =====
+    ☑ 020 Butcher,            // Meat ingredients
+    ☑ 021 Fishmonger,         // Seafood ingredients
+    ☑ 022 Greengrocer,        // Fruit/veg ingredients
+    ☑ 023 SpiceShop,          // Spice ingredients
+    ☑ 024 Market,             // [ event system, depending on weekday ] indipendent stalls
+    ☑ 025 BakeryShop,         // Bread/pastry ingredients
+    ☑ 026 DairyShop,          // Milk/cheese/egg ingredients
+    ☑ 027 Winery,             // Wine/alcohol ingredients
+    
+    
+    // ===== GENERAL SHOPS =====
+    ☑ 028    GeneralStore,       // salt, floor, sugar + random stuff
+    ☑ 029    ConvenienceStore, gas station  // beverages , candy 
+    ☑ 030    Supermarket,        // Large general goods
+    ☑ 032    Mall,               // Shopping complex, landmark (more glamorous) [ theme commericial ]
+    ☑ 033    Boutique,           // Specialized/fashion
+    
+    // ===== SPECIALIZED SHOPS - Equipment & Tools =====
+    ☑ 034    HardwareStore,      // Tools, repair items 
+    ☑ 035    KitchenwareShop,    // Cooking equipment [ theme residental ]
+    ☑ 036    OutdoorShop,        // Camping, hiking gear [ theme travel ]
+    ☑ 037    TravelAgency,       // Transport tickets [ theme travel ]
+    ☑ 038    Flower shop         // gift for social combat, herbs 
+    ☑ 039    Souvenier shop      // colectebales, reginal sterotype hats ( sombero, ...)
+       [ them travel and airport ]
+    
+    // ===== SPECIALIZED SHOPS - Appearance & Fashion =====
+    ☑ 040 ClothingStore,      // General apparel [ theme = fashion ]
+    ☑ 041 Hairdresser,        // Hairstyle changes [ theme = fashion ]
+    ☑ 042 TattooShop,         // Character customization ( zodiac change ) [ theme = fashion ]
+    ☑ 043 TanningStudio,      // Skin color change [ theme = health ]
+    ☑ 044 JewelryStore,       // gift system for social battle [ theme = luxory ]
+    ☐ 045 Laundary            // clean all clothes [ theme = residental && travel ]
+    black market [theme shady]
+
+    // ===== SPECIALIZED SHOPS - Health & Wellness =====
+    ☑ 046 Pharmacy,           // debuffs, medicine ( low impact like band aids ) [ theme = health ]
+    ☑ 047 Drugstore,          // hygine article, deo, lipstik, soap, deterant [ theme health ]
+    ☑ 048 Hospital,           // long time healing, full recovery over extended time [ theme health ]
+    ☑ 048a clinic             // gender swaps [ theme health]
+    ☑ 049 Spa, Bathhouse      // Buff removal, relaxation, actual feel good [ theme luxory ]
+    ☑ 050 Gym,                // minigames [ rope jumping , weight lifting ] [ them sport ]
+    
+    // ===== SPECIALIZED SHOPS - Knowledge & Entertainment =====
+    ☑ 051 Bookstore,          // rare books, dialog tree recipe books [ theme education]
+    ☑ 052 RecordShop,         // Music, soundtracks [ theme musik ]
+    ☑ 053 InstrumentShop,     // [ gift or social weapons ]Musical instruments [ theme music ]
+    ☑ 054 ArtGallery,         // [ gifts ] [ theme luxory ]
+    ☑ 055 Cinema,             // eye candy, city reskinning [ theme commercial + holliday(nightlife)]
+    ☑ 056 Arcade,             // eye candy , city reskinning [ theme comercial ]
+    
+    // ===== SERVICES =====
+    ☑ 057 Bank,               // donate developers / currency speculation [ theme banking]
+      atm [ theme banking ]
+    ☑ 058 PostOffice,         // Item mailing [ item forwarding beween party member], [theme  banking ]
+    ☑ 059 VisaOffice,         // [coupon system ] Travel permits [ theme buerocratic ]
+    ☑ 060 RealEstate,         // Property purchase [ theme buerocratic ]
+    ☑ 061 AuctionHouse,       // auction min game [ theme luyory and farming ]
+    ☑ 062 PawnShop,           // Sell gift items [ low price to prevent looting], loans (run-down pawn shop = classic)
+      [theme shady ]
+    ☑ 063 ThriftShop,         // Sell cloth items, Used items, cheaper (run-down thrift shop = perfect)
+        // [ theme shady ] maybe intenionell glich for grinding some money ( sell price vs. buy price )
+    
+    // ===== INDUSTRIAL =====
+    ☑ 064 Factory,            // landmark, cooking option cafeteria ( cheap ingridients maybe boil and fry)
+     [ theme industrail ]
+    ☑ 065 Warehouse,          // earthbound like external storage
+     [ theme industrail]
+    ☑ 066 Workshop,           // eye candy, city reskin no mechanic
+     [ theme industrial ]
+    ☑ 067 RecyclingCenter,    // trash to money, majong like recycle mini game
+     [ theme recyvling ]
+
+    // ===== FARMING & ANIMALS =====
+    ☑ 068 Farm,               // dairy, meat, vegetables, housing, 
+     [ theme farming ]
+    ☑ 069 Greenhouse,         // eye candy city identy
+     [ theme farming ]
+    ☑ 070 Zoo,                // eyecandy [continental] [daily event] Animal viewing, landmark individual componuds and gates
+     [ theme animal ] and compomds [ theme spooky ]
+    ☑ 071 Aquarium,           // eyecandy Water creatures, landmark
+     [ theme animal ]
+    ☑ 072 PetShop,            // Pet food & supplies (NOT live animals)
+     [ theme animal ]
+    ☑ 073 Stable,             // eyecandy
+     [ theme farming ]
+    ☑ 074 fields/orchard      // eyecandy [continental], tomato, pumpkin, peppers, sheep, potatos
+     [ them farming ]
+    // ===== CULTURAL & EDUCATION =====
+    ☑ 075 Museum,             // Credits, Lore, exhibits, landmark
+     [ theme cultural ]
+    ☑ 076 Library,            // free books , none rare, lesser dialog tree
+     [ theme education ]
+    ☑ 077 University,         // Skill training, xp exchange, landmark [continental] 
+     [ theme unicerity ] [ cintinental localisation]
+    ☑ 078 School,             // cooking opprtunity cafeteria ( terible/mysterious food)
+      [ theme unicerity ] [ cintinental localisation]
+    ☑ 079 Observatory,        // Weather/astronomy
+      [ theme weather ]
+       radio station // weather forcast cusemasation [ theme weather ] 
+    ☑ 080 Monument,           // eye candy 
+      [ theme cultur ]
+    
+    // ===== GOVERNMENT & LEGAL =====
+    ☑ 081 PoliceStation,      // eye candy
+      [ theme buerocratic]
+    ☑ 082 Courthouse,         // karma system, visa check,  depth
+      [ theme buerocratic]
+    ☑ 083 Prison,             // Karma punishment
+      [ theme buerocratic] 
+    ☑  084 Embassy,            // Foreign services
+      [ theme travel ]
+    ☑ 085 FireStation,        // eye candy
+      [ theme buerocratic]
+    ☑ 086 BorderControl,      // City exit, visa check
+      [ global  except culture  ]
+    
+    // ===== RELIGIOUS & SPIRITUAL =====
+    ☑ 087 Temple,             // landmark [ reginal ]
+     [ theme zodiac ]
+    ☑ 088 Shrine,             // filler
+     [ theme zodiac ] 
+    ☑ 089 FortuneTeller,      // zodiac manipulation
+     [ theme zodiac ] 
+    ☑ 090 EsotericShop,       // lucky charms
+     [ theme zodiac ] 
+    ☑ 091 SummoningCircle,    // Special events ( zobie demon )
+     [ theme zodiac ]
+
+    // ===== TRANSPORT & LOGISTICS =====
+    ☑ 092 small Airport,            // quick travel continental airports 
+    ☑ 093 intercontinental airport  // quick travel continental + intercontinentalö airports'
+                               // [ event system plane swap daily ]
+    ☑ 094 Harbour,            // Sea travel to ocean map , [event system ships daily]
+    ☑ 095 ParkingLot,         // eye candy , city identy
+     [ theme comercial ]
+    
+    // ===== ENTERTAINMENT & LEISURE =====
+    ☑ 096 Casino,             // Gambling mini games [ slot , ... ]
+     [ theme holliday] and [ shady ]
+    ☑ 097 NightClub,          // social combat , npc [ dance floor arena ]
+      [ theme holliday ]
+    ☑ 098 Bar,                // cooking option, alcohol (run-down bar = perfect)
+      [ theme holiday ]
+    ☑ 099 Theater,            // mingame slots [ phantomime, improvison theater ] [ event ] near event space
+      [ theme cultur ]
+    ☑ 100 ConcertHall,        // mini game rythmus game [ event ]
+      [ theme music ]
+    ☑ 101 Stadium,            // landmarK , eye candy
+      [ theme sport ]
+    ☑ 102 basketballcourt     // landmarK , eye candy
+      [ theme sport ]
+    ☑ 103 track arena         // landmarK , eye candy
+      [ theme sport ]
+    ☑ 104 soccer/tennis       // landmarK , eye candy
+      [ theme sport ]
+    ☑ 105 GolfCourse,         // eye candy
+      [ theme luxory ]
+    
+    // ===== PARKS & PUBLIC SPACES =====
+    ☑ 106 Park,               // landmarK , eye candy
+     [ theme luxory ]
+    ☑ 107 Plaza,              // landmarK , eye candy
+     [ theme food ]
+    ☑ 108 Garden,             // landmarK , eye candy
+     [ theme luxory ]
+    ☑ 109 Beach,              // [ event daily, towls , umbrellas , cocktail bar, volleyball]
+     [ theme holliday ]
+    ☑ 110 Playground,         // landmarK , eye candy
+     [ theme residental ]
+    ☑ 111 Campground,         // [event camper, tents , bby] cheap akkomadation if camping geat
+     [ theme holiday ] [ theme shady trailor park]
+    ☑ 112 ConstructionSite    // eye candy , city vibe
+     [ theme ? ]
+
+    // ===== EVENT SPACES =====
+    EventSpace,         // Generic placeholder for temporary content
+    
+    // ===== DECORATIVE & FILLER =====
+    ☑ Tree,               // filler [ sometime event seasional]
+    ☑ rocks               // filler biom soecific 
+    ☑ FlowerBed,          // [event seasional]
+    ☑ Fountain,           // Decorative
+    ☑ Statue,             // eye candy, landmark
+    ☑ Billboard,          // [event, anouncing upcomming events] 
+    ☑ StreetLamp,         // filler [ continetal ]
+    ☑ TrashCan,           // Item disposal [ continetal ]
+    ☑ PhoneBooth,         // shop mail dilvelry services [ pesona style ]
+    ☑ Mailbox,            // Item sending
+    
+}
+
+# ShopShelfFactory — World-Based Supply and Progression
+
+## Core principle
+
+The availability of goods is determined by the world, not by player progression.
+
+The game does not use conventional character levels, loot tiers, or level-gated shop inventories.
+
+A shop does not sell better or more advanced goods simply because the player has gained experience, improved a skill, or progressed through the game.
+
+## Shop inventory
+
+ShopShelfFactory generates shop inventories contextually.
+
+Inventory depends on factors such as:
+- Building type and shop specialization
+- Geographic location and country
+- Continent and regional availability
+- City culture and theme
+- Ingredient requirements for local dishes
+- Other contextual supply rules and procedural variation
+
+Examples:
+- A fishmonger sells fish.
+- A Ugandan market stall can offer kale independently of player progression.
+- Salt, milk and eggs are globally available staples.
+- Certain grains have continental availability patterns, such as rice in Asia, corn in North America and wheat in Europe.
+- Ingredients required for a country's designated national dishes are guaranteed to be available in that country.
+
+Shop inventories are not manually hardcoded for every individual shop. ShopShelfFactory determines appropriate stock using contextual rules and procedural selection.
+
+## Progression philosophy
+
+There is no conventional character-level progression or level-based equipment progression.
+
+The world does not scale its shops or resources to the player's abilities.
+
+Progression instead comes from:
+- Acquiring better equipment and unlocking additional options
+- Increasing backpack capacity
+- Learning and discovering new possibilities
+- Accumulating money through cooking and trading
+- Gaining access to places, services and activities
+- Exploring different regions and their resources
+- Making better-informed decisions
+
+Skills and knowledge do not necessarily increase numerical ceilings. Learning may expand the player's available options without making previously available goods obsolete.
+
+## Design intention
+
+The world should exist independently of the player's progression.
+
+A player should be able to discover valuable ingredients, unusual trading opportunities or useful equipment simply by travelling to the right place.
+
+Geography and knowledge should matter more than character level.

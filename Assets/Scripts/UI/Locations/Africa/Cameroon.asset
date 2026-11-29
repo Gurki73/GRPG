@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Cameroon
+  m_EditorClassIdentifier: 
+  Flag: {fileID: 1500834294, guid: 5cb38b4547e73e948959b345f9b58af5, type: 3}
+  theme: 17
+  countrySize: 0
+  localCurrency: 37
+  terrainCity: 0
+  terrainCountry: 10
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: 7c98dcb65d1eead4f93c288642bc147b, type: 2}
+  NationalFood: {fileID: 11400000, guid: b9d61cd8c9ece884b9a76c709127e531, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 1
+  Neigbohrs:
+  - {fileID: 11400000, guid: 3fa11fb15e3e07f4ab60763b68c7ad45, type: 2}
+  - {fileID: 11400000, guid: 0e9c812651eb95446976aaddf6702a3c, type: 2}
+  - {fileID: 11400000, guid: ad49ba6d8049122419f095ef149ceef6, type: 2}
+  - {fileID: 11400000, guid: 40ba8ca0f8fda2048875c2359c0c43f2, type: 2}
+  - {fileID: 11400000, guid: 5ef1954115497d54da8059313506923e, type: 2}
+  - {fileID: 11400000, guid: 312af88b81da4a640870e666566251b2, type: 2}
+  BorderingSeas:
+  - {fileID: 11400000, guid: 12d338a6bd80e8b4ca548ed73106e14f, type: 2}
+  clip: {fileID: 0}
+  hasAirport: 0

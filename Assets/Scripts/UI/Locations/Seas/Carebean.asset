@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Carebean
+  m_EditorClassIdentifier: 
+  Flag: {fileID: 21300000, guid: f3903e7c033eaac44bf7595800f137ec, type: 3}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  BordersSea: 00000000
+  Conti: 7
+  Neigbohrs:
+  - {fileID: 11400000, guid: fb575076742af88469ec63f6d14b138f, type: 2}
+  - {fileID: 11400000, guid: 451bd42cbaa2fa84085abfd14bfe1eb9, type: 2}
+  - {fileID: 11400000, guid: 82365735ba5300141a07416d2bdd0158, type: 2}
+  - {fileID: 11400000, guid: c3948e953939a5f4f844ca4cdd650338, type: 2}
+  - {fileID: 11400000, guid: 0270fff5951a263408014ec80ca6c264, type: 2}
+  - {fileID: 11400000, guid: d5a7bf3c0f55cf647af22ce8673ff52d, type: 2}
+  - {fileID: 11400000, guid: 008e62b7c4db21c42b971f550cfea95d, type: 2}
+  - {fileID: 11400000, guid: 963aeb9be9d661247b40cf73f3022c7b, type: 2}
+  - {fileID: 11400000, guid: f4d922f9751933c4da2c75670b1c10b3, type: 2}
+  - {fileID: 11400000, guid: e99e37ecb78fdd447afb57df56e1627d, type: 2}
+  - {fileID: 11400000, guid: 0e28eaf4ff42ff44790c1839ce3a15d6, type: 2}
+  - {fileID: 11400000, guid: 8cf750ae30819664e805075c7ae1424c, type: 2}
+  - {fileID: 11400000, guid: e23cf95e70bf463428282ce9b9b2936d, type: 2}
+  - {fileID: 11400000, guid: c48cf34abab4cb046a520d9124bbd8e0, type: 2}
+  - {fileID: 11400000, guid: 7434f985c936ac94282ea84a02ec32ef, type: 2}
+  - {fileID: 11400000, guid: 33d53cfcf2600804ba7524687c69b9e0, type: 2}
+  - {fileID: 11400000, guid: 26753d49bd2fc9b41b15441498022321, type: 2}
+  - {fileID: 11400000, guid: 34656b210ff71d443978dba64e2ccc46, type: 2}
+  - {fileID: 11400000, guid: 2c859d89b01345a4ea933bb4ad15b2ac, type: 2}
+  - {fileID: 11400000, guid: 7bc1b653a5689f14dae3bea5f96845c2, type: 2}
+  - {fileID: 11400000, guid: 0f16cb054ccc5e543958c58f40cbd49e, type: 2}
+  - {fileID: 11400000, guid: 92b0035fad75e7947b1533fc5c3e6fce, type: 2}
+  - {fileID: 11400000, guid: e8804c49fef259c4e9f5ac614ffc27ef, type: 2}
+  - {fileID: 11400000, guid: 2af24ac5d66518a48961652b2bbfe7d6, type: 2}
+  BorderingSeas:
+  - {fileID: 11400000, guid: a426119a934bc0147801708444cab397, type: 2}
+  clip: {fileID: 0}
+  hasAirport: 0

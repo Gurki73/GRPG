@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b9a80897ac70e643be1a7db4c69d621, type: 3}
+  m_Name: Skill_092_Talk_Medecine
+  m_EditorClassIdentifier: 
+  img: {fileID: 1232561287, guid: 6c4dc3620a47d374ab4ca8d37642c9f2, type: 3}
+  primaryValue: 1
+  secondaryValue: -2
+  isRudenessAssigned: 1
+  isActivenessAssigned: 1
+  isIntelligenceAssigned: 1
+  Type: 3
+  communicationTopic: 7
+  familarTopic: 5
+  enemies: 
+  impact: 0
+  effectOn: 
+  target: 0
+  methode: 0
+  Rudeness: 1
+  Agressivness: -5
+  Intelligence: 6
+  SubRudeness: -5
+  SubAgressivness: -5
+  SubIntelligence: 4
+  wasExecuded: 0
+  wasSuccessfull: 0

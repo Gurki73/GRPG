@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: TangerineSalad
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: 1234606321, guid: 62482214a2bf93d4e93dd693360e1a33, type: 3}
+  isCompound: 1
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 11400000, guid: 8e62356263d73fa4ab5cda252bd5026b, type: 2}
+  - {fileID: 11400000, guid: c7d5f51368c3f9a49a35c528f37c1460, type: 2}
+  - {fileID: 11400000, guid: 919d084f887f9224fa40e1f1759aff6d, type: 2}
+  - {fileID: 11400000, guid: fcb054768ac6f7540b7ab132fe165c5d, type: 2}
+  - {fileID: 11400000, guid: 1ed2db3f542ca404f8c0034662fa23ed, type: 2}
+  - {fileID: 11400000, guid: 5e2493cdf44a63643bf24024d507bd68, type: 2}
+  Options: 00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000090000000a000000
+  Type: 61
+  foodColors: 00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000500000009000000010000000a000000
+  isPickUp: 0
+  isItem: 0
+  isEdible: 1
+  isCompund: 0
+  region1: {fileID: 0}
+  region2: {fileID: 0}
+  region3: {fileID: 0}
+  storability: 0
+  weight: 0
+  volume: 0
+  price: 0
+  unitsPerPack: 0
+  water: 0
+  carbs: 0
+  protein: 0
+  fat: 0
+  vitamin: 0
+  isNationalFood: 0
+  hasBeenEaten: 0

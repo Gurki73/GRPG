@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Moldova
+  m_EditorClassIdentifier: 
+  Flag: {fileID: -1719770869, guid: be8a3b2c1052a3148ad817bdb0f5c31d, type: 3}
+  theme: 6
+  countrySize: 0
+  localCurrency: 11
+  terrainCity: 1
+  terrainCountry: 2
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: 25ceb34eb2573c54689c76d964ab487b, type: 2}
+  NationalFood: {fileID: 11400000, guid: 760ca77cbdae7a24782fb06c41bf0527, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 4
+  Neigbohrs:
+  - {fileID: 11400000, guid: 1fd53c5df4275a6489733a6502e9f6c5, type: 2}
+  - {fileID: 11400000, guid: 908c5881015e88d47a62c4185ce774cf, type: 2}
+  BorderingSeas:
+  - {fileID: 11400000, guid: 1498020091aceb943ad64e4d1f5079ee, type: 2}
+  clip: {fileID: 8300000, guid: 3b36ddfcb2a8f4a4a9f317682b8d5a57, type: 3}
+  hasAirport: 0

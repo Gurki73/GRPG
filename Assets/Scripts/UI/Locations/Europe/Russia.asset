@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Russia
+  m_EditorClassIdentifier: 
+  Flag: {fileID: 1261863742, guid: be8a3b2c1052a3148ad817bdb0f5c31d, type: 3}
+  theme: 2
+  countrySize: 0
+  localCurrency: 36
+  terrainCity: 1
+  terrainCountry: 11
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: 25ceb34eb2573c54689c76d964ab487b, type: 2}
+  NationalFood: {fileID: 11400000, guid: 4bcba1a3faddead4580e3b2448dc4566, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 4
+  Neigbohrs:
+  - {fileID: 11400000, guid: a9ea68631654a8342b6af6ac20fcc615, type: 2}
+  - {fileID: 11400000, guid: d79cdc55008b2e24ba0f3eb3a19edcab, type: 2}
+  - {fileID: 11400000, guid: 4e18fad29eb725940b8d2556f81637ef, type: 2}
+  - {fileID: 11400000, guid: 922be8fc53fedea49897c19e0d8df908, type: 2}
+  - {fileID: 11400000, guid: 7086565b3c2588b43b92cd01cb6f9ec4, type: 2}
+  - {fileID: 11400000, guid: 750dc07abbdfb9743986381fe800aeda, type: 2}
+  - {fileID: 11400000, guid: 18c423a3112d486408e6cef1ceb274ee, type: 2}
+  - {fileID: 11400000, guid: 1fd53c5df4275a6489733a6502e9f6c5, type: 2}
+  - {fileID: 11400000, guid: 2861d85098e5fdd428a5d5d597910d31, type: 2}
+  - {fileID: 11400000, guid: 9735940849d1cfc478c73c298a190226, type: 2}
+  - {fileID: 11400000, guid: 3fc7d135abf0cfa478ad73995f535ee2, type: 2}
+  - {fileID: 11400000, guid: 646258f73227b604cbd49c7717ecc9db, type: 2}
+  - {fileID: 11400000, guid: 9bb2758c8132cb94d986d6533e564967, type: 2}
+  - {fileID: 11400000, guid: afad1e3afe83809479e960a0e679a1fd, type: 2}
+  BorderingSeas:
+  - {fileID: 11400000, guid: fc1524143cde05347bd306c5b9d06a8d, type: 2}
+  - {fileID: 11400000, guid: 9e388814f6f026f488cf2b2c0f5bc52b, type: 2}
+  - {fileID: 11400000, guid: 1498020091aceb943ad64e4d1f5079ee, type: 2}
+  clip: {fileID: 8300000, guid: 9615a379bca7422448add6bb8bbf44fd, type: 3}
+  hasAirport: 1

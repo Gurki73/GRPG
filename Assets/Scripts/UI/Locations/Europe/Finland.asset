@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Finland
+  m_EditorClassIdentifier: 
+  Flag: {fileID: 1653157680, guid: 73be620cf80d83145b7b5d85428ac597, type: 3}
+  theme: 18
+  countrySize: 0
+  localCurrency: 34
+  terrainCity: 1
+  terrainCountry: 11
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: 7553533677842a94eb392cfb254d2e52, type: 2}
+  NationalFood: {fileID: 11400000, guid: 5f705b2d62b332145832080452d27106, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 4
+  Neigbohrs:
+  - {fileID: 11400000, guid: f2bbb3f5220352c4b9515c8fca36efd2, type: 2}
+  - {fileID: 11400000, guid: 88ae41caeca6ced47aaea94c4f560cad, type: 2}
+  - {fileID: 11400000, guid: a9ea68631654a8342b6af6ac20fcc615, type: 2}
+  BorderingSeas:
+  - {fileID: 11400000, guid: fc1524143cde05347bd306c5b9d06a8d, type: 2}
+  clip: {fileID: 8300000, guid: 1b286e92648b6e14caaea7c4bc9185d2, type: 3}
+  hasAirport: 0

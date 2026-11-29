@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: TrufflePizza
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: 1366202175, guid: 12af194d79e175d458ae379bd65dfc12, type: 3}
+  isCompound: 0
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  Options: 
+  Type: 29
+  foodColors: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000040000000a000000
+  isPickUp: 0
+  isItem: 1
+  isEdible: 1
+  isCompund: 0
+  region1: {fileID: 11400000, guid: a13befb30745b624bbfe927e2fb48064, type: 2}
+  region2: {fileID: 11400000, guid: aa513710935db3041b6f62bd7d4c6025, type: 2}
+  region3: {fileID: 11400000, guid: 74e6912b4826efb419bdad65efe0e771, type: 2}
+  storability: 3
+  weight: 200
+  volume: 230
+  price: 250
+  unitsPerPack: 0
+  usesLeft: 0
+  water: 70
+  carbs: 0
+  protein: 23
+  fat: 5
+  vitamin: 0
+  isNationalFood: 0
+  hasBeenEaten: 0

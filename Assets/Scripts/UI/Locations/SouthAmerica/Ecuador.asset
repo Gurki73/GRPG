@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Ecuador
+  m_EditorClassIdentifier: 
+  Flag: {fileID: 1847127943, guid: 040ed4c21a9af3c48b9dd0aa0da54639, type: 3}
+  theme: 13
+  countrySize: 0
+  localCurrency: 26
+  terrainCity: 1
+  terrainCountry: 9
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: c79dfcf5dc7b2d144ad3b0919735e805, type: 2}
+  NationalFood: {fileID: 11400000, guid: 55bf6c73969c41e499800ae02d83d768, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 3
+  Neigbohrs:
+  - {fileID: 11400000, guid: fb575076742af88469ec63f6d14b138f, type: 2}
+  - {fileID: 11400000, guid: 4b5040d5e5feaab4e9841582231908b5, type: 2}
+  - {fileID: 11400000, guid: 3090e7d208d395d48b7c5442d59c5bdd, type: 2}
+  BorderingSeas:
+  - {fileID: 11400000, guid: 38167ee54f5377a4db9b3431b7154243, type: 2}
+  - {fileID: 11400000, guid: 611f6d1768a084a4b9bdc3b2e2e7f7e0, type: 2}
+  clip: {fileID: 0}
+  hasAirport: 0

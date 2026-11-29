@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: SoySauce
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: 132503455, guid: 93d106fce516b944da54527eb5e3d8c0, type: 3}
+  isCompound: 1
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 11400000, guid: 4577898b7f558cd44a407d9f5dfa35aa, type: 2}
+  - {fileID: 11400000, guid: 87befb52bff85b64eb124a49f1c37692, type: 2}
+  - {fileID: 11400000, guid: a00b34206bac39941af03a025477f3b6, type: 2}
+  - {fileID: 11400000, guid: bcf34e8e9d4d16d429a2c459af725d13, type: 2}
+  - {fileID: 0}
+  - {fileID: 0}
+  Options: 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000b000000
+  Type: 63
+  foodColors: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  isPickUp: 0
+  isItem: 1
+  isEdible: 0
+  isCompund: 0
+  region1: {fileID: 0}
+  region2: {fileID: 0}
+  region3: {fileID: 0}
+  storability: 0
+  weight: 0
+  volume: 0
+  price: 0
+  unitsPerPack: 0
+  usesLeft: 0
+  water: 0
+  carbs: 0
+  protein: 0
+  fat: 0
+  vitamin: 0
+  isNationalFood: 0
+  hasBeenEaten: 0

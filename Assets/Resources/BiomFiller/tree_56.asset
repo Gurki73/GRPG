@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f04d3e4ea68198469003044471e86e5, type: 3}
+  m_Name: tree_56
+  m_EditorClassIdentifier: 
+  sprite: {fileID: -303587945, guid: e03f7d66b7150e745bebc35da4bc4ff7, type: 3}
+  type: 1
+  footprint: {x: 1, y: 1}
+  rarity: 4
+  allowedBiomes: 03000000090000000a000000

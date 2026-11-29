@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Brazil
+  m_EditorClassIdentifier: 
+  Flag: {fileID: 358317851, guid: 040ed4c21a9af3c48b9dd0aa0da54639, type: 3}
+  theme: 16
+  countrySize: 0
+  localCurrency: 3
+  terrainCity: 0
+  terrainCountry: 9
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: 94865ce245bd1b445b2c07f16ca9ece4, type: 2}
+  NationalFood: {fileID: 11400000, guid: 815cc7d05844ea9478d7353ba8acec43, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 0
+  Neigbohrs:
+  - {fileID: 11400000, guid: d5a7bf3c0f55cf647af22ce8673ff52d, type: 2}
+  - {fileID: 11400000, guid: 6e343fa611168d0499b1ee6406ac0a2f, type: 2}
+  - {fileID: 11400000, guid: 0270fff5951a263408014ec80ca6c264, type: 2}
+  - {fileID: 11400000, guid: fb575076742af88469ec63f6d14b138f, type: 2}
+  - {fileID: 11400000, guid: 4b5040d5e5feaab4e9841582231908b5, type: 2}
+  - {fileID: 11400000, guid: 22acd52507f174a44892489f83eea5cc, type: 2}
+  - {fileID: 11400000, guid: 46cab03f82ff00b4e9c83e55994d9428, type: 2}
+  - {fileID: 11400000, guid: e5bf32967325e4049b00a5cd1e5ced11, type: 2}
+  BorderingSeas:
+  - {fileID: 11400000, guid: 8ced6c2d149e52e47b7c1fb7618d1ee0, type: 2}
+  clip: {fileID: 8300000, guid: d6a33b6bd0284334fbcefc2e933f03cd, type: 3}
+  hasAirport: 1

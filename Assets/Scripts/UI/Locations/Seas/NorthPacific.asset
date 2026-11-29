@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: NorthPacific
+  m_EditorClassIdentifier: 
+  Flag: {fileID: 21300000, guid: f3903e7c033eaac44bf7595800f137ec, type: 3}
+  localCurrency: 0
+  isRegion: 0
+  partOf: {fileID: 0}
+  NationalFood: {fileID: 0}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 7
+  Neigbohrs:
+  - {fileID: 11400000, guid: 0e143d18a4a527747b3afa766570c01e, type: 2}
+  - {fileID: 11400000, guid: 0e28eaf4ff42ff44790c1839ce3a15d6, type: 2}
+  - {fileID: 11400000, guid: 7434f985c936ac94282ea84a02ec32ef, type: 2}
+  - {fileID: 11400000, guid: 26753d49bd2fc9b41b15441498022321, type: 2}
+  - {fileID: 11400000, guid: 2c859d89b01345a4ea933bb4ad15b2ac, type: 2}
+  - {fileID: 11400000, guid: 7bc1b653a5689f14dae3bea5f96845c2, type: 2}
+  - {fileID: 11400000, guid: 2af24ac5d66518a48961652b2bbfe7d6, type: 2}
+  - {fileID: 11400000, guid: f2bbb3f5220352c4b9515c8fca36efd2, type: 2}
+  - {fileID: 11400000, guid: 7444db76191c9f540afc064ecc50b3bf, type: 2}
+  - {fileID: 11400000, guid: 7c337d881b6a0fd479edf0258800952a, type: 2}
+  - {fileID: 11400000, guid: 3da6b1a79b8a2ab409f06d4a835ef111, type: 2}
+  - {fileID: 11400000, guid: 9bb2758c8132cb94d986d6533e564967, type: 2}
+  - {fileID: 11400000, guid: 90ba042e4acc71c44aadc2ba5e6b207e, type: 2}
+  - {fileID: 11400000, guid: 83b24212fa99eb64b8199f5ee4b34cef, type: 2}
+  BorderingSeas:
+  - {fileID: 11400000, guid: 38167ee54f5377a4db9b3431b7154243, type: 2}
+  - {fileID: 11400000, guid: 17aac4182f707144d925743a54345150, type: 2}
+  clip: {fileID: 0}
+  hasAirport: 0

@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f04d3e4ea68198469003044471e86e5, type: 3}
+  m_Name: Rock1
+  m_EditorClassIdentifier: 
+  sprite: {fileID: -868875695, guid: b3969f0314770974c8beed9dad7b2e01, type: 3}
+  type: 0
+  footprint: {x: 1, y: 1}
+  rarity: 10
+  allowedBiomes: 0200000006000000070000000a000000

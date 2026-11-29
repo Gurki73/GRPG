@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: ColoredPumpkin
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: 1765534024, guid: 8f8660aa744473e4f966803a838be6fb, type: 3}
+  isCompound: 1
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 11400000, guid: 1ed212ec17682c246a7d5b6a07ab8fea, type: 2}
+  - {fileID: 11400000, guid: 69dd95cb64380844ab0dcf958a034982, type: 2}
+  - {fileID: 11400000, guid: 94633b86b46dfbe418de0024b8f44019, type: 2}
+  - {fileID: 11400000, guid: 71455053020af694b859318fb5781941, type: 2}
+  - {fileID: 11400000, guid: 22837325aff8e9043b605e84fcc25010, type: 2}
+  - {fileID: 11400000, guid: 7b630ef9d256fb74787ec3a069e8f9f9, type: 2}
+  Options: 00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  Type: 2
+  foodColors: 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000020000000500000009000000
+  isPickUp: 0
+  isItem: 0
+  isEdible: 1
+  isCompund: 0
+  region1: {fileID: 0}
+  region2: {fileID: 0}
+  region3: {fileID: 0}
+  storability: 0
+  weight: 0
+  volume: 0
+  price: 0
+  unitsPerPack: 0
+  water: 0
+  carbs: 0
+  protein: 0
+  fat: 0
+  vitamin: 0
+  isNationalFood: 0
+  hasBeenEaten: 0

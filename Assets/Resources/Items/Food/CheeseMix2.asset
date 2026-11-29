@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: CheeseMix2
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: -1095653969, guid: 3db497665e7f1d7459ebf80b90f55205, type: 3}
+  isCompound: 1
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 11400000, guid: 1ef2ecffc65e9e440b91d4ed3154949a, type: 2}
+  - {fileID: 11400000, guid: 5241b2adee0f0cd4db87fd8356a20209, type: 2}
+  - {fileID: 11400000, guid: deaac0e93e563424c903f65d6f6d8385, type: 2}
+  - {fileID: 11400000, guid: ab88eb5c83f65e849a2a089b1cae79a8, type: 2}
+  - {fileID: 11400000, guid: d4183435eefd7234f878a74ae0e3ea9d, type: 2}
+  - {fileID: 11400000, guid: 3008141da16640142a418825d3e5e365, type: 2}
+  Options: 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000a000000
+  Type: 2
+  foodColors: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  isPickUp: 0
+  isItem: 0
+  isEdible: 1
+  isCompund: 0
+  region1: {fileID: 0}
+  region2: {fileID: 0}
+  region3: {fileID: 0}
+  storability: 0
+  weight: 0
+  volume: 0
+  price: 0
+  unitsPerPack: 0
+  usesLeft: 0
+  water: 0
+  carbs: 0
+  protein: 0
+  fat: 0
+  vitamin: 0
+  isNationalFood: 0
+  hasBeenEaten: 0

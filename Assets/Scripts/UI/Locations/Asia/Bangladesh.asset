@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Bangladesh
+  m_EditorClassIdentifier: 
+  Flag: {fileID: 1536080489, guid: f6e1c93eef1983e4aad25d0547d48cd8, type: 3}
+  theme: 17
+  countrySize: 0
+  localCurrency: 14
+  terrainCity: 0
+  terrainCountry: 9
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: f2cdb41b926e619419f14a4d3f8e3d30, type: 2}
+  NationalFood: {fileID: 11400000, guid: 04551badd79952841bd79e8b6648666a, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 0
+  Neigbohrs:
+  - {fileID: 11400000, guid: ebf5fc097685b9a4fab2a8336f9f14b0, type: 2}
+  - {fileID: 11400000, guid: bf58c4808d2937a408648f463f5104ad, type: 2}
+  BorderingSeas:
+  - {fileID: 11400000, guid: 1aad4daeac200cd409fdeb084426be0c, type: 2}
+  clip: {fileID: 0}
+  hasAirport: 0

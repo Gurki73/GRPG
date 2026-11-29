@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: BonBon
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: -647981705, guid: 097ff86832462184ea7d8d31e3e875b9, type: 3}
+  isCompound: 1
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 11400000, guid: c626c52cd6af3a048beea6f697ac1d91, type: 2}
+  - {fileID: 11400000, guid: 56ed554c191821b4d98c8916ce6d8b64, type: 2}
+  - {fileID: 11400000, guid: 30894f996d623a24789c8f75003300dd, type: 2}
+  - {fileID: 11400000, guid: a48e452c123f7dd4ebdd38cc1d89ceaf, type: 2}
+  - {fileID: 0}
+  - {fileID: 0}
+  Options: 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000c000000
+  Type: 13
+  foodColors: 00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000700000009000000
+  isPickUp: 0
+  isItem: 1
+  isEdible: 1
+  isCompund: 0
+  region1: {fileID: 0}
+  region2: {fileID: 0}
+  region3: {fileID: 0}
+  storability: 0
+  weight: 0
+  volume: 0
+  price: 0
+  unitsPerPack: 0
+  usesLeft: 0
+  water: 0
+  carbs: 0
+  protein: 0
+  fat: 0
+  vitamin: 0
+  isNationalFood: 0
+  hasBeenEaten: 0

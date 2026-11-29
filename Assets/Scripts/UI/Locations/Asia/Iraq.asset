@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Iraq
+  m_EditorClassIdentifier: 
+  Flag: {fileID: 1972624021, guid: f6e1c93eef1983e4aad25d0547d48cd8, type: 3}
+  countrySize: 0
+  localCurrency: 9
+  terrainCity: 0
+  terrainCountry: 10
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: 2f4840faf05308946a73ba9e9e385a47, type: 2}
+  NationalFood: {fileID: 11400000, guid: d79eff9bc9489df4aaa81d52bccee419, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 0
+  Neigbohrs:
+  - {fileID: 11400000, guid: bf5ed0573bb33cd48bdb9cc0468a84b5, type: 2}
+  - {fileID: 11400000, guid: 3e8e8f0a8c240064588eb48a883311a0, type: 2}
+  - {fileID: 11400000, guid: 81d2d877283c4a04fbb8828e7e129cdc, type: 2}
+  - {fileID: 11400000, guid: 55586334540e9ae44a23874cabfc38da, type: 2}
+  - {fileID: 11400000, guid: 72ea6c52e2659b947b4a6897d95ace50, type: 2}
+  - {fileID: 11400000, guid: addf9021affa19743bb5148b203e88fc, type: 2}
+  BorderingSeas:
+  - {fileID: 11400000, guid: 8a0a96c9f274f7c4f94e52d4f55baae1, type: 2}
+  clip: {fileID: 8300000, guid: 6e2ec5425ac33d349a885b20d7ce8c0f, type: 3}
+  hasAirport: 0

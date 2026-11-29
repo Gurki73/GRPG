@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Egypt
+  m_EditorClassIdentifier: 
+  Flag: {fileID: 1721478008, guid: f6e1c93eef1983e4aad25d0547d48cd8, type: 3}
+  theme: 1
+  countrySize: 0
+  localCurrency: 4
+  terrainCity: 1
+  terrainCountry: 4
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: bb3f0df509ec94247b2de4c5c9e45b1a, type: 2}
+  NationalFood: {fileID: 11400000, guid: 9da79cb2332fd9b44add05a4a0df02e2, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 1
+  Neigbohrs:
+  - {fileID: 11400000, guid: e629a883dc625804e93deecae304c375, type: 2}
+  - {fileID: 11400000, guid: 7d7940c64e8855e4c84d608482f9ea29, type: 2}
+  - {fileID: 11400000, guid: 95a13728fb6c98b4cbbb6b87f2d0d106, type: 2}
+  - {fileID: 11400000, guid: 28cff228c6614a34fa74ebb29bb43bf1, type: 2}
+  BorderingSeas:
+  - {fileID: 11400000, guid: 304239fe15668074b84584365c7dca7f, type: 2}
+  - {fileID: 11400000, guid: f1cc22082b7ff2141baa725f19fe3ee6, type: 2}
+  clip: {fileID: 8300000, guid: 228200fb887fc494aa5e06ce199ec429, type: 3}
+  hasAirport: 1

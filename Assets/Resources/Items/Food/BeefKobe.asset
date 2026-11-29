@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: BeefKobe
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: -199275846, guid: f13d54ee4723e4d47a5ad9a26c6e029a, type: 3}
+  isCompound: 1
+  isMystery: 0
+  Neccesary: {fileID: 11400000, guid: 1f99f8959e1c35d489afedd623478517, type: 2}
+  Ingredients:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  Options: 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000a000000
+  Type: 4
+  foodColors: 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000004000000
+  isPickUp: 0
+  isItem: 1
+  isEdible: 0
+  isCompund: 1
+  region1: {fileID: 11400000, guid: e5bf32967325e4049b00a5cd1e5ced11, type: 2}
+  region2: {fileID: 11400000, guid: dac3ce494f2daf5429ea8cdcdad510de, type: 2}
+  region3: {fileID: 11400000, guid: 00bfa8cf077fec442b5994ba43fec349, type: 2}
+  storability: 7
+  weight: 200
+  volume: 110
+  price: 3250
+  unitsPerPack: 2
+  usesLeft: 0
+  water: 55
+  carbs: 0
+  protein: 23
+  fat: 22
+  vitamin: 0
+  isNationalFood: 0
+  hasBeenEaten: 0

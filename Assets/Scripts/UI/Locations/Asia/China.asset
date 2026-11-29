@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: China
+  m_EditorClassIdentifier: 
+  Flag: {fileID: -2129484541, guid: f6e1c93eef1983e4aad25d0547d48cd8, type: 3}
+  theme: 12
+  countrySize: 0
+  localCurrency: 35
+  terrainCity: 0
+  terrainCountry: 11
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: 00bfa8cf077fec442b5994ba43fec349, type: 2}
+  NationalFood: {fileID: 11400000, guid: fdc9c407fe8ab4540820f40d893dee7c, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 0
+  Neigbohrs:
+  - {fileID: 11400000, guid: 0d36f242651529f469cdb9564798dad4, type: 2}
+  - {fileID: 11400000, guid: 1d3daa4c144c9ba47bbea63048f192e7, type: 2}
+  - {fileID: 11400000, guid: bf58c4808d2937a408648f463f5104ad, type: 2}
+  - {fileID: 11400000, guid: e822dc1546e83d143b53d3f4ddfbc3a3, type: 2}
+  - {fileID: 11400000, guid: 9bb2758c8132cb94d986d6533e564967, type: 2}
+  - {fileID: 11400000, guid: f2bbb3f5220352c4b9515c8fca36efd2, type: 2}
+  - {fileID: 11400000, guid: afad1e3afe83809479e960a0e679a1fd, type: 2}
+  - {fileID: 11400000, guid: b2cf71c6ade9efb4a9608efdfd679424, type: 2}
+  BorderingSeas:
+  - {fileID: 11400000, guid: 2527cf720b3a3b84a9f944dab821fa8d, type: 2}
+  - {fileID: 11400000, guid: 17aac4182f707144d925743a54345150, type: 2}
+  clip: {fileID: 8300000, guid: 7d35d6a40ca7c6242917a06451b10375, type: 3}
+  hasAirport: 1

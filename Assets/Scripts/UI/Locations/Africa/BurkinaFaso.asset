@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: BurkinaFaso
+  m_EditorClassIdentifier: 
+  Flag: {fileID: 1680493920, guid: 5cb38b4547e73e948959b345f9b58af5, type: 3}
+  theme: 20
+  countrySize: 0
+  localCurrency: 37
+  terrainCity: 0
+  terrainCountry: 10
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: bb3f0df509ec94247b2de4c5c9e45b1a, type: 2}
+  NationalFood: {fileID: 11400000, guid: 8747e8c6d6f281e4e97f89b678a89fe2, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 1
+  Neigbohrs:
+  - {fileID: 11400000, guid: 25aebbb4ef9276c40b797a7415da048e, type: 2}
+  - {fileID: 11400000, guid: a8f1a7620746a5343bee0b6d1c7dbbb2, type: 2}
+  - {fileID: 11400000, guid: ab4cba55ed4ba024dac27e37f542e11c, type: 2}
+  - {fileID: 11400000, guid: 22a63a5b0a9713e49b767a0db239e07c, type: 2}
+  - {fileID: 11400000, guid: 25cbeec3a0459f940b368d6c10e79e55, type: 2}
+  - {fileID: 11400000, guid: ca2025ab946365e46af43840d03ce48d, type: 2}
+  BorderingSeas: []
+  clip: {fileID: 0}
+  hasAirport: 0

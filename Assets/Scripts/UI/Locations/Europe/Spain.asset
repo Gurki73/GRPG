@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Spain
+  m_EditorClassIdentifier: 
+  Flag: {fileID: 49931449, guid: 73be620cf80d83145b7b5d85428ac597, type: 3}
+  theme: 8
+  countrySize: 0
+  localCurrency: 34
+  terrainCity: 0
+  terrainCountry: 3
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: 5e635c93f2db3454fa8d5d9a461f31e2, type: 2}
+  NationalFood: {fileID: 11400000, guid: a09d8173a1666e5458cc7278b2cc19a7, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 4
+  Neigbohrs:
+  - {fileID: 11400000, guid: 136b1390fd4e1bb468241a8623c18b6a, type: 2}
+  - {fileID: 11400000, guid: 211aac057478c3241ababcb969d21d00, type: 2}
+  - {fileID: 11400000, guid: 3b85e8cecad58504d998aa143ff5c376, type: 2}
+  BorderingSeas:
+  - {fileID: 11400000, guid: a426119a934bc0147801708444cab397, type: 2}
+  - {fileID: 11400000, guid: 304239fe15668074b84584365c7dca7f, type: 2}
+  clip: {fileID: 8300000, guid: 7c6726ae6813bc54199c8d5e253be8c3, type: 3}
+  hasAirport: 1

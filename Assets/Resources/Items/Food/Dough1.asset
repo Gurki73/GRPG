@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: Dough1
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: -974958197, guid: 93d106fce516b944da54527eb5e3d8c0, type: 3}
+  isCompound: 1
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 11400000, guid: 111e6e3edb448e64ea8c9fe1782d2f56, type: 2}
+  - {fileID: 11400000, guid: a00b34206bac39941af03a025477f3b6, type: 2}
+  - {fileID: 11400000, guid: 3f2ae4b317c2bba4d8dfff684ffa729e, type: 2}
+  - {fileID: 11400000, guid: 8692e6e372ec37740b18af198700e55a, type: 2}
+  - {fileID: 11400000, guid: f0879759f8e528542926095b38d396b8, type: 2}
+  - {fileID: 0}
+  Options: 00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000040000000b00000006000000
+  Type: 24
+  foodColors: 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008000000
+  isPickUp: 0
+  isItem: 1
+  isEdible: 0
+  isCompund: 1
+  region1: {fileID: 11400000, guid: 0ce6a87c685e8d347a86616a3f692edb, type: 2}
+  region2: {fileID: 11400000, guid: 00bfa8cf077fec442b5994ba43fec349, type: 2}
+  region3: {fileID: 0}
+  storability: 5
+  weight: 250
+  volume: 250
+  price: 210
+  unitsPerPack: 2
+  usesLeft: 0
+  water: 31
+  carbs: 55
+  protein: 111
+  fat: 0
+  vitamin: 0
+  isNationalFood: 0
+  hasBeenEaten: 0

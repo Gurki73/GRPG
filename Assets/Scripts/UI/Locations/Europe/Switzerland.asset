@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Switzerland
+  m_EditorClassIdentifier: 
+  Flag: {fileID: -2027631006, guid: be8a3b2c1052a3148ad817bdb0f5c31d, type: 3}
+  theme: 1
+  countrySize: 0
+  localCurrency: 37
+  terrainCity: 1
+  terrainCountry: 6
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: cb5e5a5e246c16744947a021cf0b4999, type: 2}
+  NationalFood: {fileID: 11400000, guid: d193e4d1646dc5645836ed7ec0877038, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 4
+  Neigbohrs:
+  - {fileID: 11400000, guid: 21dc54ba9f9926148adda3aa076eca6b, type: 2}
+  - {fileID: 11400000, guid: 3b85e8cecad58504d998aa143ff5c376, type: 2}
+  - {fileID: 11400000, guid: 0f07f993cf968d2408283a0b4d03ee5e, type: 2}
+  - {fileID: 11400000, guid: df940e0cc54f7f440b122c05319fd9d3, type: 2}
+  - {fileID: 11400000, guid: edd38192110467048b53e4929ed215d4, type: 2}
+  BorderingSeas: []
+  clip: {fileID: 0}
+  hasAirport: 0

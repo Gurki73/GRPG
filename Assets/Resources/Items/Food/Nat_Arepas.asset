@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: Nat_Arepas
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: 980227561, guid: 0f0f57450d38e794f9a468b20d0a9a37, type: 3}
+  isCompound: 1
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 11400000, guid: fb74fa1ab87c9f74792581c51ee3317b, type: 2}
+  - {fileID: 11400000, guid: 2f64b0a8fb090354a93cf52a1b7d0881, type: 2}
+  - {fileID: 11400000, guid: 7ede5049d2bc6584883ee18176fb71b7, type: 2}
+  - {fileID: 11400000, guid: 47123d9ab94778c4b9ec698c5a50a29c, type: 2}
+  - {fileID: 0}
+  - {fileID: 0}
+  Options: 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000a00000009000000
+  Type: 62
+  foodColors: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000050000000900000008000000
+  isPickUp: 0
+  isItem: 1
+  isEdible: 1
+  isCompund: 0
+  region1: {fileID: 0}
+  region2: {fileID: 0}
+  region3: {fileID: 0}
+  storability: 0
+  weight: 0
+  volume: 0
+  price: 0
+  unitsPerPack: 0
+  water: 0
+  carbs: 0
+  protein: 0
+  fat: 0
+  vitamin: 0
+  isNationalFood: 1
+  hasBeenEaten: 0

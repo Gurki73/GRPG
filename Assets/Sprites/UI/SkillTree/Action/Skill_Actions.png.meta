@@ -1,0 +1,2224 @@
+fileFormatVersion: 2
+guid: 3698d3af3e4af2f4bb99a7e1ad5df1c5
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 11
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Skill_Actions_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 595
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c92c52cf8882fe4d8735530c3b87687
+      internalID: 1155594313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_1
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 595
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60faafeb04651634fbad1908791e8871
+      internalID: -1051908254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_2
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 595
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8566bb10df8ccd44964aff72effa079
+      internalID: -1729634800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_3
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 595
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f526135b72648bd45a6916a64d9167cd
+      internalID: 162951449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_4
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 595
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79b13942a39ddac499b4e82366e7aeaa
+      internalID: -830037358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_5
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 595
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 425e37e67c5bb37468d28bc11dba9394
+      internalID: -17518740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_6
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 595
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c4f2124dd6cc7a4bacaff08e484ef5e
+      internalID: -1833396879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_7
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 595
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b74b993c77515947809be2b83f35964
+      internalID: 1502985885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_8
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 595
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 552d31389d3021f4a8bab9408c2f2179
+      internalID: -920329806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_9
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 595
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aadca32419272044391bd975f9bee290
+      internalID: -489574613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_10
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 529
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6fb65de5e19c20d45bedf74b4bab19bc
+      internalID: -127727515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_11
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 529
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af83f05aefa09d545bba8bad965d648a
+      internalID: -558280004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_12
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 529
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c4976270738a7749b51d11b7a516f7b
+      internalID: 1898338637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_13
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 529
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72b70f5cf5d60c1489a8a754ce2a07de
+      internalID: 309815856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_14
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 529
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 444953211e6a798479306d99a87f58e6
+      internalID: -871172284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_15
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 529
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0427f97ff5cf5e49906d9dab4264cca
+      internalID: 1643481182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_16
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 529
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56f20d191eec6b544b37b3d7c36c5c19
+      internalID: -513886376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_17
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 529
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27ecdccdb98dae14a9ebfe5c2c72fa44
+      internalID: -143399911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_18
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 529
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92c25526aba7501428866f425e1c39bc
+      internalID: 724790920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_19
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 529
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1334876aad7963349aea975175eefba7
+      internalID: -124898563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_20
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 463
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d152ee63e604144cbb6c1bc3996472e
+      internalID: -531009028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_21
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 463
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b4d5cb80a04b8f4a9479721b2f4b8ab
+      internalID: 848054065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_22
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 463
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 471f8b23393c0a543a007a6fff05c678
+      internalID: 1826984439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_23
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 463
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e58ab8c77832da4438c21eb5b1b192b2
+      internalID: 850047469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_24
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 463
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cef46d554dab5db47bacb58068b1284d
+      internalID: 679244213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_25
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 463
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80704892f4024b54fac4b93cc6e9ac6c
+      internalID: 124795304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_26
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 463
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc7b3886d980eaa45808d56b8e6bc917
+      internalID: -2028070011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_27
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 463
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0a84472398cddd4c849b94122bcbe61
+      internalID: 1044525390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_28
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 463
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dee72e50cd7d9a4faa144423ddb4a35
+      internalID: 1516594828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_29
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 463
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b27119dc2abeb5c4189da667636d6d85
+      internalID: 1756091838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_30
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 397
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db8aa110bfe98bd43976cd73d2aee9a7
+      internalID: 1839118712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_31
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 397
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d94660005976f5443adb79f546796390
+      internalID: -198028233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_32
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 397
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b42e539be8e92f4aa60a911f4283840
+      internalID: -1752689715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_33
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 397
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d6da5ade1186f34fa3cf37278d2ec4a
+      internalID: -497263708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_34
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 397
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73622adfd80584044a5f0149fa324c72
+      internalID: -1505003251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_35
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 397
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f832a4e63d15be343b5caf50e8dc40b4
+      internalID: 2014558217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_36
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 397
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68f9abdd9cdca4e41a7e0a1d38a78137
+      internalID: -1823685199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_37
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 397
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e8843829d5a17b46a5e583da8080ae6
+      internalID: -382247031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_38
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 397
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9db79aa39ef7715448971102b0ce2e5a
+      internalID: -1100006765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_39
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 397
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ecdd95a9f2a7f240bf2579577f8e3a2
+      internalID: 1770506463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_40
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 331
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4975d13f01bfef64aa0531b220ca522a
+      internalID: 2106038100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_41
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 331
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c43a115d6fd5a254f8d807959aab17da
+      internalID: 142928352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_42
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 331
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c38faac800d28c24684a64ce3e06e989
+      internalID: 268869297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_43
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 331
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6736f818cccd6844abd5a25201b7183
+      internalID: -1635203710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_44
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 331
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 309ac77d1989e2b439f3ed1b157f3fc2
+      internalID: 237399960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_45
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 331
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0193bb4087c30d40a7d0f8ec2580629
+      internalID: 426530160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_46
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 331
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05d3ff114b92ef24f9ea4c58e006ec89
+      internalID: -2129924415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_47
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 331
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93d926330967b9942887e8db4a4f5b03
+      internalID: 1216847091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_48
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 331
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01c7b4db71c65f140846eb5b06072ace
+      internalID: -156257857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_49
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 331
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e521210a8c4888498b05b53f02698d8
+      internalID: 1542880875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_50
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 265
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81fed97857f8d9f46aa24fda8efb09f2
+      internalID: 289810155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_51
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 265
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40e71d01c3354694dac5fe00bd809d70
+      internalID: -724946854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_52
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 265
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5884d21e5bd9848478d0388b126bcff6
+      internalID: -1005895130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_53
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 265
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c19761269eab0f41abb39108648a7a2
+      internalID: -1027664719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_54
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 265
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a19de503ca4e7404abbdd8bc09517a99
+      internalID: 965753404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_55
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 265
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9349f38dbd2c4c44be929e737a76fb2
+      internalID: -2136486605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_56
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 265
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8236a37d31649c6489b8107ecd832379
+      internalID: -1726335545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_57
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 265
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fb1015d00baf5242bcb8753b45a99b1
+      internalID: 1909938065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_58
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 265
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1feabade39629948a2c7cd3ec217327
+      internalID: -316984492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_59
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 265
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 453ea12fe233ee34797a95e9548fbcb7
+      internalID: 677118132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_60
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 199
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2c6ef0e8d0595848bc56b3b2b8e108d
+      internalID: 1425373843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_61
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 199
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4436f636d5ec7504b9e4f5c93bf0fee4
+      internalID: 2088618757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_62
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 199
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1df507210fec6eb4585627c279d7b0db
+      internalID: 485364235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_63
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 199
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 187ea2e8f924bbe479b541a5b8d657b3
+      internalID: 416252370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_64
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 199
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a07fc2be6c1494043915b1c81365052a
+      internalID: -1963082486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_65
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 199
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b950289b31dbb5d40a701bc0bb95bf23
+      internalID: 661424119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_66
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 199
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eff22cdbc30883d49862b3d9fc9cca9c
+      internalID: 61796752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_67
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 199
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e6d7574e2e1dd74cb984db28defda21
+      internalID: -468070592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_68
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 199
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d2cc734da961e140b6c26420068ebd3
+      internalID: -1266513861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_69
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 199
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53f55e9fcd925a646af35c360d982a06
+      internalID: -1564220109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_70
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 133
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0e22f2c380999343a7294b931c5d0f5
+      internalID: -605961147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_71
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 133
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a05ecae95873d049995b81212de63cb
+      internalID: 1812559904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_72
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 133
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dd479f7ce26c03478e92466e63a6ad9
+      internalID: -2070679635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_73
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 133
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a56f83d939d322242a5b61c8875a8ff9
+      internalID: 808172955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_74
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 133
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66a4ba36263e63241ac5bd9a64800eab
+      internalID: -246511201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_75
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 133
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58b0635023785c944a7ab78f30c3e25b
+      internalID: -2030287916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_76
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 133
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b14f1f0a980eeb41b3b899a89129480
+      internalID: -558161613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_77
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 133
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 110c34d4f2dfb5e4284dc4b46a36c8b9
+      internalID: 1103593742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_78
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 133
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f946c3c4c13d484baa37a43088bf240
+      internalID: 1251227474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_79
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 133
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59da89ab827c8fd44857220f53b0509a
+      internalID: 2081452504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_80
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 67
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a03444751f2811c4482b9d108347054d
+      internalID: 759983887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_81
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 67
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41a0ba91153099f48b3bd0583a0f7e6b
+      internalID: 548579446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_82
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 67
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 065f400d592545d44845defbd9d38e2b
+      internalID: 1410359916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_83
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 67
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c32fe95acfe055f469818e37adc09be6
+      internalID: 1973801652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_84
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 67
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9ce7f2fe85c51c449ea99aa50383188
+      internalID: -873812724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_85
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 67
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2150a6d9969a59e4d9ef93fab0c3d382
+      internalID: 672253561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_86
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 67
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b571ae8e49e71544a5c505ce8c32a00
+      internalID: 1006617881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_87
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 67
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c778c5a332f8ac4fa1ad3c5518cab4f
+      internalID: -1128209999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_88
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 67
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12ff22e829cea1d41b0b17bd5d5e9357
+      internalID: -1905344945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_89
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 67
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f282f09581eee5640a061522a04fdf6a
+      internalID: -655707751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_90
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3dc24b42a0fe5146a49861535aea477
+      internalID: 1987090105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_91
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 1
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96cf146cedf5e4243b1b946842cabf7f
+      internalID: -646972760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_92
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 1
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ead50d4f4a71988408cfe72d7accfe75
+      internalID: -1161485467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_93
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 1
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4b047eb286af954990d7288543ea38d
+      internalID: 358238779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Actions_94
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 1
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f248043a2bbab23408063b3c3f0ef6dc
+      internalID: 1843819530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Skill_Actions_77: 1103593742
+      Skill_Actions_5: -17518740
+      Skill_Actions_47: 1216847091
+      Skill_Actions_28: 1516594828
+      Skill_Actions_8: -920329806
+      Skill_Actions_85: 672253561
+      Skill_Actions_30: 1839118712
+      Skill_Actions_48: -156257857
+      Skill_Actions_16: -513886376
+      Skill_Actions_59: 677118132
+      Skill_Actions_61: 2088618757
+      Skill_Actions_29: 1756091838
+      Skill_Actions_20: -531009028
+      Skill_Actions_38: -1100006765
+      Skill_Actions_26: -2028070011
+      Skill_Actions_69: -1564220109
+      Skill_Actions_35: 2014558217
+      Skill_Actions_4: -830037358
+      Skill_Actions_9: -489574613
+      Skill_Actions_33: -497263708
+      Skill_Actions_75: -2030287916
+      Skill_Actions_39: 1770506463
+      Skill_Actions_50: 289810155
+      Skill_Actions_46: -2129924415
+      Skill_Actions_54: 965753404
+      Skill_Actions_74: -246511201
+      Skill_Actions_34: -1505003251
+      Skill_Actions_44: 237399960
+      Skill_Actions_41: 142928352
+      Skill_Actions_36: -1823685199
+      Skill_Actions_42: 268869297
+      Skill_Actions_45: 426530160
+      Skill_Actions_78: 1251227474
+      Skill_Actions_81: 548579446
+      Skill_Actions_63: 416252370
+      Skill_Actions_58: -316984492
+      Skill_Actions_21: 848054065
+      Skill_Actions_73: 808172955
+      Skill_Actions_66: 61796752
+      Skill_Actions_68: -1266513861
+      Skill_Actions_79: 2081452504
+      Skill_Actions_22: 1826984439
+      Skill_Actions_2: -1729634800
+      Skill_Actions_51: -724946854
+      Skill_Actions_62: 485364235
+      Skill_Actions_93: 358238779
+      Skill_Actions_83: 1973801652
+      Skill_Actions_37: -382247031
+      Skill_Actions_14: -871172284
+      Skill_Actions_60: 1425373843
+      Skill_Actions_32: -1752689715
+      Skill_Actions_67: -468070592
+      Skill_Actions_25: 124795304
+      Skill_Actions_87: -1128209999
+      Skill_Actions_86: 1006617881
+      Skill_Actions_7: 1502985885
+      Skill_Actions_52: -1005895130
+      Skill_Actions_53: -1027664719
+      Skill_Actions_18: 724790920
+      Skill_Actions_94: 1843819530
+      Skill_Actions_70: -605961147
+      Skill_Actions_1: -1051908254
+      Skill_Actions_11: -558280004
+      Skill_Actions_0: 1155594313
+      Skill_Actions_10: -127727515
+      Skill_Actions_57: 1909938065
+      Skill_Actions_23: 850047469
+      Skill_Actions_43: -1635203710
+      Skill_Actions_92: -1161485467
+      Skill_Actions_40: 2106038100
+      Skill_Actions_72: -2070679635
+      Skill_Actions_49: 1542880875
+      Skill_Actions_76: -558161613
+      Skill_Actions_3: 162951449
+      Skill_Actions_84: -873812724
+      Skill_Actions_64: -1963082486
+      Skill_Actions_65: 661424119
+      Skill_Actions_31: -198028233
+      Skill_Actions_56: -1726335545
+      Skill_Actions_91: -646972760
+      Skill_Actions_13: 309815856
+      Skill_Actions_80: 759983887
+      Skill_Actions_19: -124898563
+      Skill_Actions_27: 1044525390
+      Skill_Actions_55: -2136486605
+      Skill_Actions_17: -143399911
+      Skill_Actions_24: 679244213
+      Skill_Actions_90: 1987090105
+      Skill_Actions_89: -655707751
+      Skill_Actions_82: 1410359916
+      Skill_Actions_12: 1898338637
+      Skill_Actions_6: -1833396879
+      Skill_Actions_15: 1643481182
+      Skill_Actions_71: 1812559904
+      Skill_Actions_88: -1905344945
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

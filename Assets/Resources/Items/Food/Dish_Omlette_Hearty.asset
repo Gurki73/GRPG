@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: Dish_Omlette_Hearty
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: -859249519, guid: 9e604118df6972c45b7887fdf6fd7a4b, type: 3}
+  isCompound: 1
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 11400000, guid: 3f2ae4b317c2bba4d8dfff684ffa729e, type: 2}
+  - {fileID: 11400000, guid: 8462db6eb7876af47994aae6b508cfac, type: 2}
+  - {fileID: 11400000, guid: c138fb30587b0444fb56f63e0c6543d5, type: 2}
+  - {fileID: 11400000, guid: 7a01ee0fb1904bb4ab4bb4e8ebd54c20, type: 2}
+  - {fileID: 0}
+  - {fileID: 0}
+  Options: 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000c00000004000000
+  Type: 26
+  foodColors: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000200000008000000
+  isPickUp: 0
+  isItem: 0
+  isEdible: 1
+  isCompund: 0
+  region1: {fileID: 0}
+  region2: {fileID: 0}
+  region3: {fileID: 0}
+  storability: 0
+  weight: 0
+  volume: 0
+  price: 0
+  unitsPerPack: 0
+  water: 0
+  carbs: 0
+  protein: 0
+  fat: 0
+  vitamin: 0
+  isNationalFood: 0
+  hasBeenEaten: 0

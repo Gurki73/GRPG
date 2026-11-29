@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: Steak
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: -948834084, guid: f318dd3e0c93ba540bdde31811755d7a, type: 3}
+  isCompound: 1
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 11400000, guid: 1f99f8959e1c35d489afedd623478517, type: 2}
+  - {fileID: 11400000, guid: a00b34206bac39941af03a025477f3b6, type: 2}
+  - {fileID: 11400000, guid: 4f0d12322b2d34e45ac289022bae441c, type: 2}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  Options: 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000c000000
+  Type: 4
+  foodColors: 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000002000000
+  isPickUp: 0
+  isItem: 1
+  isEdible: 0
+  isCompund: 0
+  region1: {fileID: 11400000, guid: 2af24ac5d66518a48961652b2bbfe7d6, type: 2}
+  region2: {fileID: 11400000, guid: e50ec96ce91e0c84aa0c3e4bdead05a4, type: 2}
+  region3: {fileID: 11400000, guid: 3da6b1a79b8a2ab409f06d4a835ef111, type: 2}
+  storability: 5
+  weight: 200
+  volume: 190
+  price: 680
+  unitsPerPack: 2
+  usesLeft: 0
+  water: 60
+  carbs: 0
+  protein: 28
+  fat: 12
+  vitamin: 0
+  isNationalFood: 0
+  hasBeenEaten: 0

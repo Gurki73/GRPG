@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: Nat_BeshBarmak
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: 1180378112, guid: e6e9e97ebf4892942aaed64e66e533b1, type: 3}
+  isCompound: 1
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 11400000, guid: d5d8f4f2dfe467e47b0c3d55951a71ae, type: 2}
+  - {fileID: 11400000, guid: bf116841b61650b43a4e2a2b1652841c, type: 2}
+  - {fileID: 11400000, guid: a387cd5f3dc28b846ac29c445623e8dc, type: 2}
+  - {fileID: 11400000, guid: 4caaa05762c7c3d4491cfa78976795be, type: 2}
+  - {fileID: 0}
+  - {fileID: 0}
+  Options: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000007000000
+  Type: 88
+  foodColors: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080000000700000005000000
+  isPickUp: 0
+  isItem: 0
+  isEdible: 1
+  isCompund: 0
+  region1: {fileID: 11400000, guid: 07c4d4e64b9899546a9eafd60bd01bae, type: 2}
+  region2: {fileID: 0}
+  region3: {fileID: 0}
+  storability: 0
+  weight: 0
+  volume: 0
+  price: 0
+  unitsPerPack: 0
+  usesLeft: 0
+  water: 0
+  carbs: 0
+  protein: 0
+  fat: 0
+  vitamin: 0
+  isNationalFood: 1
+  hasBeenEaten: 0

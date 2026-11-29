@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: Nat_Smoothi
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: -829241218, guid: 973086355254a2f4a84dfe302f662361, type: 3}
+  isCompound: 1
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 11400000, guid: 0cd57d66c96bcd24fb9c37099ec61f98, type: 2}
+  - {fileID: 11400000, guid: 886a3b4243120d34eb94caf7107b6b07, type: 2}
+  - {fileID: 11400000, guid: 919d084f887f9224fa40e1f1759aff6d, type: 2}
+  - {fileID: 11400000, guid: c626c52cd6af3a048beea6f697ac1d91, type: 2}
+  - {fileID: 11400000, guid: 44bed3ac853e74e4c88338b8553df082, type: 2}
+  - {fileID: 11400000, guid: 09dcebe7514aea24a91ce702f3242a02, type: 2}
+  Options: 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000b000000
+  Type: 69
+  foodColors: 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000005000000
+  isPickUp: 0
+  isItem: 1
+  isEdible: 1
+  isCompund: 0
+  region1: {fileID: 0}
+  region2: {fileID: 0}
+  region3: {fileID: 0}
+  storability: 0
+  weight: 0
+  volume: 0
+  price: 0
+  unitsPerPack: 0
+  water: 0
+  carbs: 0
+  protein: 0
+  fat: 0
+  vitamin: 0
+  isNationalFood: 1
+  hasBeenEaten: 0

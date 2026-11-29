@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Niger
+  m_EditorClassIdentifier: 
+  Flag: {fileID: -1670846401, guid: f6e1c93eef1983e4aad25d0547d48cd8, type: 3}
+  theme: 4
+  countrySize: 0
+  localCurrency: 37
+  terrainCity: 1
+  terrainCountry: 4
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: bb3f0df509ec94247b2de4c5c9e45b1a, type: 2}
+  NationalFood: {fileID: 11400000, guid: 39a491d1401bb87449881e57ae4cf050, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 1
+  Neigbohrs:
+  - {fileID: 11400000, guid: 58bd37497686be5459e3b01a7acd74ef, type: 2}
+  - {fileID: 11400000, guid: e629a883dc625804e93deecae304c375, type: 2}
+  - {fileID: 11400000, guid: 3fa11fb15e3e07f4ab60763b68c7ad45, type: 2}
+  - {fileID: 11400000, guid: ab4cba55ed4ba024dac27e37f542e11c, type: 2}
+  - {fileID: 11400000, guid: c730098e4334c8340abacc968021e409, type: 2}
+  - {fileID: 11400000, guid: 25aebbb4ef9276c40b797a7415da048e, type: 2}
+  - {fileID: 11400000, guid: 312af88b81da4a640870e666566251b2, type: 2}
+  BorderingSeas: []
+  clip: {fileID: 8300000, guid: 861e9fa7fa7082348950bc806187a4b6, type: 3}
+  hasAirport: 0

@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: PapaNewGuiena
+  m_EditorClassIdentifier: 
+  Flag: {fileID: 1346317527, guid: 35ddcddff41f2e74a8adf2aaccdec4c4, type: 3}
+  countrySize: 0
+  localCurrency: 18
+  terrainCity: 1
+  terrainCountry: 12
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: 61bbfd4f5131b4d4696c97b28fa39f0e, type: 2}
+  NationalFood: {fileID: 11400000, guid: 7a703cff63426474aa2a8def84c417ac, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 5
+  Neigbohrs:
+  - {fileID: 11400000, guid: 7c337d881b6a0fd479edf0258800952a, type: 2}
+  BorderingSeas:
+  - {fileID: 11400000, guid: 38167ee54f5377a4db9b3431b7154243, type: 2}
+  clip: {fileID: 0}
+  hasAirport: 1

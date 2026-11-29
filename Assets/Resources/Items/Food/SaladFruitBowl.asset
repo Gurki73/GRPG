@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: SaladFruitBowl
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: 1223351679, guid: 9aaf11e4cdf62694c89c8630d45eb8e0, type: 3}
+  isCompound: 1
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 11400000, guid: 5702c071cab3a2d469d93ecdc6cd64e3, type: 2}
+  - {fileID: 11400000, guid: 3008141da16640142a418825d3e5e365, type: 2}
+  - {fileID: 11400000, guid: 4eaf929ab2fa8a041b8e6a09cc37864e, type: 2}
+  - {fileID: 11400000, guid: 440f368c7e5ed7b4d9cc2fd3a685f61a, type: 2}
+  - {fileID: 11400000, guid: 9d8b0da30e5d7834bb568115d7c76c4d, type: 2}
+  - {fileID: 11400000, guid: ca8e0a079658dcb44afeb4090a241412, type: 2}
+  Options: 00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000090000000a000000
+  Type: 61
+  foodColors: 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008000000050000000200000003000000
+  isPickUp: 0
+  isItem: 0
+  isEdible: 1
+  isCompund: 0
+  region1: {fileID: 0}
+  region2: {fileID: 0}
+  region3: {fileID: 0}
+  storability: 0
+  weight: 0
+  volume: 0
+  price: 0
+  unitsPerPack: 0
+  water: 0
+  carbs: 0
+  protein: 0
+  fat: 0
+  vitamin: 0
+  isNationalFood: 0
+  hasBeenEaten: 0

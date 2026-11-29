@@ -1,0 +1,18 @@
+Week 1: foundation, each step testable alone
+
+Small StateManager fixes: anchor position, ChangeState as a root switch that clears overlays, unpause respecting the state, one source for the followed player, return after Destroy.
+Party and active member: reuse the WorldStateManager index, the avatar reads the active Person, a debug key swaps between two test members. Add health, isDead and the dev-only revive.
+New Person fields: gold, visa days, home town, location record, time left, arrival time, locked-until. Decide how perishables are stored.
+TimeManager: day counter, Advance(minutes) that fires events and forced-sleep checks, the rate taken from the active mode, no StateManager dependency.
+Milestone A: the clock visibly runs at different speeds in city, dungeon and pause, and sleeping advances the day and costs a visa day.
+
+Week 2: connect the modes
+5. Mode data: add allowsPhone, the rate and the fixed-jump minutes to StateDefinition. Push and pop are overlays, ChangeRoot clears them.
+6. City to dungeon and back as a root switch, with a transition screen.
+7. The day loop: wake up at your accommodation, city, shop and crafting jumps, campfire or sleep, next morning.
+8. Phone swap plus catch-up v1 as a plain function with the placeholder table, plus food spoilage.
+Milestone B (your fortnight goal): one complete loop with two members and a swap.
+
+After that: plane (duration from distance, cabin screen, arrival popup), boats, prison and hospital screens, the save system, fishing, the chef boat. Two weeks is realistic for steps 1 to 8 if you can work most days. Travel is what I would let slip first.
+
+Why this scales: modes are data (StateDefinition), member state is data (Person), and the rules (catch-up, spoilage, travel duration) are plain functions you can test without a scene. New modes later just add data, not logic.

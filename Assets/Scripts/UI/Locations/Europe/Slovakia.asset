@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Slovakia
+  m_EditorClassIdentifier: 
+  Flag: {fileID: 2067976626, guid: be8a3b2c1052a3148ad817bdb0f5c31d, type: 3}
+  theme: 10
+  countrySize: 0
+  localCurrency: 6
+  terrainCity: 1
+  terrainCountry: 6
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: cb5e5a5e246c16744947a021cf0b4999, type: 2}
+  NationalFood: {fileID: 11400000, guid: c6017f336178c5949b5a0e9116a45eee, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 4
+  Neigbohrs:
+  - {fileID: 11400000, guid: 10c5e951b1b28104bb2f0829e372b0ca, type: 2}
+  - {fileID: 11400000, guid: 750dc07abbdfb9743986381fe800aeda, type: 2}
+  - {fileID: 11400000, guid: 1fd53c5df4275a6489733a6502e9f6c5, type: 2}
+  - {fileID: 11400000, guid: 5f449cb81f63ac748b54de2ededab935, type: 2}
+  - {fileID: 11400000, guid: df940e0cc54f7f440b122c05319fd9d3, type: 2}
+  BorderingSeas: []
+  clip: {fileID: 0}
+  hasAirport: 0

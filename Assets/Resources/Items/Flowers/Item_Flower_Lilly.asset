@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb89e2981a80153468fc154cabd9a5f5, type: 3}
+  m_Name: Item_Flower_Lilly
+  m_EditorClassIdentifier: 
+  effect_1: 7
+  effect_2: 16
+  inWork: 1
+  img: {fileID: 350509046, guid: 317992867e3834e4c9bf78c9856e2c2d, type: 3}
+  isPickUp: 0
+  weight: 60
+  volume: 350
+  price: 1530
+  duarbility: 7

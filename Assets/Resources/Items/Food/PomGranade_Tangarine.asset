@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: PomGranade_Tangarine
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: 1684682518, guid: 12af194d79e175d458ae379bd65dfc12, type: 3}
+  isCompound: 0
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  Options: 
+  Type: 29
+  foodColors: 00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000300000008000000
+  isPickUp: 0
+  isItem: 1
+  isEdible: 0
+  isCompund: 0
+  region1: {fileID: 11400000, guid: c2ca95a343e203147857d6e53be5bbc0, type: 2}
+  region2: {fileID: 0}
+  region3: {fileID: 0}
+  storability: 6
+  weight: 400
+  volume: 500
+  price: 400
+  unitsPerPack: 3
+  usesLeft: 0
+  water: 68
+  carbs: 28
+  protein: 0
+  fat: 6
+  vitamin: 0
+  isNationalFood: 0
+  hasBeenEaten: 0

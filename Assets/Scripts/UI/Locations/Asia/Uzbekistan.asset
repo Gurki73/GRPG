@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Uzbekistan
+  m_EditorClassIdentifier: 
+  Flag: {fileID: 1134857279, guid: 5cb38b4547e73e948959b345f9b58af5, type: 3}
+  theme: 5
+  countrySize: 0
+  localCurrency: 20
+  terrainCity: 1
+  terrainCountry: 4
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: 8522fea689d44604a983f2c7b80a5a51, type: 2}
+  NationalFood: {fileID: 11400000, guid: 33527c00d12a8d84a94cb292ac40b6c9, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 0
+  Neigbohrs:
+  - {fileID: 11400000, guid: 3fc7d135abf0cfa478ad73995f535ee2, type: 2}
+  - {fileID: 11400000, guid: 0e1e7257ba5569741b55d5db542e1437, type: 2}
+  - {fileID: 11400000, guid: 07c4d4e64b9899546a9eafd60bd01bae, type: 2}
+  - {fileID: 11400000, guid: 0aa03febe897ae841b00f05f72ffe861, type: 2}
+  - {fileID: 11400000, guid: 0463c6f38e970174a8483475faf912c9, type: 2}
+  BorderingSeas: []
+  clip: {fileID: 0}
+  hasAirport: 0

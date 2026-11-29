@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &7888863967949711676
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 9054860648754897456, guid: 78b00e212218c5b45aad8412f8b95f50, type: 3}
+      propertyPath: m_RootOrder
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9054860648754897456, guid: 78b00e212218c5b45aad8412f8b95f50, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 9054860648754897456, guid: 78b00e212218c5b45aad8412f8b95f50, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 123.2357
+      objectReference: {fileID: 0}
+    - target: {fileID: 9054860648754897456, guid: 78b00e212218c5b45aad8412f8b95f50, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 19.06
+      objectReference: {fileID: 0}
+    - target: {fileID: 9054860648754897456, guid: 78b00e212218c5b45aad8412f8b95f50, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9054860648754897456, guid: 78b00e212218c5b45aad8412f8b95f50, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9054860648754897456, guid: 78b00e212218c5b45aad8412f8b95f50, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9054860648754897456, guid: 78b00e212218c5b45aad8412f8b95f50, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9054860648754897456, guid: 78b00e212218c5b45aad8412f8b95f50, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9054860648754897456, guid: 78b00e212218c5b45aad8412f8b95f50, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9054860648754897456, guid: 78b00e212218c5b45aad8412f8b95f50, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9054860648754897456, guid: 78b00e212218c5b45aad8412f8b95f50, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9054860648754897484, guid: 78b00e212218c5b45aad8412f8b95f50, type: 3}
+      propertyPath: m_Name
+      value: Stepstone11 Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 9054860648754897486, guid: 78b00e212218c5b45aad8412f8b95f50, type: 3}
+      propertyPath: m_Size.x
+      value: 1.0642071
+      objectReference: {fileID: 0}
+    - target: {fileID: 9054860648754897486, guid: 78b00e212218c5b45aad8412f8b95f50, type: 3}
+      propertyPath: m_Size.y
+      value: 0.54738855
+      objectReference: {fileID: 0}
+    - target: {fileID: 9054860648754897486, guid: 78b00e212218c5b45aad8412f8b95f50, type: 3}
+      propertyPath: m_Offset.x
+      value: -0.039025307
+      objectReference: {fileID: 0}
+    - target: {fileID: 9054860648754897486, guid: 78b00e212218c5b45aad8412f8b95f50, type: 3}
+      propertyPath: m_Offset.y
+      value: -0.018833876
+      objectReference: {fileID: 0}
+    - target: {fileID: 9054860648754897486, guid: 78b00e212218c5b45aad8412f8b95f50, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.x
+      value: 1.28
+      objectReference: {fileID: 0}
+    - target: {fileID: 9054860648754897486, guid: 78b00e212218c5b45aad8412f8b95f50, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.y
+      value: 1.28
+      objectReference: {fileID: 0}
+    - target: {fileID: 9054860648754897487, guid: 78b00e212218c5b45aad8412f8b95f50, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 403502029, guid: 42bf83af575063f49a1100783ac88de1, type: 3}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 78b00e212218c5b45aad8412f8b95f50, type: 3}

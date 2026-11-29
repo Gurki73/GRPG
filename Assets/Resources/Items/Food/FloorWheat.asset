@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: FloorWheat
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: 161028736, guid: c9729f1abcda244469634010c9b1c69a, type: 3}
+  isCompound: 1
+  isMystery: 0
+  Neccesary: {fileID: 11400000, guid: 9cf52cf1daa92404e99c96cddadf1e22, type: 2}
+  Ingredients:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  Options: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000006000000
+  Type: 30
+  foodColors: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000700000009000000
+  isPickUp: 0
+  isItem: 1
+  isEdible: 0
+  isCompund: 1
+  region1: {fileID: 11400000, guid: c2ca95a343e203147857d6e53be5bbc0, type: 2}
+  region2: {fileID: 0}
+  region3: {fileID: 0}
+  storability: 180
+  weight: 100
+  volume: 100
+  price: 25
+  unitsPerPack: 5
+  usesLeft: 0
+  water: 12
+  carbs: 72
+  protein: 10
+  fat: 1
+  vitamin: 0
+  isNationalFood: 0
+  hasBeenEaten: 0

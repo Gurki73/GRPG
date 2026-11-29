@@ -1,0 +1,750 @@
+fileFormatVersion: 2
+guid: 815b912efd85dbd4bb58d1447784b4e6
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 11
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Building_128x192 2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 545.25
+        width: 124.14286
+        height: 181.75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aee067a263355844f9d9cd9acf780ee5
+      internalID: -684318493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_128x192 2_1
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 545.25
+        width: 124.14286
+        height: 181.75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b2a242dac1c41748875cd6b196386f6
+      internalID: -738220649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_128x192 2_2
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 545.25
+        width: 124.14286
+        height: 181.75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa5730c7b8040084bb61070ee39e4849
+      internalID: -908835223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_128x192 2_3
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 545.25
+        width: 124.14286
+        height: 181.75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7edd52c222b5c744916d38897089e97
+      internalID: 1472507148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_128x192 2_4
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 545.25
+        width: 124.14286
+        height: 181.75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8497fcda347d7cd4a8f573154195d57a
+      internalID: 785851957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_128x192 2_5
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 545.25
+        width: 124.14286
+        height: 181.75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76c048b81c11d34419fb052c82fd632d
+      internalID: -1821768721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_128x192 2_6
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 545.25
+        width: 124.14286
+        height: 181.75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6cec5fa5435e62d40934db036b5869a0
+      internalID: -499838900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_128x192 2_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 364.25
+        width: 124.14286
+        height: 181.75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d6dc25dffe35a343bf0516a67305b8a
+      internalID: -742432389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_128x192 2_8
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 364.25
+        width: 124.14286
+        height: 181.75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 132173589822acc42a1ef7a20af4ee18
+      internalID: 1090310190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_128x192 2_9
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 364.25
+        width: 124.14286
+        height: 181.75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51e4587650a5b1048b8147397810c3ea
+      internalID: 973595531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_128x192 2_10
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 364.25
+        width: 124.14286
+        height: 181.75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa2e9d2761028fa46bdc5c6444748ea1
+      internalID: -1522692050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_128x192 2_11
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 364.25
+        width: 124.14286
+        height: 181.75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 309e569e926a3ac49a014ddb8e0a8795
+      internalID: 1216211323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_128x192 2_12
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 364.25
+        width: 124.14286
+        height: 181.75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ae14968fd1947d478060fb91ee8b3c3
+      internalID: -554275960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_128x192 2_13
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 364.25
+        width: 124.14286
+        height: 181.75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b1b1a0d6702c1b4e830b6fee2486a3d
+      internalID: -902150954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_128x192 2_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 183.25
+        width: 124.14286
+        height: 181.75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 071409042b35a2344b1cd172a2efe3a3
+      internalID: -1196364548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_128x192 2_15
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 183.25
+        width: 124.14286
+        height: 181.75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8076cf557522ad4b98d1c7002061123
+      internalID: -1433316927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_128x192 2_16
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 183.25
+        width: 124.14286
+        height: 181.75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24be6abb7badbd24faccce6d4ed0c992
+      internalID: -1100698358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_128x192 2_17
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 183.25
+        width: 124.14286
+        height: 181.75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27e290752e2b2ab41a584fb8a692e53a
+      internalID: 913533055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_128x192 2_18
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 183.25
+        width: 124.14286
+        height: 181.75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c3eb8f252146f940a1b256cc78e036e
+      internalID: 27667150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_128x192 2_19
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 183.25
+        width: 124.14286
+        height: 181.75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d69c9b7e082c454bb818bd0c09724ce
+      internalID: 1673821790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_128x192 2_20
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 183.25
+        width: 124.14286
+        height: 181.75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7290c233d98db14c94bc4275d42a0f0
+      internalID: 1679501462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_128x192 2_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2.25
+        width: 124.14286
+        height: 181.75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68c4ad3ceb6c3b742ab924611baf551a
+      internalID: 1240604251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_128x192 2_22
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 2.25
+        width: 124.14286
+        height: 181.75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86a5f68d94084a049a28fac109809ab1
+      internalID: 1377730884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_128x192 2_23
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 2.25
+        width: 124.14286
+        height: 181.75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fb5e0422d5430d47bb826ebcc174135
+      internalID: -1555256768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_128x192 2_24
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 2.25
+        width: 124.14286
+        height: 181.75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2922c923b6733ef49ab970465f94772c
+      internalID: -1058394335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_128x192 2_25
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 2.25
+        width: 124.14286
+        height: 181.75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92768d730951183419da9cd3d7a00a1a
+      internalID: 984636781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_128x192 2_26
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 2.25
+        width: 124.14286
+        height: 181.75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24bcab24f7cd08e4cb55324d2e5cf525
+      internalID: -2047987621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Building_128x192 2_27
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 2.25
+        width: 124.14286
+        height: 181.75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e2e00c7c3bb14341b1667dabb2b269d
+      internalID: -843975673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Building_128x192 2_19: 1673821790
+      Building_128x192 2_8: 1090310190
+      Building_128x192 2_24: -1058394335
+      Building_128x192 2_5: -1821768721
+      Building_128x192 2_16: -1100698358
+      Building_128x192 2_9: 973595531
+      Building_128x192 2_4: 785851957
+      Building_128x192 2_17: 913533055
+      Building_128x192 2_22: 1377730884
+      Building_128x192 2_21: 1240604251
+      Building_128x192 2_6: -499838900
+      Building_128x192 2_27: -843975673
+      Building_128x192 2_15: -1433316927
+      Building_128x192 2_20: 1679501462
+      Building_128x192 2_12: -554275960
+      Building_128x192 2_1: -738220649
+      Building_128x192 2_25: 984636781
+      Building_128x192 2_18: 27667150
+      Building_128x192 2_13: -902150954
+      Building_128x192 2_2: -908835223
+      Building_128x192 2_7: -742432389
+      Building_128x192 2_11: 1216211323
+      Building_128x192 2_23: -1555256768
+      Building_128x192 2_0: -684318493
+      Building_128x192 2_26: -2047987621
+      Building_128x192 2_3: 1472507148
+      Building_128x192 2_14: -1196364548
+      Building_128x192 2_10: -1522692050
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

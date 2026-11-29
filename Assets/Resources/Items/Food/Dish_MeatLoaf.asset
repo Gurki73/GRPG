@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: Dish_MeatLoaf
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: -192538013, guid: 4461610dc57f07d44a2fc3dd179f4516, type: 3}
+  isCompound: 1
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 11400000, guid: 0ea7f2036da330e45a62bc677c9d5edb, type: 2}
+  - {fileID: 11400000, guid: 40f0b2916d2726545b08555c5b0ac21d, type: 2}
+  - {fileID: 11400000, guid: 8ee5a46803e8413418dbb3dda8da7edf, type: 2}
+  - {fileID: 11400000, guid: bdc1044c9331a9d459686c485f5a39e0, type: 2}
+  - {fileID: 0}
+  - {fileID: 0}
+  Options: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000002000000
+  Type: 88
+  foodColors: 00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000200000005000000010000000a000000
+  isPickUp: 0
+  isItem: 0
+  isEdible: 1
+  isCompund: 0
+  region1: {fileID: 0}
+  region2: {fileID: 0}
+  region3: {fileID: 0}
+  storability: 0
+  weight: 0
+  volume: 0
+  price: 0
+  unitsPerPack: 0
+  usesLeft: 0
+  water: 0
+  carbs: 0
+  protein: 0
+  fat: 0
+  vitamin: 0
+  isNationalFood: 0
+  hasBeenEaten: 0

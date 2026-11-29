@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: LicoriceStick
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: -1956492866, guid: 097ff86832462184ea7d8d31e3e875b9, type: 3}
+  isCompound: 1
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 11400000, guid: 8d08af400ab42ba428fba65db4626954, type: 2}
+  - {fileID: 11400000, guid: e83c9483b6b62c44a8a4f0c00ee2d711, type: 2}
+  - {fileID: 11400000, guid: 3134cae104d541e469e49fba7da384d2, type: 2}
+  - {fileID: 11400000, guid: d4b0dcb6b78475c41957cefc20edff1a, type: 2}
+  - {fileID: 0}
+  - {fileID: 0}
+  Options: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000007000000
+  Type: 13
+  foodColors: 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000006000000
+  isPickUp: 0
+  isItem: 1
+  isEdible: 1
+  isCompund: 0
+  region1: {fileID: 11400000, guid: 4f2f39adcf318b54eb37dc520bed2c35, type: 2}
+  region2: {fileID: 11400000, guid: 7553533677842a94eb392cfb254d2e52, type: 2}
+  region3: {fileID: 0}
+  storability: 0
+  weight: 140
+  volume: 150
+  price: 210
+  unitsPerPack: 1
+  usesLeft: 0
+  water: 6
+  carbs: 80
+  protein: 2
+  fat: 12
+  vitamin: 0
+  isNationalFood: 0
+  hasBeenEaten: 0

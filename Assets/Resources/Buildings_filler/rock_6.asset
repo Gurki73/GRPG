@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c5717e03989207429bcaa7626cac5b3, type: 3}
+  m_Name: rock_6
+  m_EditorClassIdentifier: 
+  buildingName: rock_6
+  description: 
+  sprite: {fileID: 1899588352, guid: b3969f0314770974c8beed9dad7b2e01, type: 3}
+  tileSize: {x: 1, y: 1}
+  requiresRoadAccess: 0
+  cornerOnly: 0
+  edgeOnly: 0
+  nearWater: 0
+  wealth: 0
+  density: 0
+  floors: 1
+  buildingType: 7
+  accommodationTier: 0
+  restaurantTier: 0
+  cultures: []
+  themes: 
+  environmentTags: 
+  uniqueness: 0
+  hasInterior: 0
+  hasNPC: 0
+  maxOccupancy: 0
+  isPhotographable: 0
+  photoValue: 0
+  canHostEventSpace: 0
+  isEventSpaceOnly: 0
+  collectionArrayName: 
+  arrayIndex: -1

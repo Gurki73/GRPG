@@ -1,0 +1,1388 @@
+fileFormatVersion: 2
+guid: 6c4dc3620a47d374ab4ca8d37642c9f2
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 11
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: communication_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 515.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e489e181908ade4bab64cf01d8dae91
+      internalID: 1634242597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_1
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 515.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5803a1db98a496046b71bb2c29e2ccd0
+      internalID: 813904020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_2
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 515.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f1598da8aad88541aa15d4040f87b69
+      internalID: -1226966156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_3
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 515.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d6bb8000e32d8442a43b95c61efd058
+      internalID: -1380065359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_4
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 515.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef2975930ea982b4c818288d7265a378
+      internalID: 419703293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_5
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 515.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b60c911ba57d8254c949ece05850bd2f
+      internalID: -228882868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_6
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 515.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4743adcdd7938645985e728c840f9e2
+      internalID: 1343612226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_7
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 515.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4c53da74ba582f42b2a802e7459fd20
+      internalID: 790063247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 442.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05efed89fc65b0641b4b828dd78ae14b
+      internalID: 1232561287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_9
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 442.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4f15559a30576d4b8ba1a8b2ac457e1
+      internalID: 125874633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_10
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 442.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbc1df3d92577174aa5cb5665c0dda6b
+      internalID: 1859576279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_11
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 442.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cb27131aa39b49488ae343c83a9e122
+      internalID: -1537690150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_12
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 442.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd4b24ad782b8bd4d8a30f946b0a64f4
+      internalID: -1313098855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_13
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 442.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a08ab922dd7e3204785fd4a74ad5f767
+      internalID: -207758496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_14
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 442.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f74efe8b85fe9274a8b85c93f18913ed
+      internalID: -1556296962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_15
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 442.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee7b3c1813eb65d44a011591ee98e9b4
+      internalID: 1282469437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 369.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f6115042d7b81d418647f673b29467a
+      internalID: -1962481731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_17
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 369.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d00e7e3fad1b35a4e89bcbc1dbd59f23
+      internalID: -1419798600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_18
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 369.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35826f504eb40f94abfb8d1c688685df
+      internalID: 1349182639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_19
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 369.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3796ea3125c8b9a40a0643bc583a7722
+      internalID: -392349720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_20
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 369.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa38dc8563a3df845944f4bc2f9000e9
+      internalID: 519143814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_21
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 369.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87c8e69fec9dbee4fb4cca8cf3b6a70c
+      internalID: 657011538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_22
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 369.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f78c76fc3a419e14c918e048de32bcd4
+      internalID: -1116091919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_23
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 369.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88447c52bf9759b4eaf3543d46022e0e
+      internalID: 708170721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 296.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9301907ddb0c5e47a789d39ef8def9a
+      internalID: -488361881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_25
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 296.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a9fc8410680e6944a94de314dfab33f
+      internalID: 1229703786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_26
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 296.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5886fee25b4a3f4b906d54980c76bd7
+      internalID: 1204137026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_27
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 296.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46c037bb8ae6fe041bc0e6a9addaa2ce
+      internalID: -1269260477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_28
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 296.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddd5133a7de8510408b8a2ee5f92616d
+      internalID: 2086963179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_29
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 296.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1192913aa95b4d9498ff077872b4c4c6
+      internalID: -969110579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_30
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 296.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf686a80bbd9ee64086098e7f997aed1
+      internalID: -1580745413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_31
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 296.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b366ff2fd9136c6438f3e7193633b039
+      internalID: 1374405702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 223.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b428b836b6e006646abed52028873045
+      internalID: 1060021320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_33
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 223.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e80aa3d59bda8d49922fe72db8a415c
+      internalID: 1845796714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_34
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 223.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3107210947c06db4196bb3a85066178e
+      internalID: 2042423483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_35
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 223.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b4453c9ef02c0144b382c1761f01dac
+      internalID: 562340868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_36
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 223.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abd508570e386cf4a9dd19c47944c2be
+      internalID: -1101967961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_37
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 223.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 607f75b7d456b0b49aaee8e11bf5508e
+      internalID: 1148590855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_38
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 223.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45811f6de6f6d5f4c9a4e851af06c850
+      internalID: -5538212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_39
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 223.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9824b347ae9d9a741b0c4c00a97dc1aa
+      internalID: 333076000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 150.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ec14cf4de485f546acf4ba0f8ac321c
+      internalID: 1397536251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_41
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 150.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a874bdd2fb71a945aa9cf63206f870c
+      internalID: -127299031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_42
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 150.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2bc9c5800cbd514fbb2c4d29c6c77ae
+      internalID: -1576648098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_43
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 150.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5729fd935775e4344a160d451d0e4413
+      internalID: 585630337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_44
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 150.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58e256f2b362c2c44a961c5ca68345f5
+      internalID: 1249687284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_45
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 150.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f0fafd512d012f469c23338218c16fc
+      internalID: -1055310500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_46
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 150.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 991274f9b29fad444ac461768a239133
+      internalID: -463825886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_47
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 150.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d698cf26a4fdf184894a2eda58750435
+      internalID: -546258058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_48
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 77.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fe1dbd3b1680914fa1a9114b0a08bd8
+      internalID: 1266990819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_49
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 77.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb766045d4fd7724491c00ffd0312a64
+      internalID: 807547915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_50
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 77.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0d25e4aed199314e88e81bee20c4162
+      internalID: -748985639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_51
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 77.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0a20403c5ddf4d4cadda5f4280756ea
+      internalID: 1639292337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_52
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 77.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c86e422a61937994bb048eeb096f828a
+      internalID: 1856552949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_53
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 77.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9c5239aa5a49114597fafba2df4b795
+      internalID: -1142807658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_54
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 77.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e619f46152320054a95bbb1da3763117
+      internalID: -1144117485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_55
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 77.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f4b1f05b04391847ba19faf46a4b47f
+      internalID: -1645297271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: communication_56
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 4.625
+        width: 74
+        height: 71.375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0bb79b243ae41454888026011f0c7636
+      internalID: -1472568766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      communication_31: 1374405702
+      communication_14: -1556296962
+      communication_45: -1055310500
+      communication_46: -463825886
+      communication_50: -748985639
+      communication_3: -1380065359
+      communication_13: -207758496
+      communication_55: -1645297271
+      communication_17: -1419798600
+      communication_47: -546258058
+      communication_5: -228882868
+      communication_34: 2042423483
+      communication_30: -1580745413
+      communication_9: 125874633
+      communication_24: -488361881
+      communication_41: -127299031
+      communication_53: -1142807658
+      communication_51: 1639292337
+      communication_52: 1856552949
+      communication_2: -1226966156
+      communication_20: 519143814
+      communication_28: 2086963179
+      communication_35: 562340868
+      communication_11: -1537690150
+      communication_4: 419703293
+      communication_54: -1144117485
+      communication_22: -1116091919
+      communication_38: -5538212
+      communication_48: 1266990819
+      communication_19: -392349720
+      communication_39: 333076000
+      communication_7: 790063247
+      communication_1: 813904020
+      communication_12: -1313098855
+      communication_32: 1060021320
+      communication_42: -1576648098
+      communication_6: 1343612226
+      communication_36: -1101967961
+      communication_0: 1634242597
+      communication_43: 585630337
+      communication_44: 1249687284
+      communication_56: -1472568766
+      communication_29: -969110579
+      communication_23: 708170721
+      communication_33: 1845796714
+      communication_15: 1282469437
+      communication_16: -1962481731
+      communication_49: 807547915
+      communication_25: 1229703786
+      communication_26: 1204137026
+      communication_8: 1232561287
+      communication_18: 1349182639
+      communication_10: 1859576279
+      communication_21: 657011538
+      communication_27: -1269260477
+      communication_37: 1148590855
+      communication_40: 1397536251
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

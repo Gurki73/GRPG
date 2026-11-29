@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: SaladExoticFruits
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: -916458328, guid: 9aaf11e4cdf62694c89c8630d45eb8e0, type: 3}
+  isCompound: 1
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 11400000, guid: 58dc1ecd16034cf4fbd0bc93e61e9476, type: 2}
+  - {fileID: 11400000, guid: 3008141da16640142a418825d3e5e365, type: 2}
+  - {fileID: 11400000, guid: 440f368c7e5ed7b4d9cc2fd3a685f61a, type: 2}
+  - {fileID: 11400000, guid: b11abc8879304f9438a811009bd1dce0, type: 2}
+  - {fileID: 11400000, guid: 16d3bf3dc0f26f54bbc8438d6a749ca8, type: 2}
+  - {fileID: 11400000, guid: b3437739c054a4844881d0b59ef9d846, type: 2}
+  Options: 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000a00000009000000
+  Type: 61
+  foodColors: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000020000000300000001000000
+  isPickUp: 0
+  isItem: 0
+  isEdible: 1
+  isCompund: 0
+  region1: {fileID: 0}
+  region2: {fileID: 0}
+  region3: {fileID: 0}
+  storability: 0
+  weight: 0
+  volume: 0
+  price: 0
+  unitsPerPack: 0
+  water: 0
+  carbs: 0
+  protein: 0
+  fat: 0
+  vitamin: 0
+  isNationalFood: 0
+  hasBeenEaten: 0

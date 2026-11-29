@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: FudgeBlock
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: 1664393601, guid: 097ff86832462184ea7d8d31e3e875b9, type: 3}
+  isCompound: 1
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 11400000, guid: 41086cc6a336d09438628918ee797a7c, type: 2}
+  - {fileID: 11400000, guid: c626c52cd6af3a048beea6f697ac1d91, type: 2}
+  - {fileID: 11400000, guid: a48e452c123f7dd4ebdd38cc1d89ceaf, type: 2}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  Options: 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000c000000
+  Type: 13
+  foodColors: 00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000700000006000000
+  isPickUp: 0
+  isItem: 1
+  isEdible: 1
+  isCompund: 0
+  region1: {fileID: 11400000, guid: c908e1ce445dfa84493f3acdcc07cb1c, type: 2}
+  region2: {fileID: 11400000, guid: 5e635c93f2db3454fa8d5d9a461f31e2, type: 2}
+  region3: {fileID: 11400000, guid: 4ca5af5d4af057c44b7b819a8c5dbd6e, type: 2}
+  storability: 0
+  weight: 15
+  volume: 20
+  price: 160
+  unitsPerPack: 2
+  usesLeft: 0
+  water: 4
+  carbs: 66
+  protein: 0
+  fat: 20
+  vitamin: 0
+  isNationalFood: 0
+  hasBeenEaten: 0

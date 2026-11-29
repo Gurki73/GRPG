@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Gabon
+  m_EditorClassIdentifier: 
+  Flag: {fileID: -840095978, guid: 5cb38b4547e73e948959b345f9b58af5, type: 3}
+  theme: 17
+  countrySize: 0
+  localCurrency: 37
+  terrainCity: 1
+  terrainCountry: 9
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: 7c98dcb65d1eead4f93c288642bc147b, type: 2}
+  NationalFood: {fileID: 11400000, guid: f52470f3db6aff444acfe74ade617ceb, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 1
+  Neigbohrs:
+  - {fileID: 11400000}
+  - {fileID: 11400000, guid: 851e4b35334d71246b7bceaa57ac5920, type: 2}
+  BorderingSeas:
+  - {fileID: 11400000, guid: 8ced6c2d149e52e47b7c1fb7618d1ee0, type: 2}
+  clip: {fileID: 0}
+  hasAirport: 0

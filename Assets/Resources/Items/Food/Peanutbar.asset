@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: Peanutbar
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: -725433526, guid: 097ff86832462184ea7d8d31e3e875b9, type: 3}
+  isCompound: 1
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 11400000, guid: a48e452c123f7dd4ebdd38cc1d89ceaf, type: 2}
+  - {fileID: 11400000, guid: 845d44022ddc4ba43b057289f4639073, type: 2}
+  - {fileID: 11400000, guid: 1725b6f490ad95443a0b6fcb86e9861e, type: 2}
+  - {fileID: 11400000, guid: 30894f996d623a24789c8f75003300dd, type: 2}
+  - {fileID: 0}
+  - {fileID: 0}
+  Options: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000004000000
+  Type: 13
+  foodColors: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000090000000700000001000000
+  isPickUp: 0
+  isItem: 1
+  isEdible: 1
+  isCompund: 0
+  region1: {fileID: 11400000, guid: c2ca95a343e203147857d6e53be5bbc0, type: 2}
+  region2: {fileID: 0}
+  region3: {fileID: 0}
+  storability: 0
+  weight: 45
+  volume: 40
+  price: 260
+  unitsPerPack: 1
+  usesLeft: 0
+  water: 2
+  carbs: 50
+  protein: 8
+  fat: 37
+  vitamin: 0
+  isNationalFood: 0
+  hasBeenEaten: 0

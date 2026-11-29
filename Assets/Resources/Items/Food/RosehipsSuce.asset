@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: RosehipsSuce
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: -1347606730, guid: 8e362cef1dc277b45894bdd378ecf673, type: 3}
+  isCompound: 1
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 11400000, guid: 1b8788eca713a294b9547c7ad8de0d60, type: 2}
+  - {fileID: 11400000, guid: a0174553a4ac32d4c84e91defc818a66, type: 2}
+  - {fileID: 11400000, guid: 5e2493cdf44a63643bf24024d507bd68, type: 2}
+  - {fileID: 11400000, guid: 87befb52bff85b64eb124a49f1c37692, type: 2}
+  - {fileID: 11400000, guid: 7075951db82705a4fa546f08ecb84640, type: 2}
+  - {fileID: 11400000, guid: c626c52cd6af3a048beea6f697ac1d91, type: 2}
+  Options: 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000b000000
+  Type: 63
+  foodColors: 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000002000000
+  isPickUp: 0
+  isItem: 1
+  isEdible: 1
+  isCompund: 0
+  region1: {fileID: 0}
+  region2: {fileID: 0}
+  region3: {fileID: 0}
+  storability: 0
+  weight: 0
+  volume: 0
+  price: 0
+  unitsPerPack: 0
+  usesLeft: 0
+  water: 0
+  carbs: 0
+  protein: 0
+  fat: 0
+  vitamin: 0
+  isNationalFood: 0
+  hasBeenEaten: 0

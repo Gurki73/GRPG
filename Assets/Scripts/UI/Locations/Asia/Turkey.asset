@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Turkey
+  m_EditorClassIdentifier: 
+  Flag: {fileID: -1571923886, guid: be8a3b2c1052a3148ad817bdb0f5c31d, type: 3}
+  theme: 2
+  countrySize: 0
+  localCurrency: 31
+  terrainCity: 0
+  terrainCountry: 11
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: 2f4840faf05308946a73ba9e9e385a47, type: 2}
+  NationalFood: {fileID: 11400000, guid: 7682be48d3f4b094d8a8b70680e3077c, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 0
+  Neigbohrs:
+  - {fileID: 11400000, guid: e5d4e68713a3d8346853b3d584b92f7c, type: 2}
+  - {fileID: 11400000, guid: fdc64385d5f5f8546a50d114a666252f, type: 2}
+  - {fileID: 11400000, guid: 2861d85098e5fdd428a5d5d597910d31, type: 2}
+  - {fileID: 11400000, guid: 32dae9f7f2e422443b9768f8c14e42b3, type: 2}
+  - {fileID: 11400000, guid: 9735940849d1cfc478c73c298a190226, type: 2}
+  - {fileID: 11400000, guid: bf5ed0573bb33cd48bdb9cc0468a84b5, type: 2}
+  - {fileID: 11400000, guid: 18629226da231e949bfb32bd7882ab1f, type: 2}
+  - {fileID: 11400000, guid: addf9021affa19743bb5148b203e88fc, type: 2}
+  BorderingSeas:
+  - {fileID: 11400000, guid: 1498020091aceb943ad64e4d1f5079ee, type: 2}
+  - {fileID: 11400000, guid: 304239fe15668074b84584365c7dca7f, type: 2}
+  clip: {fileID: 0}
+  hasAirport: 0

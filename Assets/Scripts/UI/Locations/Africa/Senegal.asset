@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Senegal
+  m_EditorClassIdentifier: 
+  Flag: {fileID: -126100078, guid: 5cb38b4547e73e948959b345f9b58af5, type: 3}
+  theme: 14
+  countrySize: 0
+  localCurrency: 37
+  terrainCity: 1
+  terrainCountry: 2
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: a27797ddbc274424aa5f9f5340ece552, type: 2}
+  NationalFood: {fileID: 11400000, guid: e95de15c830017c42ab4605d842ab8df, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 1
+  Neigbohrs:
+  - {fileID: 11400000, guid: 07fa7abcdb71fdc4f8e6a7fb19c71fed, type: 2}
+  - {fileID: 11400000, guid: 25aebbb4ef9276c40b797a7415da048e, type: 2}
+  - {fileID: 11400000, guid: ffd1fb20d56633041b147fe16c69bfc9, type: 2}
+  - {fileID: 11400000, guid: a2b4707005fa46d4eb526d4109d41221, type: 2}
+  BorderingSeas:
+  - {fileID: 11400000, guid: a426119a934bc0147801708444cab397, type: 2}
+  clip: {fileID: 0}
+  hasAirport: 0

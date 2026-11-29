@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Austria
+  m_EditorClassIdentifier: 
+  Flag: {fileID: 47083695, guid: 73be620cf80d83145b7b5d85428ac597, type: 3}
+  theme: 14
+  countrySize: 0
+  localCurrency: 34
+  terrainCity: 1
+  terrainCountry: 11
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: cb5e5a5e246c16744947a021cf0b4999, type: 2}
+  NationalFood: {fileID: 11400000, guid: 65191b99e757676449d83999164ff7f7, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 4
+  Neigbohrs:
+  - {fileID: 11400000, guid: 21dc54ba9f9926148adda3aa076eca6b, type: 2}
+  - {fileID: 11400000, guid: 10c5e951b1b28104bb2f0829e372b0ca, type: 2}
+  - {fileID: 11400000, guid: f64a1315240425c41aaf07e0f5385a41, type: 2}
+  - {fileID: 11400000, guid: 0051c0707ec489f488e1338e09898df5, type: 2}
+  - {fileID: 11400000, guid: 5f449cb81f63ac748b54de2ededab935, type: 2}
+  - {fileID: 11400000, guid: 0f07f993cf968d2408283a0b4d03ee5e, type: 2}
+  - {fileID: 11400000, guid: e3f44baa56137c141ad0c0e9380bdd6c, type: 2}
+  - {fileID: 11400000, guid: edd38192110467048b53e4929ed215d4, type: 2}
+  BorderingSeas: []
+  clip: {fileID: 8300000, guid: c081a3aeb1d78ae4289e8ac99bc0306f, type: 3}
+  hasAirport: 0

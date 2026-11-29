@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: ColorSnails
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: 695410875, guid: 3db497665e7f1d7459ebf80b90f55205, type: 3}
+  isCompound: 1
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 11400000, guid: 3d0d783d9643d974baecbf07a4b35304, type: 2}
+  - {fileID: 11400000, guid: 7ac101f6e5067a04bb4c33ac7ff3c1ee, type: 2}
+  - {fileID: 11400000, guid: df7b6071afd991e4bb825e33f078b491, type: 2}
+  - {fileID: 11400000, guid: edde7c98d052c88498cccc5cbb5246c3, type: 2}
+  - {fileID: 11400000, guid: 1225c564088f79b45b7c50f89eeb4a69, type: 2}
+  - {fileID: 11400000, guid: 990ef66f6c4a3a644a1bd5d367416384, type: 2}
+  Options: 00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000090000000a00000005000000
+  Type: 85
+  foodColors: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  isPickUp: 0
+  isItem: 0
+  isEdible: 0
+  isCompund: 0
+  region1: {fileID: 11400000, guid: 61bbfd4f5131b4d4696c97b28fa39f0e, type: 2}
+  region2: {fileID: 11400000, guid: c04ddc43ac3587d4da4e977e5f9186c4, type: 2}
+  region3: {fileID: 11400000, guid: 9c314101d3ce58b41b6bff1d87dc36f5, type: 2}
+  storability: 0
+  weight: 0
+  volume: 0
+  price: 0
+  unitsPerPack: 0
+  usesLeft: 0
+  water: 84
+  carbs: 1
+  protein: 14
+  fat: 1
+  vitamin: 0
+  isNationalFood: 0
+  hasBeenEaten: 0

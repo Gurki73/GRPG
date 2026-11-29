@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: Nat_Touza
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: -612767827, guid: 0f0f57450d38e794f9a468b20d0a9a37, type: 3}
+  isCompound: 1
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 11400000, guid: 5702c071cab3a2d469d93ecdc6cd64e3, type: 2}
+  - {fileID: 11400000, guid: 9c757351e5b4213439258d051039d789, type: 2}
+  - {fileID: 11400000, guid: c138fb30587b0444fb56f63e0c6543d5, type: 2}
+  - {fileID: 11400000, guid: a387cd5f3dc28b846ac29c445623e8dc, type: 2}
+  - {fileID: 11400000, guid: a0174553a4ac32d4c84e91defc818a66, type: 2}
+  - {fileID: 11400000, guid: 4f0d12322b2d34e45ac289022bae441c, type: 2}
+  Options: 00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  Type: 88
+  foodColors: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080000000500000002000000
+  isPickUp: 0
+  isItem: 0
+  isEdible: 1
+  isCompund: 0
+  region1: {fileID: 11400000, guid: 67b7349657e9ebf47af911ed083ed224, type: 2}
+  region2: {fileID: 0}
+  region3: {fileID: 0}
+  storability: 0
+  weight: 0
+  volume: 0
+  price: 0
+  unitsPerPack: 0
+  usesLeft: 0
+  water: 0
+  carbs: 0
+  protein: 0
+  fat: 0
+  vitamin: 0
+  isNationalFood: 1
+  hasBeenEaten: 0

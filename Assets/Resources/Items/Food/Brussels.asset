@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: Brussels
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: -1006697119, guid: 9e758c9e8e7642647a4ff1984495afa5, type: 3}
+  isCompound: 0
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  Options: 
+  Type: 11
+  foodColors: 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000005000000
+  isPickUp: 0
+  isItem: 1
+  isEdible: 0
+  isCompund: 0
+  region1: {fileID: 11400000, guid: a4517ca01935e954e80e7a16fbc2a7b0, type: 2}
+  region2: {fileID: 11400000, guid: 4f2f39adcf318b54eb37dc520bed2c35, type: 2}
+  region3: {fileID: 11400000, guid: aa0672cfa3c9d2445987e3e8f9812a3c, type: 2}
+  storability: 9
+  weight: 32
+  volume: 44
+  price: 300
+  unitsPerPack: 12
+  usesLeft: 0
+  water: 86
+  carbs: 8
+  protein: 4
+  fat: 0
+  vitamin: 0
+  isNationalFood: 0
+  hasBeenEaten: 0

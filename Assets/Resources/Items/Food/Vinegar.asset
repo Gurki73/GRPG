@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: Vinegar
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: -1747275384, guid: c9729f1abcda244469634010c9b1c69a, type: 3}
+  isCompound: 1
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 11400000, guid: 1f629be752adefa4c8c0cb10e8ee7d1f, type: 2}
+  - {fileID: 11400000, guid: 99ce5b8d7dec3e448b14ae880c6af032, type: 2}
+  - {fileID: 11400000, guid: 895c9448bf5d3964bb80dbd0c4a4b2f4, type: 2}
+  - {fileID: 11400000, guid: 1412e04718bca1d4da3478e62fec2caa, type: 2}
+  - {fileID: 11400000, guid: 6c349d059d0ac9546bdebfe33e5997cf, type: 2}
+  - {fileID: 11400000, guid: e37ad9fe3fee8b04f9ba6e6748a5d5c4, type: 2}
+  Options: 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000b000000
+  Type: 65
+  foodColors: 00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000005000000
+  isPickUp: 0
+  isItem: 1
+  isEdible: 0
+  isCompund: 1
+  region1: {fileID: 11400000, guid: cb5e5a5e246c16744947a021cf0b4999, type: 2}
+  region2: {fileID: 0}
+  region3: {fileID: 0}
+  storability: 999
+  weight: 6
+  volume: 6
+  price: 3
+  unitsPerPack: 30
+  usesLeft: 0
+  water: 98
+  carbs: 0
+  protein: 0
+  fat: 0
+  vitamin: 0
+  isNationalFood: 0
+  hasBeenEaten: 0

@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: GangNamToast
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: -114323398, guid: 625d4670793b78e4fb39e4b73abc8d42, type: 3}
+  isCompound: 1
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 11400000, guid: ab9adb7d70b870549931233def188da4, type: 2}
+  - {fileID: 11400000, guid: 7b630ef9d256fb74787ec3a069e8f9f9, type: 2}
+  - {fileID: 11400000, guid: c626c52cd6af3a048beea6f697ac1d91, type: 2}
+  - {fileID: 11400000, guid: c2b3827fefdd8054fa07a3c273c73817, type: 2}
+  - {fileID: 11400000, guid: 7b022c7f4f13c58458d78a22800924ff, type: 2}
+  - {fileID: 11400000, guid: 7c1dff939c650864ca4c90fef9132819, type: 2}
+  Options: 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000c000000
+  Type: 62
+  foodColors: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080000000500000001000000
+  isPickUp: 0
+  isItem: 1
+  isEdible: 1
+  isCompund: 0
+  region1: {fileID: 0}
+  region2: {fileID: 0}
+  region3: {fileID: 0}
+  storability: 0
+  weight: 0
+  volume: 0
+  price: 0
+  unitsPerPack: 0
+  water: 0
+  carbs: 0
+  protein: 0
+  fat: 0
+  vitamin: 0
+  isNationalFood: 0
+  hasBeenEaten: 0

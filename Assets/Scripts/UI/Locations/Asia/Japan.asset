@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Japan
+  m_EditorClassIdentifier: 
+  Flag: {fileID: 534881409, guid: f6e1c93eef1983e4aad25d0547d48cd8, type: 3}
+  theme: 10
+  countrySize: 0
+  localCurrency: 13
+  terrainCity: 0
+  terrainCountry: 12
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: 00bfa8cf077fec442b5994ba43fec349, type: 2}
+  NationalFood: {fileID: 11400000, guid: 6fb805785ddbd204585818a48eb7e17d, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 0
+  Neigbohrs: []
+  BorderingSeas:
+  - {fileID: 11400000, guid: 9e388814f6f026f488cf2b2c0f5bc52b, type: 2}
+  clip: {fileID: 8300000, guid: 4c658a549bae3124ebccecca5365c836, type: 3}
+  hasAirport: 1

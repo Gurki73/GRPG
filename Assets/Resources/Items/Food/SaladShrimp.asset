@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: SaladShrimp
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: -2022923666, guid: 9aaf11e4cdf62694c89c8630d45eb8e0, type: 3}
+  isCompound: 1
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 11400000, guid: 5541e193f700b7d4caafd5a686e26878, type: 2}
+  - {fileID: 11400000, guid: 5d029fc755c5ec14fadc1a63c6e6c267, type: 2}
+  - {fileID: 11400000, guid: 40f0b2916d2726545b08555c5b0ac21d, type: 2}
+  - {fileID: 11400000, guid: a8eaf2091f8dfdb448371a63696a5123, type: 2}
+  - {fileID: 0}
+  - {fileID: 0}
+  Options: 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000a00000009000000
+  Type: 61
+  foodColors: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000500000004000000
+  isPickUp: 0
+  isItem: 0
+  isEdible: 1
+  isCompund: 0
+  region1: {fileID: 0}
+  region2: {fileID: 0}
+  region3: {fileID: 0}
+  storability: 0
+  weight: 0
+  volume: 0
+  price: 0
+  unitsPerPack: 0
+  water: 0
+  carbs: 0
+  protein: 0
+  fat: 0
+  vitamin: 0
+  isNationalFood: 0
+  hasBeenEaten: 0

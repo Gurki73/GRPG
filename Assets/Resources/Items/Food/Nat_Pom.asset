@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: Nat_Pom
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: -327162295, guid: 0f0f57450d38e794f9a468b20d0a9a37, type: 3}
+  isCompound: 1
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 11400000, guid: 05c65bcbd57360346944934c8181d3e1, type: 2}
+  - {fileID: 11400000, guid: f1a47b9844a7ea0478763250b46c0b08, type: 2}
+  - {fileID: 11400000, guid: 7075951db82705a4fa546f08ecb84640, type: 2}
+  - {fileID: 11400000, guid: d31c0f6da9a6d7443a0e0a7cb751fa88, type: 2}
+  - {fileID: 11400000, guid: 397c4cf107db7bc4e996dca788b3b6ae, type: 2}
+  - {fileID: 11400000, guid: 0054e8e0b1bf9024cb15a947830d201a, type: 2}
+  Options: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000003000000
+  Type: 88
+  foodColors: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000700000008000000
+  isPickUp: 0
+  isItem: 0
+  isEdible: 1
+  isCompund: 0
+  region1: {fileID: 11400000, guid: 0270fff5951a263408014ec80ca6c264, type: 2}
+  region2: {fileID: 0}
+  region3: {fileID: 0}
+  storability: 0
+  weight: 0
+  volume: 0
+  price: 0
+  unitsPerPack: 0
+  usesLeft: 0
+  water: 0
+  carbs: 0
+  protein: 0
+  fat: 0
+  vitamin: 0
+  isNationalFood: 1
+  hasBeenEaten: 0

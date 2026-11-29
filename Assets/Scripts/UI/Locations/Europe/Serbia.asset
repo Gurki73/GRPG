@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Serbia
+  m_EditorClassIdentifier: 
+  Flag: {fileID: 334269795, guid: be8a3b2c1052a3148ad817bdb0f5c31d, type: 3}
+  theme: 16
+  countrySize: 0
+  localCurrency: 9
+  terrainCity: 1
+  terrainCountry: 6
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: 0ce6a87c685e8d347a86616a3f692edb, type: 2}
+  NationalFood: {fileID: 11400000, guid: b2c5ef1b39469244abf581d7cf2d3023, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 4
+  Neigbohrs:
+  - {fileID: 11400000, guid: 5f449cb81f63ac748b54de2ededab935, type: 2}
+  - {fileID: 11400000, guid: 908c5881015e88d47a62c4185ce774cf, type: 2}
+  - {fileID: 11400000, guid: fdc64385d5f5f8546a50d114a666252f, type: 2}
+  - {fileID: 11400000, guid: 49f93610242b4064a91997e76f41261d, type: 2}
+  - {fileID: 11400000, guid: a24cdd24b0e23404eb00d5d5fd7c6ffe, type: 2}
+  - {fileID: 11400000, guid: 2c268513fea31544e89940193b8c9a4b, type: 2}
+  BorderingSeas: []
+  clip: {fileID: 0}
+  hasAirport: 0

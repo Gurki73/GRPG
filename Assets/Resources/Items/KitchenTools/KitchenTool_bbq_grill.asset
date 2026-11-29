@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6245b50d2ac2c4946b427a0e954b3af6, type: 3}
+  m_Name: KitchenTool_bbq_grill
+  m_EditorClassIdentifier: 
+  bonusOn: 2
+  improoves: 0
+  timeConsumedBonus: 0
+  cookingOption: 2
+  substitutes: {fileID: 0}
+  inWork: 0
+  img: {fileID: 977472403, guid: 63395aafa837da9488347487bed0716f, type: 3}
+  needElectricity: 0
+  weight: 1020
+  volume: 980
+  price: 5400

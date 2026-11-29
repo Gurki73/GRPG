@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b9a80897ac70e643be1a7db4c69d621, type: 3}
+  m_Name: Skill_014_Kick
+  m_EditorClassIdentifier: 
+  img: {fileID: -127727515, guid: 3698d3af3e4af2f4bb99a7e1ad5df1c5, type: 3}
+  primaryValue: -5
+  secondaryValue: -3
+  isRudenessAssigned: 1
+  isActivenessAssigned: 1
+  isIntelligenceAssigned: 1
+  Type: 0
+  communicationTopic: 0
+  familarTopic: 0
+  enemies: 09000000
+  impact: 3
+  effectOn: 05000000
+  target: 2
+  methode: 4
+  Rudeness: -6
+  Agressivness: -3
+  Intelligence: -3
+  SubRudeness: -3
+  SubAgressivness: 5
+  SubIntelligence: 6
+  wasExecuded: 0
+  wasSuccessfull: 0

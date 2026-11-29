@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Paraguay
+  m_EditorClassIdentifier: 
+  Flag: {fileID: 1294117573, guid: 040ed4c21a9af3c48b9dd0aa0da54639, type: 3}
+  theme: 2
+  countrySize: 0
+  localCurrency: 20
+  terrainCity: 1
+  terrainCountry: 5
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: 94865ce245bd1b445b2c07f16ca9ece4, type: 2}
+  NationalFood: {fileID: 11400000, guid: 669b71eb679b8ff449a9b4e6e8111c5d, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 3
+  Neigbohrs:
+  - {fileID: 11400000, guid: 22acd52507f174a44892489f83eea5cc, type: 2}
+  - {fileID: 11400000, guid: 3090e7d208d395d48b7c5442d59c5bdd, type: 2}
+  - {fileID: 11400000, guid: e5bf32967325e4049b00a5cd1e5ced11, type: 2}
+  BorderingSeas: []
+  clip: {fileID: 0}
+  hasAirport: 0

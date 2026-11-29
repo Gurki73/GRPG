@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Cyprus
+  m_EditorClassIdentifier: 
+  Flag: {fileID: 72445443, guid: be8a3b2c1052a3148ad817bdb0f5c31d, type: 3}
+  theme: 19
+  countrySize: 0
+  localCurrency: 0
+  terrainCity: 1
+  terrainCountry: 8
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: 0ce6a87c685e8d347a86616a3f692edb, type: 2}
+  NationalFood: {fileID: 11400000, guid: 1fa68694b5312a14598beca7d196e13d, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 4
+  Neigbohrs: []
+  BorderingSeas:
+  - {fileID: 11400000, guid: 304239fe15668074b84584365c7dca7f, type: 2}
+  clip: {fileID: 8300000, guid: 2054220e88fc3ed499c7690a3a8db858, type: 3}
+  hasAirport: 0

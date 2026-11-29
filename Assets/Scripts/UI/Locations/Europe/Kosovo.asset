@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Kosovo
+  m_EditorClassIdentifier: 
+  Flag: {fileID: 160095450, guid: 73be620cf80d83145b7b5d85428ac597, type: 3}
+  countrySize: 0
+  localCurrency: 34
+  terrainCity: 1
+  terrainCountry: 3
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: 0ce6a87c685e8d347a86616a3f692edb, type: 2}
+  NationalFood: {fileID: 11400000, guid: 84f8946bd05c5e346a2c2740136f3530, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 4
+  Neigbohrs:
+  - {fileID: 11400000, guid: 52ebb60a0d8019f4391ef895b46e4a9b, type: 2}
+  - {fileID: 11400000, guid: 49f93610242b4064a91997e76f41261d, type: 2}
+  - {fileID: 11400000, guid: 9d1515b1da460334b8837d973a3443a4, type: 2}
+  BorderingSeas: []
+  clip: {fileID: 0}
+  hasAirport: 0

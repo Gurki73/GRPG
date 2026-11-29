@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: SouthAfrica
+  m_EditorClassIdentifier: 
+  Flag: {fileID: 283295373, guid: 5cb38b4547e73e948959b345f9b58af5, type: 3}
+  theme: 1
+  countrySize: 3
+  localCurrency: 8
+  terrainCity: 0
+  terrainCountry: 3
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: 5b1ee09babaa4ef4796b6b96aa36d4be, type: 2}
+  NationalFood: {fileID: 11400000, guid: f02ecd41657f9ff48873d7a9cb27b5c8, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 1
+  Neigbohrs:
+  - {fileID: 11400000, guid: 3643b58062fe84241b03f344c1674ba7, type: 2}
+  - {fileID: 11400000, guid: ab25c6c8539b4a14ab336ed64552c291, type: 2}
+  - {fileID: 11400000, guid: 12863a070392fd047808d388369c0721, type: 2}
+  - {fileID: 11400000, guid: c0faffa1872e3bd4ebfe617280243904, type: 2}
+  - {fileID: 11400000, guid: e41b2679dfb86a348863b63209ca2b50, type: 2}
+  - {fileID: 11400000, guid: 6988e410fb274104db3fc5af4701c79a, type: 2}
+  BorderingSeas:
+  - {fileID: 11400000, guid: 8ced6c2d149e52e47b7c1fb7618d1ee0, type: 2}
+  - {fileID: 11400000, guid: 1aad4daeac200cd409fdeb084426be0c, type: 2}
+  clip: {fileID: 8300000, guid: f4fc017bbe375e44e9d061d8065c2aad, type: 3}
+  hasAirport: 1

@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Iran
+  m_EditorClassIdentifier: 
+  Flag: {fileID: 1612335399, guid: a7d70f854ae54e14fb534e9566a54568, type: 3}
+  theme: 14
+  countrySize: 0
+  localCurrency: 3
+  terrainCity: 0
+  terrainCountry: 4
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: 2f4840faf05308946a73ba9e9e385a47, type: 2}
+  NationalFood: {fileID: 11400000, guid: b53da5f5dba993148a82d36040390354, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 0
+  Neigbohrs:
+  - {fileID: 11400000, guid: 3e8e8f0a8c240064588eb48a883311a0, type: 2}
+  - {fileID: 11400000, guid: 32dae9f7f2e422443b9768f8c14e42b3, type: 2}
+  - {fileID: 11400000, guid: 9735940849d1cfc478c73c298a190226, type: 2}
+  - {fileID: 11400000, guid: 0463c6f38e970174a8483475faf912c9, type: 2}
+  - {fileID: 11400000, guid: 0aa03febe897ae841b00f05f72ffe861, type: 2}
+  - {fileID: 11400000, guid: e6bcda818ceb13a41bd2c2340c0de378, type: 2}
+  - {fileID: 11400000, guid: 18629226da231e949bfb32bd7882ab1f, type: 2}
+  BorderingSeas:
+  - {fileID: 11400000, guid: 8a0a96c9f274f7c4f94e52d4f55baae1, type: 2}
+  clip: {fileID: 0}
+  hasAirport: 0

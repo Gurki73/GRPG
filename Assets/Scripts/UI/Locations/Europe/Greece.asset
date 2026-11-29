@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Greece
+  m_EditorClassIdentifier: 
+  Flag: {fileID: -1102576831, guid: be8a3b2c1052a3148ad817bdb0f5c31d, type: 3}
+  theme: 14
+  countrySize: 0
+  localCurrency: 34
+  terrainCity: 1
+  terrainCountry: 3
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: 0ce6a87c685e8d347a86616a3f692edb, type: 2}
+  NationalFood: {fileID: 11400000, guid: b498d6ed573a087448e1a320a2539d35, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 4
+  Neigbohrs:
+  - {fileID: 11400000, guid: 9d1515b1da460334b8837d973a3443a4, type: 2}
+  - {fileID: 11400000, guid: 49f93610242b4064a91997e76f41261d, type: 2}
+  - {fileID: 11400000, guid: fdc64385d5f5f8546a50d114a666252f, type: 2}
+  - {fileID: 11400000, guid: 3e8e8f0a8c240064588eb48a883311a0, type: 2}
+  BorderingSeas:
+  - {fileID: 11400000, guid: 1a4f4d85bb7cf714eb3f4bb386dde62c, type: 2}
+  - {fileID: 11400000, guid: 304239fe15668074b84584365c7dca7f, type: 2}
+  clip: {fileID: 8300000, guid: 50dfca882c815e446bcb1df7d4d6f349, type: 3}
+  hasAirport: 1

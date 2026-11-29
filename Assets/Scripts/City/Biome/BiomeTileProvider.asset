@@ -1,0 +1,121 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d331c3138df3ab04f8510546a29881b0, type: 3}
+  m_Name: BiomeTileProvider
+  m_EditorClassIdentifier: 
+  groundTileSets:
+  - biome: 0
+    tiles:
+    - tile: {fileID: 11400000, guid: 0dfe3d9cb63cdfa42bba9fdc4b51d390, type: 2}
+      weight: 0.75
+    - tile: {fileID: 11400000, guid: e62a49c74c121c748a78c92870773401, type: 2}
+      weight: 0.15
+    - tile: {fileID: 11400000, guid: 2b190b842bb08d14e850ef5761480592, type: 2}
+      weight: 0.1
+    - tile: {fileID: 11400000, guid: 30802683f186ef04d8d442009b02e8c4, type: 2}
+      weight: 0.1
+  - biome: 1
+    tiles:
+    - tile: {fileID: 11400000, guid: 7ebf03528c94bcb40b406bacbf31f1e1, type: 2}
+      weight: 0.8
+    - tile: {fileID: 11400000, guid: 2b190b842bb08d14e850ef5761480592, type: 2}
+      weight: 0.15
+    - tile: {fileID: 11400000, guid: e62a49c74c121c748a78c92870773401, type: 2}
+      weight: 0.05
+  - biome: 2
+    tiles:
+    - tile: {fileID: 11400000, guid: e62a49c74c121c748a78c92870773401, type: 2}
+      weight: 0.85
+    - tile: {fileID: 11400000, guid: 7ebf03528c94bcb40b406bacbf31f1e1, type: 2}
+      weight: 0.1
+    - tile: {fileID: 11400000, guid: 2b190b842bb08d14e850ef5761480592, type: 2}
+      weight: 0.05
+  - biome: 5
+    tiles:
+    - tile: {fileID: 11400000, guid: 100a9c8431084d641ba9cfe2508c18a2, type: 2}
+      weight: 0.25
+    - tile: {fileID: 11400000, guid: e62a49c74c121c748a78c92870773401, type: 2}
+      weight: 0.25
+    - tile: {fileID: 11400000, guid: 7ebf03528c94bcb40b406bacbf31f1e1, type: 2}
+      weight: 0.25
+    - tile: {fileID: 11400000, guid: 2b190b842bb08d14e850ef5761480592, type: 2}
+      weight: 0.25
+  - biome: 3
+    tiles:
+    - tile: {fileID: 11400000, guid: 7ebf03528c94bcb40b406bacbf31f1e1, type: 2}
+      weight: 0.8
+    - tile: {fileID: 11400000, guid: 2b190b842bb08d14e850ef5761480592, type: 2}
+      weight: 0.15
+    - tile: {fileID: 11400000, guid: e1352938ceb399f43a56d6d1ebd11550, type: 2}
+      weight: 0.05
+  - biome: 4
+    tiles:
+    - tile: {fileID: 11400000, guid: e1352938ceb399f43a56d6d1ebd11550, type: 2}
+      weight: 1
+  - biome: 6
+    tiles:
+    - tile: {fileID: 11400000, guid: 30802683f186ef04d8d442009b02e8c4, type: 2}
+      weight: 0.65
+    - tile: {fileID: 11400000, guid: e62a49c74c121c748a78c92870773401, type: 2}
+      weight: 0.2
+    - tile: {fileID: 11400000, guid: 0dfe3d9cb63cdfa42bba9fdc4b51d390, type: 2}
+      weight: 0.15
+  - biome: 7
+    tiles:
+    - tile: {fileID: 11400000, guid: dbb679917b7dd494dbaf890ad1f3ecf1, type: 2}
+      weight: 0.7
+    - tile: {fileID: 11400000, guid: 2fcf9cf416ffeb341842c63c36753371, type: 2}
+      weight: 0.3
+  - biome: 8
+    tiles:
+    - tile: {fileID: 11400000, guid: e1352938ceb399f43a56d6d1ebd11550, type: 2}
+      weight: 0.55
+    - tile: {fileID: 11400000, guid: 2b190b842bb08d14e850ef5761480592, type: 2}
+      weight: 0.2
+    - tile: {fileID: 11400000, guid: 7ebf03528c94bcb40b406bacbf31f1e1, type: 2}
+      weight: 0.2
+  - biome: 9
+    tiles:
+    - tile: {fileID: 11400000, guid: 7ebf03528c94bcb40b406bacbf31f1e1, type: 2}
+      weight: 0.75
+    - tile: {fileID: 11400000, guid: 2b190b842bb08d14e850ef5761480592, type: 2}
+      weight: 0.25
+  - biome: 10
+    tiles:
+    - tile: {fileID: 11400000, guid: 2b190b842bb08d14e850ef5761480592, type: 2}
+      weight: 0.65
+    - tile: {fileID: 11400000, guid: 7ebf03528c94bcb40b406bacbf31f1e1, type: 2}
+      weight: 0.25
+    - tile: {fileID: 11400000, guid: e1352938ceb399f43a56d6d1ebd11550, type: 2}
+      weight: 0.1
+  - biome: 11
+    tiles:
+    - tile: {fileID: 11400000, guid: 30802683f186ef04d8d442009b02e8c4, type: 2}
+      weight: 0.2
+    - tile: {fileID: 11400000, guid: 0dfe3d9cb63cdfa42bba9fdc4b51d390, type: 2}
+      weight: 0.7
+    - tile: {fileID: 11400000, guid: e62a49c74c121c748a78c92870773401, type: 2}
+      weight: 0.1
+  - biome: 12
+    tiles:
+    - tile: {fileID: 11400000, guid: 30802683f186ef04d8d442009b02e8c4, type: 2}
+      weight: 0.6
+    - tile: {fileID: 11400000, guid: 0dfe3d9cb63cdfa42bba9fdc4b51d390, type: 2}
+      weight: 0.1
+    - tile: {fileID: 11400000, guid: e62a49c74c121c748a78c92870773401, type: 2}
+      weight: 0.1
+    - tile: {fileID: 11400000, guid: 7ebf03528c94bcb40b406bacbf31f1e1, type: 2}
+      weight: 0.1
+    - tile: {fileID: 11400000, guid: 2b190b842bb08d14e850ef5761480592, type: 2}
+      weight: 0.1
+    - tile: {fileID: 11400000, guid: e050b4f9249ca204988d0acbf5978373, type: 2}
+      weight: 0.1

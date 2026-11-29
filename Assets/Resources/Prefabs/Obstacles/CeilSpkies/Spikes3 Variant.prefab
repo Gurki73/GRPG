@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &2765904958380580800
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 276446572829331396, guid: 782663c7ca024f74f9f16e891caddeb7, type: 3}
+      propertyPath: m_Name
+      value: Spikes3 Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 276446572829331398, guid: 782663c7ca024f74f9f16e891caddeb7, type: 3}
+      propertyPath: m_Size.y
+      value: 0.75229573
+      objectReference: {fileID: 0}
+    - target: {fileID: 276446572829331398, guid: 782663c7ca024f74f9f16e891caddeb7, type: 3}
+      propertyPath: m_Offset.y
+      value: 0.1741221
+      objectReference: {fileID: 0}
+    - target: {fileID: 276446572829331400, guid: 782663c7ca024f74f9f16e891caddeb7, type: 3}
+      propertyPath: m_RootOrder
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 276446572829331400, guid: 782663c7ca024f74f9f16e891caddeb7, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1.3508508
+      objectReference: {fileID: 0}
+    - target: {fileID: 276446572829331400, guid: 782663c7ca024f74f9f16e891caddeb7, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 123.9792
+      objectReference: {fileID: 0}
+    - target: {fileID: 276446572829331400, guid: 782663c7ca024f74f9f16e891caddeb7, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 20.105
+      objectReference: {fileID: 0}
+    - target: {fileID: 276446572829331400, guid: 782663c7ca024f74f9f16e891caddeb7, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 276446572829331400, guid: 782663c7ca024f74f9f16e891caddeb7, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 276446572829331400, guid: 782663c7ca024f74f9f16e891caddeb7, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 276446572829331400, guid: 782663c7ca024f74f9f16e891caddeb7, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 276446572829331400, guid: 782663c7ca024f74f9f16e891caddeb7, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 276446572829331400, guid: 782663c7ca024f74f9f16e891caddeb7, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 276446572829331400, guid: 782663c7ca024f74f9f16e891caddeb7, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 276446572829331400, guid: 782663c7ca024f74f9f16e891caddeb7, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 276446572829331401, guid: 782663c7ca024f74f9f16e891caddeb7, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -286105519, guid: d06ee8df7086ba3499a814dac9d54e48, type: 3}
+    - target: {fileID: 1360079913249013591, guid: 782663c7ca024f74f9f16e891caddeb7, type: 3}
+      propertyPath: Loot
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 1360079913249013591, guid: 782663c7ca024f74f9f16e891caddeb7, type: 3}
+      propertyPath: DirtDealt
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1360079913249013591, guid: 782663c7ca024f74f9f16e891caddeb7, type: 3}
+      propertyPath: Loot.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1360079913249013591, guid: 782663c7ca024f74f9f16e891caddeb7, type: 3}
+      propertyPath: TimeProgressionPenalty
+      value: 1.31
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 782663c7ca024f74f9f16e891caddeb7, type: 3}

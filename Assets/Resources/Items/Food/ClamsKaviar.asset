@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: ClamsKaviar
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: -1032853821, guid: d51592e6f3ec2674fb2448b1fec918e4, type: 3}
+  isCompound: 1
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 11400000, guid: f0879759f8e528542926095b38d396b8, type: 2}
+  - {fileID: 11400000, guid: bd9808f7b47bea44f84509279f8ca18c, type: 2}
+  - {fileID: 11400000, guid: 3134cae104d541e469e49fba7da384d2, type: 2}
+  - {fileID: 11400000, guid: 84a80354f2f85f34d9ba06ccf3b4b9fa, type: 2}
+  - {fileID: 11400000, guid: 440f368c7e5ed7b4d9cc2fd3a685f61a, type: 2}
+  - {fileID: 0}
+  Options: 00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000b000000
+  Type: 69
+  foodColors: 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000003000000
+  isPickUp: 0
+  isItem: 0
+  isEdible: 1
+  isCompund: 0
+  region1: {fileID: 0}
+  region2: {fileID: 0}
+  region3: {fileID: 0}
+  storability: 0
+  weight: 0
+  volume: 0
+  price: 0
+  unitsPerPack: 0
+  water: 0
+  carbs: 0
+  protein: 0
+  fat: 0
+  vitamin: 0
+  isNationalFood: 0
+  hasBeenEaten: 0

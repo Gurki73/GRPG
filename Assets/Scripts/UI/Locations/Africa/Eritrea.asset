@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa64da3c0bf77364e8cf680bec851beb, type: 3}
+  m_Name: Eritrea
+  m_EditorClassIdentifier: 
+  Flag: {fileID: 1645200831, guid: 5cb38b4547e73e948959b345f9b58af5, type: 3}
+  theme: 12
+  countrySize: 0
+  localCurrency: 24
+  terrainCity: 1
+  terrainCountry: 3
+  isRegion: 0
+  partOf: {fileID: 11400000, guid: 9c314101d3ce58b41b6bff1d87dc36f5, type: 2}
+  NationalFood: {fileID: 11400000, guid: cf9bac16f5686fa4e9d0f7eb4d9c32e8, type: 2}
+  Coords: {fileID: 0}
+  CountryOutline: {fileID: 0}
+  Conti: 1
+  Neigbohrs:
+  - {fileID: 11400000, guid: 29dc701e5e2aee740bb68aea12969c9f, type: 2}
+  - {fileID: 11400000, guid: 628236887d84cc84bb7e8d849f4c8a94, type: 2}
+  - {fileID: 11400000, guid: caf7d399ac6fb084ea6bfa4696e9c937, type: 2}
+  - {fileID: 11400000, guid: 5b0bb3f78f2349446ab61a781318a5f5, type: 2}
+  - {fileID: 11400000, guid: 7d7940c64e8855e4c84d608482f9ea29, type: 2}
+  BorderingSeas:
+  - {fileID: 11400000, guid: f1cc22082b7ff2141baa725f19fe3ee6, type: 2}
+  clip: {fileID: 0}
+  hasAirport: 0

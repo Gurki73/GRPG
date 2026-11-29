@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f0104757571d4594085b98a7e8bbd96c, type: 3}
+  m_Name: Sidescroller
+  m_EditorClassIdentifier: 
+  sceneSettings: {fileID: 11400000, guid: 801bac27823d1304286e8c2c0e039488, type: 2}
+  playerSettings: {fileID: 11400000, guid: 375cb0ffc8e3c914485519dd0d15557f, type: 2}
+  gameplaySettings: {fileID: 11400000, guid: 6c91eb38eec7038459b55fe0c8862cbb, type: 2}

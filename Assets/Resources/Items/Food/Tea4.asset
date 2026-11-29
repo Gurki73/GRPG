@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a973a93a6473b7498f1dc7121a2e465, type: 3}
+  m_Name: Tea4
+  m_EditorClassIdentifier: 
+  inWork: 0
+  img: {fileID: 455853609, guid: 30d58534b1130a844a498906a4396fa5, type: 3}
+  isCompound: 1
+  isMystery: 0
+  Neccesary: {fileID: 0}
+  Ingredients:
+  - {fileID: 11400000, guid: 315e222f68ebea04cb070041d28ce0d0, type: 2}
+  - {fileID: 11400000, guid: 5f92873c4f32b694997d1a499bc08803, type: 2}
+  - {fileID: 11400000, guid: 017bf511a0c42c54a9abf50daf97c809, type: 2}
+  - {fileID: 11400000, guid: 1b8788eca713a294b9547c7ad8de0d60, type: 2}
+  - {fileID: 11400000, guid: 484f80203bd98594da3c24d1bf67cfe8, type: 2}
+  - {fileID: 11400000, guid: 87befb52bff85b64eb124a49f1c37692, type: 2}
+  Options: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000007000000040000000a00000009000000060000000b000000
+  Type: 82
+  foodColors: 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000020000000500000007000000060000000300000008000000040000000a00000009000000
+  isPickUp: 0
+  isItem: 0
+  isEdible: 1
+  isCompund: 0
+  region1: {fileID: 11400000, guid: 9c314101d3ce58b41b6bff1d87dc36f5, type: 2}
+  region2: {fileID: 11400000, guid: f2cdb41b926e619419f14a4d3f8e3d30, type: 2}
+  region3: {fileID: 11400000, guid: 30ef5cbcba4f3da44aad3cdfa74b58a7, type: 2}
+  storability: 0
+  weight: 0
+  volume: 0
+  price: 280
+  unitsPerPack: 0
+  usesLeft: 0
+  water: 83
+  carbs: 7
+  protein: 10
+  fat: 0
+  vitamin: 0
+  isNationalFood: 0
+  hasBeenEaten: 0
